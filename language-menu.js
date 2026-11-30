@@ -1,9 +1,4 @@
 (function () {
-  var languages = [
-    { code: 'bn', name: 'Bengali', nativeName: 'বাংলা' },
-    { code: 'de', name: 'German', nativeName: 'Deutsch' },
-    { code: 'hi', name: 'Hindi', nativeName: 'हिन्दी' }
-  ];
   var startScreen = document.getElementById('ss');
   var menu = document.createElement('main');
   var box = document.createElement('div');
@@ -47,8 +42,9 @@
   status.className = 'wl-status';
   status.setAttribute('role', 'status');
   status.setAttribute('aria-live', 'polite');
+  status.textContent = 'Loading languages…';
 
-  languages.forEach(function (language) {
+  function addLanguageChoice(language) {
     var button = document.createElement('button');
     var nativeName = document.createElement('span');
     var name = document.createElement('span');
@@ -64,7 +60,7 @@
       selectLanguage(language, button);
     });
     choices.appendChild(button);
-  });
+  }
 
   box.append(logo, heading, subtitle, choices, status);
   menu.appendChild(box);
@@ -74,6 +70,35 @@
   menu.addEventListener('keydown', function (event) {
     if (event.key === 'Enter') event.stopPropagation();
   });
+
+  fetch('language-index.json')
+    .then(function (response) {
+      if (!response.ok) throw new Error('Could not load the language list.');
+      return response.json();
+    })
+    .then(function (languages) {
+      var codes = new Set();
+      var valid = Array.isArray(languages) && languages.length > 0 &&
+        languages.every(function (language) {
+          var isValid = language && typeof language.code === 'string' &&
+            /^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/.test(language.code) &&
+            typeof language.name === 'string' &&
+            typeof language.nativeName === 'string' &&
+            typeof language.title === 'string' &&
+            typeof language.fontFamily === 'string' &&
+            typeof language.description === 'string' &&
+            !codes.has(language.code);
+          if (isValid) codes.add(language.code);
+          return isValid;
+        });
+      if (!valid) throw new Error('The language list is invalid.');
+
+      languages.forEach(addLanguageChoice);
+      status.textContent = '';
+    })
+    .catch(function (error) {
+      status.textContent = error.message || 'Could not load the language list.';
+    });
 
   function selectLanguage(language, selectedButton) {
     var buttons = choices.querySelectorAll('button');
