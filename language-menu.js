@@ -82,7 +82,7 @@
     });
     status.textContent = 'Loading ' + language.name + '…';
 
-    fetch('Data/' + language.code + '/translations.json')
+    fetch('Data/' + language.code + '.json')
       .then(function (response) {
         if (!response.ok) throw new Error('Could not load this language.');
         return response.json();
