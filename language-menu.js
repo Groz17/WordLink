@@ -1,0 +1,141 @@
+(function () {
+  var languages = [
+    { code: 'bn', name: 'Bengali', nativeName: 'বাংলা' },
+    { code: 'de', name: 'German', nativeName: 'Deutsch' },
+    { code: 'hi', name: 'Hindi', nativeName: 'हिन्दी' }
+  ];
+  var startScreen = document.getElementById('ss');
+  var menu = document.createElement('main');
+  var box = document.createElement('div');
+  var choices = document.createElement('div');
+  var status = document.createElement('p');
+  var style = document.createElement('style');
+
+  style.textContent = [
+    '#languageMenu .sbox{width:min(620px,calc(100% - 2rem));}',
+    '.wl-options{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.8rem;margin-top:1.5rem}',
+    '.wl-choice{display:flex;min-height:110px;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding:1rem .7rem;border:1px solid var(--bd);border-radius:14px;background:rgba(255,255,255,.03);color:var(--tx);font:inherit;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}',
+    '.wl-choice:hover,.wl-choice:focus-visible{background:rgba(232,184,75,.1);border-color:var(--acc);transform:translateY(-2px);outline:none}',
+    '.wl-choice:disabled{cursor:wait;opacity:.65}',
+    '.wl-native{font-size:1.4rem;font-weight:700;color:var(--acc)}',
+    '.wl-name{font-size:.9rem;font-weight:600}',
+    '.wl-status{min-height:1.4em;margin:.8rem 0 0;color:var(--txm);font-size:.85rem}'
+  ].join('');
+  document.head.appendChild(style);
+  document.title = 'WordLink';
+
+  menu.id = 'languageMenu';
+  menu.className = 'screen';
+  menu.setAttribute('aria-labelledby', 'languageHeading');
+  box.className = 'sbox';
+
+  var logo = document.createElement('div');
+  logo.className = 'logo';
+  logo.textContent = 'WordLink';
+  logo.style.fontFamily = "'Outfit',sans-serif";
+
+  var heading = document.createElement('h1');
+  heading.id = 'languageHeading';
+  heading.className = 'stit';
+  heading.textContent = 'Choose a language';
+
+  var subtitle = document.createElement('p');
+  subtitle.className = 'ssub';
+  subtitle.textContent = 'Select a vocabulary to start learning';
+
+  choices.className = 'wl-options';
+  status.className = 'wl-status';
+  status.setAttribute('role', 'status');
+  status.setAttribute('aria-live', 'polite');
+
+  languages.forEach(function (language) {
+    var button = document.createElement('button');
+    var nativeName = document.createElement('span');
+    var name = document.createElement('span');
+    button.className = 'wl-choice';
+    button.type = 'button';
+    button.dataset.language = language.code;
+    nativeName.className = 'wl-native';
+    nativeName.textContent = language.nativeName;
+    name.className = 'wl-name';
+    name.textContent = language.name;
+    button.append(nativeName, name);
+    button.addEventListener('click', function () {
+      selectLanguage(language, button);
+    });
+    choices.appendChild(button);
+  });
+
+  box.append(logo, heading, subtitle, choices, status);
+  menu.appendChild(box);
+  document.body.insertBefore(menu, startScreen);
+  startScreen.classList.add('hid');
+
+  menu.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter') event.stopPropagation();
+  });
+
+  function selectLanguage(language, selectedButton) {
+    var buttons = choices.querySelectorAll('button');
+    buttons.forEach(function (button) {
+      button.disabled = true;
+    });
+    status.textContent = 'Loading ' + language.name + '…';
+
+    fetch('Data/' + language.code + '/translations.json')
+      .then(function (response) {
+        if (!response.ok) throw new Error('Could not load this language.');
+        return response.json();
+      })
+      .then(function (data) {
+        if (!data.language || data.language.code !== language.code ||
+            !Array.isArray(data.rounds) || data.rounds.length === 0 ||
+            !data.rounds.every(function (round) {
+              return round && typeof round.n === 'string' &&
+                Array.isArray(round.p) && round.p.length > 0 &&
+                round.p.every(function (pair) {
+                  return Array.isArray(pair) && pair.length === 3;
+                });
+            })) {
+          throw new Error('The language data is invalid.');
+        }
+
+        window.R = data.rounds;
+        window.gameTitle = data.language.title;
+        document.title = data.language.title;
+        document.documentElement.lang = language.code;
+
+        startScreen.querySelector('.logo').textContent = data.language.nativeName;
+        startScreen.querySelector('.logo').style.fontFamily =
+          "'" + data.language.fontFamily + "',sans-serif";
+        startScreen.querySelector('.stit').textContent = data.language.title;
+        startScreen.querySelector('.ssub').textContent = data.language.description;
+        startScreen.querySelector('.how li').textContent =
+          'The highlighted ' + data.language.name + ' word is your current pick';
+
+        var stats = startScreen.querySelectorAll('.sst-v');
+        stats[0].textContent = data.rounds.length;
+        stats[1].textContent = data.rounds.reduce(function (total, round) {
+          return total + round.p.length;
+        }, 0);
+
+        var gameBrand = document.querySelector('.hbrand .hb-bn');
+        gameBrand.textContent = data.language.nativeName;
+        gameBrand.style.fontFamily = "'" + data.language.fontFamily + "',sans-serif";
+        document.getElementById('lLbl').textContent = data.language.name;
+        document.querySelectorAll('.cb,.wi-bn').forEach(function (element) {
+          element.style.fontFamily = "'" + data.language.fontFamily + "',sans-serif";
+        });
+
+        menu.classList.add('hid');
+        startScreen.classList.remove('hid');
+      })
+      .catch(function (error) {
+        status.textContent = error.message || 'Could not load this language.';
+        buttons.forEach(function (button) {
+          button.disabled = false;
+        });
+        selectedButton.focus();
+      });
+  }
+})();
