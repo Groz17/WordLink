@@ -1,0 +1,7012 @@
+{
+  "language": {
+    "code": "bn",
+    "name": "Bengali",
+    "nativeName": "বাংলা",
+    "title": "Bengali Link",
+    "fontFamily": "Noto Sans Bengali",
+    "description": "Match Bengali words with their English meanings"
+  },
+  "rounds": [
+    {
+      "n": "Common Objects",
+      "p": [
+        [
+          "বই",
+          "boi",
+          "Book"
+        ],
+        [
+          "টেবিল",
+          "tebil",
+          "Table"
+        ],
+        [
+          "চেয়ার",
+          "chayer",
+          "Chair"
+        ],
+        [
+          "আয়না",
+          "ayna",
+          "Mirror"
+        ],
+        [
+          "ছাতা",
+          "chhata",
+          "Umbrella"
+        ],
+        [
+          "বালতি",
+          "balti",
+          "Bucket"
+        ]
+      ]
+    },
+    {
+      "n": "Food Staples",
+      "p": [
+        [
+          "ভাত",
+          "bhat",
+          "Rice"
+        ],
+        [
+          "মাছ",
+          "machh",
+          "Fish"
+        ],
+        [
+          "রুটি",
+          "ruti",
+          "Bread"
+        ],
+        [
+          "ডিম",
+          "dim",
+          "Egg"
+        ],
+        [
+          "দুধ",
+          "dudh",
+          "Milk"
+        ],
+        [
+          "চিনি",
+          "chini",
+          "Sugar"
+        ]
+      ]
+    },
+    {
+      "n": "Fruits",
+      "p": [
+        [
+          "আম",
+          "aam",
+          "Mango"
+        ],
+        [
+          "কমলা",
+          "komola",
+          "Orange"
+        ],
+        [
+          "কলা",
+          "kola",
+          "Banana"
+        ],
+        [
+          "আপেল",
+          "apel",
+          "Apple"
+        ],
+        [
+          "লেবু",
+          "lebu",
+          "Lemon"
+        ],
+        [
+          "আঙুর",
+          "angur",
+          "Grape"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Utensils",
+      "p": [
+        [
+          "চামচ",
+          "chamoch",
+          "Spoon"
+        ],
+        [
+          "ছুরি",
+          "chhuri",
+          "Knife"
+        ],
+        [
+          "থালা",
+          "thala",
+          "Plate"
+        ],
+        [
+          "গ্লাস",
+          "glas",
+          "Glass"
+        ],
+        [
+          "হাঁড়ি",
+          "handi",
+          "Pot"
+        ],
+        [
+          "চুলা",
+          "chula",
+          "Stove"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Basics",
+      "p": [
+        [
+          "জামা",
+          "jama",
+          "Shirt"
+        ],
+        [
+          "প্যান্ট",
+          "pant",
+          "Pants"
+        ],
+        [
+          "জুতা",
+          "juta",
+          "Shoe"
+        ],
+        [
+          "টুপি",
+          "tupi",
+          "Cap"
+        ],
+        [
+          "জ্যাকেট",
+          "jacket",
+          "Jacket"
+        ],
+        [
+          "স্কার্ট",
+          "skirt",
+          "Skirt"
+        ]
+      ]
+    },
+    {
+      "n": "Household Items",
+      "p": [
+        [
+          "দরজা",
+          "dorja",
+          "Door"
+        ],
+        [
+          "জানালা",
+          "janala",
+          "Window"
+        ],
+        [
+          "বিছানা",
+          "bichhana",
+          "Bed"
+        ],
+        [
+          "বালিশ",
+          "balish",
+          "Pillow"
+        ],
+        [
+          "কম্বল",
+          "kombol",
+          "Blanket"
+        ],
+        [
+          "দেয়াল",
+          "deyal",
+          "Wall"
+        ]
+      ]
+    },
+    {
+      "n": "Stationery",
+      "p": [
+        [
+          "কলম",
+          "kolom",
+          "Pen"
+        ],
+        [
+          "কাগজ",
+          "kagoj",
+          "Paper"
+        ],
+        [
+          "ব্যাগ",
+          "bag",
+          "Bag"
+        ],
+        [
+          "পেন্সিল",
+          "pensil",
+          "Pencil"
+        ],
+        [
+          "রাবার",
+          "rabar",
+          "Eraser"
+        ],
+        [
+          "স্কেল",
+          "skel",
+          "Ruler"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Items",
+      "p": [
+        [
+          "ফোন",
+          "phon",
+          "Phone"
+        ],
+        [
+          "চাবি",
+          "chabi",
+          "Key"
+        ],
+        [
+          "ঘড়ি",
+          "ghori",
+          "Watch"
+        ],
+        [
+          "পার্স",
+          "pars",
+          "Purse"
+        ],
+        [
+          "চশমা",
+          "choshma",
+          "Glasses"
+        ],
+        [
+          "আংটি",
+          "angti",
+          "Ring"
+        ]
+      ]
+    },
+    {
+      "n": "Simple Adjectives",
+      "p": [
+        [
+          "বড়",
+          "boro",
+          "Big"
+        ],
+        [
+          "ছোট",
+          "choto",
+          "Small"
+        ],
+        [
+          "নতুন",
+          "notun",
+          "New"
+        ],
+        [
+          "পুরোনো",
+          "purono",
+          "Old"
+        ],
+        [
+          "ভালো",
+          "valo",
+          "Good"
+        ],
+        [
+          "খারাপ",
+          "kharap",
+          "Bad"
+        ]
+      ]
+    },
+    {
+      "n": "Around Town",
+      "p": [
+        [
+          "বাজার",
+          "bazar",
+          "Market"
+        ],
+        [
+          "দোকান",
+          "dokan",
+          "Shop"
+        ],
+        [
+          "রাস্তা",
+          "rasta",
+          "Road"
+        ],
+        [
+          "ব্রিজ",
+          "brij",
+          "Bridge"
+        ],
+        [
+          "পার্ক",
+          "park",
+          "Park"
+        ],
+        [
+          "হাসপাতাল",
+          "hashpatal",
+          "Hospital"
+        ]
+      ]
+    },
+    {
+      "n": "More Foods",
+      "p": [
+        [
+          "মাংস",
+          "mangsho",
+          "Meat"
+        ],
+        [
+          "চিকেন",
+          "chicken",
+          "Chicken"
+        ],
+        [
+          "ডাল",
+          "dal",
+          "Lentils"
+        ],
+        [
+          "সবজি",
+          "shobji",
+          "Vegetables"
+        ],
+        [
+          "মিষ্টি",
+          "mishti",
+          "Sweets"
+        ],
+        [
+          "নুডলস",
+          "nuduls",
+          "Noodles"
+        ]
+      ]
+    },
+    {
+      "n": "Beverages",
+      "p": [
+        [
+          "চা",
+          "cha",
+          "Tea"
+        ],
+        [
+          "কফি",
+          "kofi",
+          "Coffee"
+        ],
+        [
+          "জুস",
+          "jus",
+          "Juice"
+        ],
+        [
+          "পানি",
+          "pani",
+          "Water"
+        ],
+        [
+          "লস্যি",
+          "lassi",
+          "Lassi"
+        ],
+        [
+          "শরবত",
+          "shorbot",
+          "Cold drink"
+        ]
+      ]
+    },
+    {
+      "n": "Daily Actions",
+      "p": [
+        [
+          "খাওয়া",
+          "khaoa",
+          "To eat"
+        ],
+        [
+          "পান করা",
+          "pan kora",
+          "To drink"
+        ],
+        [
+          "ঘুমানো",
+          "ghumano",
+          "To sleep"
+        ],
+        [
+          "হাঁটা",
+          "hata",
+          "To walk"
+        ],
+        [
+          "দৌড়ানো",
+          "dourano",
+          "To run"
+        ],
+        [
+          "বসা",
+          "bosa",
+          "To sit"
+        ]
+      ]
+    },
+    {
+      "n": "Time Words",
+      "p": [
+        [
+          "আজ",
+          "aj",
+          "Today"
+        ],
+        [
+          "কাল",
+          "kal",
+          "Tomorrow"
+        ],
+        [
+          "গতকাল",
+          "gotokal",
+          "Yesterday"
+        ],
+        [
+          "সকাল",
+          "sokal",
+          "Morning"
+        ],
+        [
+          "দুপুর",
+          "dupur",
+          "Noon"
+        ],
+        [
+          "রাত",
+          "rat",
+          "Night"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Basics",
+      "p": [
+        [
+          "বৃষ্টি",
+          "brishti",
+          "Rain"
+        ],
+        [
+          "রোদ",
+          "rod",
+          "Sunshine"
+        ],
+        [
+          "মেঘ",
+          "megh",
+          "Cloud"
+        ],
+        [
+          "বাতাস",
+          "batas",
+          "Wind"
+        ],
+        [
+          "গরম",
+          "gorom",
+          "Hot"
+        ],
+        [
+          "ঠান্ডা",
+          "thanda",
+          "Cold"
+        ]
+      ]
+    },
+    {
+      "n": "Transport",
+      "p": [
+        [
+          "গাড়ি",
+          "gari",
+          "Car"
+        ],
+        [
+          "বাস",
+          "bas",
+          "Bus"
+        ],
+        [
+          "ট্রেন",
+          "tren",
+          "Train"
+        ],
+        [
+          "বিমান",
+          "biman",
+          "Airplane"
+        ],
+        [
+          "নৌকা",
+          "nouka",
+          "Boat"
+        ],
+        [
+          "সাইকেল",
+          "saikel",
+          "Cycle"
+        ]
+      ]
+    },
+    {
+      "n": "Common Animals",
+      "p": [
+        [
+          "কুকুর",
+          "kukur",
+          "Dog"
+        ],
+        [
+          "বিড়াল",
+          "biral",
+          "Cat"
+        ],
+        [
+          "গরু",
+          "goru",
+          "Cow"
+        ],
+        [
+          "ছাগল",
+          "chagol",
+          "Goat"
+        ],
+        [
+          "মোরগ",
+          "morog",
+          "Rooster"
+        ],
+        [
+          "হাঁস",
+          "hash",
+          "Duck"
+        ]
+      ]
+    },
+    {
+      "n": "Colors",
+      "p": [
+        [
+          "লাল",
+          "lal",
+          "Red"
+        ],
+        [
+          "নীল",
+          "nil",
+          "Blue"
+        ],
+        [
+          "সবুজ",
+          "shobuj",
+          "Green"
+        ],
+        [
+          "হলুদ",
+          "holud",
+          "Yellow"
+        ],
+        [
+          "সাদা",
+          "shada",
+          "White"
+        ],
+        [
+          "কালো",
+          "kalo",
+          "Black"
+        ]
+      ]
+    },
+    {
+      "n": "Body Parts",
+      "p": [
+        [
+          "মাথা",
+          "matha",
+          "Head"
+        ],
+        [
+          "চোখ",
+          "chok",
+          "Eye"
+        ],
+        [
+          "নাক",
+          "nak",
+          "Nose"
+        ],
+        [
+          "কান",
+          "kan",
+          "Ear"
+        ],
+        [
+          "মুখ",
+          "mukh",
+          "Mouth"
+        ],
+        [
+          "হাত",
+          "hat",
+          "Hand"
+        ]
+      ]
+    },
+    {
+      "n": "Nuclear Family",
+      "p": [
+        [
+          "বাবা",
+          "baba",
+          "Father"
+        ],
+        [
+          "মা",
+          "ma",
+          "Mother"
+        ],
+        [
+          "ভাই",
+          "bhai",
+          "Brother"
+        ],
+        [
+          "বোন",
+          "bon",
+          "Sister"
+        ],
+        [
+          "ছেলে",
+          "chhele",
+          "Son"
+        ],
+        [
+          "মেয়ে",
+          "meye",
+          "Daughter"
+        ]
+      ]
+    },
+    {
+      "n": "Vegetables",
+      "p": [
+        [
+          "আলু",
+          "alu",
+          "Potato"
+        ],
+        [
+          "পেঁয়াজ",
+          "peyaj",
+          "Onion"
+        ],
+        [
+          "রসুন",
+          "roshun",
+          "Garlic"
+        ],
+        [
+          "লাউ",
+          "lau",
+          "Bottle gourd"
+        ],
+        [
+          "কাঁচকলা",
+          "kanchkala",
+          "Raw banana"
+        ],
+        [
+          "মুলা",
+          "mula",
+          "Radish"
+        ]
+      ]
+    },
+    {
+      "n": "Spices",
+      "p": [
+        [
+          "হলুদ গুঁড়া",
+          "holud gura",
+          "Turmeric powder"
+        ],
+        [
+          "মরিচ",
+          "morich",
+          "Chili"
+        ],
+        [
+          "জিরা",
+          "jira",
+          "Cumin"
+        ],
+        [
+          "ধনে",
+          "dhone",
+          "Coriander"
+        ],
+        [
+          "তেল",
+          "tel",
+          "Oil"
+        ],
+        [
+          "নুন",
+          "noon",
+          "Salt"
+        ]
+      ]
+    },
+    {
+      "n": "Cooking Methods",
+      "p": [
+        [
+          "ভাজা",
+          "vaja",
+          "Fried"
+        ],
+        [
+          "রান্না",
+          "ranna",
+          "Cooked"
+        ],
+        [
+          "পোড়া",
+          "pora",
+          "Burnt"
+        ],
+        [
+          "কাঁচা",
+          "kancha",
+          "Raw"
+        ],
+        [
+          "তাজা",
+          "taja",
+          "Fresh"
+        ],
+        [
+          "পাতলা",
+          "patla",
+          "Thin / watery"
+        ]
+      ]
+    },
+    {
+      "n": "Furniture",
+      "p": [
+        [
+          "আলমারি",
+          "almari",
+          "Wardrobe"
+        ],
+        [
+          "টেবিল ল্যাম্প",
+          "tebil lamp",
+          "Table lamp"
+        ],
+        [
+          "সোফা",
+          "sofa",
+          "Sofa"
+        ],
+        [
+          "কার্পেট",
+          "karpet",
+          "Carpet"
+        ],
+        [
+          "পর্দা",
+          "porda",
+          "Curtain"
+        ],
+        [
+          "ঝাড়বাতি",
+          "jharbati",
+          "Chandelier"
+        ]
+      ]
+    },
+    {
+      "n": "Rooms",
+      "p": [
+        [
+          "রান্নাঘর",
+          "rannaghor",
+          "Kitchen"
+        ],
+        [
+          "বাথরুম",
+          "bathrum",
+          "Bathroom"
+        ],
+        [
+          "ড্রইংরুম",
+          "drawing room",
+          "Drawing room"
+        ],
+        [
+          "বারান্দা",
+          "baranda",
+          "Veranda"
+        ],
+        [
+          "ছাদ",
+          "chad",
+          "Rooftop"
+        ],
+        [
+          "গ্যারেজ",
+          "garage",
+          "Garage"
+        ]
+      ]
+    },
+    {
+      "n": "Garden",
+      "p": [
+        [
+          "ফুল",
+          "phul",
+          "Flower"
+        ],
+        [
+          "গাছ",
+          "gachh",
+          "Tree"
+        ],
+        [
+          "ঘাস",
+          "ghas",
+          "Grass"
+        ],
+        [
+          "লতা",
+          "lata",
+          "Vine"
+        ],
+        [
+          "বীজ",
+          "bij",
+          "Seed"
+        ],
+        [
+          "মাটি",
+          "mati",
+          "Soil"
+        ]
+      ]
+    },
+    {
+      "n": "Quantity Words",
+      "p": [
+        [
+          "একটা",
+          "ekta",
+          "One item"
+        ],
+        [
+          "দুইটা",
+          "duita",
+          "Two items"
+        ],
+        [
+          "কয়েকটা",
+          "koekta",
+          "Several"
+        ],
+        [
+          "অনেক",
+          "onek",
+          "Many"
+        ],
+        [
+          "কম",
+          "kom",
+          "Few"
+        ],
+        [
+          "সব",
+          "shob",
+          "All"
+        ]
+      ]
+    },
+    {
+      "n": "Directions",
+      "p": [
+        [
+          "উত্তর",
+          "uttar",
+          "North"
+        ],
+        [
+          "দক্ষিণ",
+          "dakkhin",
+          "South"
+        ],
+        [
+          "পূর্ব",
+          "purbo",
+          "East"
+        ],
+        [
+          "পশ্চিম",
+          "poshchim",
+          "West"
+        ],
+        [
+          "উপর",
+          "upor",
+          "Up"
+        ],
+        [
+          "নিচ",
+          "nich",
+          "Down"
+        ]
+      ]
+    },
+    {
+      "n": "More Animals",
+      "p": [
+        [
+          "হাতি",
+          "hati",
+          "Elephant"
+        ],
+        [
+          "বাঘ",
+          "bagh",
+          "Tiger"
+        ],
+        [
+          "সিংহ",
+          "shingho",
+          "Lion"
+        ],
+        [
+          "কাক",
+          "kak",
+          "Crow"
+        ],
+        [
+          "সাপ",
+          "sap",
+          "Snake"
+        ],
+        [
+          "কচ্ছপ",
+          "kochhop",
+          "Turtle"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Basics",
+      "p": [
+        [
+          "নদী",
+          "nodi",
+          "River"
+        ],
+        [
+          "সাগর",
+          "sagar",
+          "Sea"
+        ],
+        [
+          "আকাশ",
+          "akash",
+          "Sky"
+        ],
+        [
+          "সূর্য",
+          "shurjo",
+          "Sun"
+        ],
+        [
+          "চাঁদ",
+          "chand",
+          "Moon"
+        ],
+        [
+          "তারা",
+          "tara",
+          "Star"
+        ]
+      ]
+    },
+    {
+      "n": "Generations",
+      "p": [
+        [
+          "দাদু",
+          "dadu",
+          "Grandfather"
+        ],
+        [
+          "ঠাকুরমা",
+          "thakurma",
+          "Grandmother"
+        ],
+        [
+          "নাতি",
+          "nati",
+          "Grandson"
+        ],
+        [
+          "নাতনি",
+          "natni",
+          "Granddaughter"
+        ],
+        [
+          "পুত্র",
+          "putro",
+          "Son"
+        ],
+        [
+          "সন্তান",
+          "sontan",
+          "Child / offspring"
+        ]
+      ]
+    },
+    {
+      "n": "Body Advanced",
+      "p": [
+        [
+          "পিঠ",
+          "pith",
+          "Back"
+        ],
+        [
+          "কোমর",
+          "komor",
+          "Waist"
+        ],
+        [
+          "কাঁধ",
+          "kandh",
+          "Shoulder"
+        ],
+        [
+          "হাঁটু",
+          "hatu",
+          "Knee"
+        ],
+        [
+          "পা",
+          "pa",
+          "Leg"
+        ],
+        [
+          "আঙুল",
+          "angul",
+          "Finger"
+        ]
+      ]
+    },
+    {
+      "n": "Health",
+      "p": [
+        [
+          "ওষুধ",
+          "oshudh",
+          "Medicine"
+        ],
+        [
+          "ব্যথা",
+          "betha",
+          "Pain"
+        ],
+        [
+          "জ্বর",
+          "jor",
+          "Fever"
+        ],
+        [
+          "কাশি",
+          "kashi",
+          "Cough"
+        ],
+        [
+          "সর্দি",
+          "shordi",
+          "Cold"
+        ],
+        [
+          "পেট খারাপ",
+          "pet kharap",
+          "Upset stomach"
+        ]
+      ]
+    },
+    {
+      "n": "Basic Emotions",
+      "p": [
+        [
+          "খুশি",
+          "khushi",
+          "Happy"
+        ],
+        [
+          "দুঃখ",
+          "dukkho",
+          "Sad"
+        ],
+        [
+          "ভয়",
+          "bhoy",
+          "Fear"
+        ],
+        [
+          "রাগ",
+          "rag",
+          "Anger"
+        ],
+        [
+          "অবাক",
+          "obak",
+          "Surprised"
+        ],
+        [
+          "বিরক্ত",
+          "birokto",
+          "Annoyed"
+        ]
+      ]
+    },
+    {
+      "n": "Personality",
+      "p": [
+        [
+          "বুদ্ধিমান",
+          "buddhiman",
+          "Intelligent"
+        ],
+        [
+          "দয়ালু",
+          "dayalu",
+          "Kind-hearted"
+        ],
+        [
+          "লোভী",
+          "lobhi",
+          "Greedy"
+        ],
+        [
+          "সাহসী",
+          "shahoshi",
+          "Brave"
+        ],
+        [
+          "অলস",
+          "olas",
+          "Lazy"
+        ],
+        [
+          "বিনয়ী",
+          "binoyi",
+          "Humble"
+        ]
+      ]
+    },
+    {
+      "n": "Social Actions",
+      "p": [
+        [
+          "কথা বলা",
+          "kotha bola",
+          "To talk"
+        ],
+        [
+          "শোনা",
+          "shona",
+          "To listen"
+        ],
+        [
+          "দেখা",
+          "dekha",
+          "To see"
+        ],
+        [
+          "বুঝা",
+          "bujha",
+          "To understand"
+        ],
+        [
+          "ভুলা",
+          "bhula",
+          "To forget"
+        ],
+        [
+          "মনে রাখা",
+          "mone rakha",
+          "To remember"
+        ]
+      ]
+    },
+    {
+      "n": "School Life",
+      "p": [
+        [
+          "পড়া",
+          "pora",
+          "To study"
+        ],
+        [
+          "লেখা",
+          "lekha",
+          "To write"
+        ],
+        [
+          "ক্লাস",
+          "class",
+          "Class"
+        ],
+        [
+          "ছুটি",
+          "chhuti",
+          "Holiday"
+        ],
+        [
+          "হোমওয়ার্ক",
+          "homework",
+          "Homework"
+        ],
+        [
+          "পাঠ",
+          "path",
+          "Lesson"
+        ]
+      ]
+    },
+    {
+      "n": "Office",
+      "p": [
+        [
+          "অফিস",
+          "ofis",
+          "Office"
+        ],
+        [
+          "মিটিং",
+          "miting",
+          "Meeting"
+        ],
+        [
+          "প্রজেক্ট",
+          "projekto",
+          "Project"
+        ],
+        [
+          "ডেডলাইন",
+          "deadline",
+          "Deadline"
+        ],
+        [
+          "বস",
+          "boss",
+          "Boss"
+        ],
+        [
+          "সহকর্মী",
+          "sohokormi",
+          "Colleague"
+        ]
+      ]
+    },
+    {
+      "n": "Technology",
+      "p": [
+        [
+          "কম্পিউটার",
+          "kompiuter",
+          "Computer"
+        ],
+        [
+          "ইন্টারনেট",
+          "internet",
+          "Internet"
+        ],
+        [
+          "ওয়েবসাইট",
+          "website",
+          "Website"
+        ],
+        [
+          "ইমেইল",
+          "email",
+          "Email"
+        ],
+        [
+          "পাসওয়ার্ড",
+          "password",
+          "Password"
+        ],
+        [
+          "স্ক্রিন",
+          "screen",
+          "Screen"
+        ]
+      ]
+    },
+    {
+      "n": "Communication",
+      "p": [
+        [
+          "চিঠি",
+          "chithi",
+          "Letter"
+        ],
+        [
+          "খবর",
+          "khobor",
+          "News"
+        ],
+        [
+          "বার্তা",
+          "barta",
+          "Message"
+        ],
+        [
+          "ফোন কল",
+          "phon call",
+          "Phone call"
+        ],
+        [
+          "ভিডিও কল",
+          "vido call",
+          "Video call"
+        ],
+        [
+          "নোটিশ",
+          "notish",
+          "Notice"
+        ]
+      ]
+    },
+    {
+      "n": "Skilled Professions",
+      "p": [
+        [
+          "ডাক্তার",
+          "daktar",
+          "Doctor"
+        ],
+        [
+          "প্রকৌশলী",
+          "prokaushali",
+          "Engineer"
+        ],
+        [
+          "উকিল",
+          "ukil",
+          "Lawyer"
+        ],
+        [
+          "নার্স",
+          "nars",
+          "Nurse"
+        ],
+        [
+          "শিল্পী",
+          "shilpi",
+          "Artist"
+        ],
+        [
+          "লেখক",
+          "lekhok",
+          "Writer"
+        ]
+      ]
+    },
+    {
+      "n": "Government",
+      "p": [
+        [
+          "সরকার",
+          "shorkar",
+          "Government"
+        ],
+        [
+          "নির্বাচন",
+          "nirbachon",
+          "Election"
+        ],
+        [
+          "ভোট",
+          "vot",
+          "Vote"
+        ],
+        [
+          "রাষ্ট্রপতি",
+          "rashtrapati",
+          "President"
+        ],
+        [
+          "মন্ত্রী",
+          "montri",
+          "Minister"
+        ],
+        [
+          "সংসদ",
+          "shongshod",
+          "Parliament"
+        ]
+      ]
+    },
+    {
+      "n": "Safety",
+      "p": [
+        [
+          "চুরি",
+          "churi",
+          "Theft"
+        ],
+        [
+          "দুর্ঘটনা",
+          "durghotna",
+          "Accident"
+        ],
+        [
+          "জরুরি",
+          "joruri",
+          "Emergency"
+        ],
+        [
+          "নিরাপত্তা",
+          "nirapotta",
+          "Safety"
+        ],
+        [
+          "উদ্ধার",
+          "uddhar",
+          "Rescue"
+        ],
+        [
+          "সতর্কতা",
+          "sotarkota",
+          "Alertness"
+        ]
+      ]
+    },
+    {
+      "n": "Trade",
+      "p": [
+        [
+          "ব্যবসা",
+          "byobsha",
+          "Business"
+        ],
+        [
+          "দোকানদার",
+          "dokandar",
+          "Shopkeeper"
+        ],
+        [
+          "ক্রেতা",
+          "kreta",
+          "Buyer"
+        ],
+        [
+          "বিক্রেতা",
+          "bikreta",
+          "Seller"
+        ],
+        [
+          "মূল্য",
+          "mulyo",
+          "Price"
+        ],
+        [
+          "চুক্তি",
+          "chukti",
+          "Agreement"
+        ]
+      ]
+    },
+    {
+      "n": "Banking",
+      "p": [
+        [
+          "টাকা",
+          "taka",
+          "Money"
+        ],
+        [
+          "ব্যাংক",
+          "bank",
+          "Bank"
+        ],
+        [
+          "অ্যাকাউন্ট",
+          "account",
+          "Account"
+        ],
+        [
+          "উত্তোলন",
+          "uttolon",
+          "Withdrawal"
+        ],
+        [
+          "জমা",
+          "joma",
+          "Deposit"
+        ],
+        [
+          "হিসাব",
+          "hisab",
+          "Accounting"
+        ]
+      ]
+    },
+    {
+      "n": "Landforms",
+      "p": [
+        [
+          "দ্বীপ",
+          "dwip",
+          "Island"
+        ],
+        [
+          "জলপ্রপাত",
+          "jolopropat",
+          "Waterfall"
+        ],
+        [
+          "হ্রদ",
+          "hrad",
+          "Lake"
+        ],
+        [
+          "মালভূমি",
+          "malbhumi",
+          "Plateau"
+        ],
+        [
+          "উপকূল",
+          "upokul",
+          "Coast"
+        ],
+        [
+          "প্রণালী",
+          "pronali",
+          "Strait"
+        ]
+      ]
+    },
+    {
+      "n": "Places",
+      "p": [
+        [
+          "ভারত",
+          "bharat",
+          "India"
+        ],
+        [
+          "বাংলাদেশ",
+          "bangladesh",
+          "Bangladesh"
+        ],
+        [
+          "ঢাকা",
+          "dhaka",
+          "Dhaka"
+        ],
+        [
+          "কলকাতা",
+          "kolkata",
+          "Kolkata"
+        ],
+        [
+          "লন্ডন",
+          "london",
+          "London"
+        ],
+        [
+          "নিউইয়র্ক",
+          "niuyork",
+          "New York"
+        ]
+      ]
+    },
+    {
+      "n": "Worship",
+      "p": [
+        [
+          "মন্দির",
+          "mondir",
+          "Temple"
+        ],
+        [
+          "মসজিদ",
+          "mosjid",
+          "Mosque"
+        ],
+        [
+          "গির্জা",
+          "girja",
+          "Church"
+        ],
+        [
+          "প্রার্থনা",
+          "prarthona",
+          "Prayer"
+        ],
+        [
+          "ধর্ম",
+          "dhormo",
+          "Religion"
+        ],
+        [
+          "উপাসনা",
+          "upasona",
+          "Worship"
+        ]
+      ]
+    },
+    {
+      "n": "Festivals",
+      "p": [
+        [
+          "পূজা",
+          "puja",
+          "Worship ceremony"
+        ],
+        [
+          "ঈদ",
+          "eid",
+          "Eid"
+        ],
+        [
+          "বড়দিন",
+          "borodin",
+          "Christmas"
+        ],
+        [
+          "নববর্ষ",
+          "noboborsho",
+          "New Year"
+        ],
+        [
+          "আতশবাজি",
+          "atoshbaji",
+          "Fireworks"
+        ],
+        [
+          "অনুষ্ঠান",
+          "onushthan",
+          "Ceremony"
+        ]
+      ]
+    },
+    {
+      "n": "Creativity",
+      "p": [
+        [
+          "ছবি",
+          "chhobi",
+          "Picture"
+        ],
+        [
+          "আঁকা",
+          "anka",
+          "To draw"
+        ],
+        [
+          "গান",
+          "gaan",
+          "Song"
+        ],
+        [
+          "বাজানো",
+          "bajano",
+          "To play instrument"
+        ],
+        [
+          "নাচ",
+          "nach",
+          "To dance"
+        ],
+        [
+          "তৈরি করা",
+          "tairi kora",
+          "To create"
+        ]
+      ]
+    },
+    {
+      "n": "Taste and Texture",
+      "p": [
+        [
+          "চিটচিটে",
+          "chitchite",
+          "Sticky"
+        ],
+        [
+          "টক",
+          "tok",
+          "Sour"
+        ],
+        [
+          "নোনতা",
+          "nonota",
+          "Salty"
+        ],
+        [
+          "ঝাল",
+          "jhal",
+          "Spicy"
+        ],
+        [
+          "তুলতুলে",
+          "tultule",
+          "Soft"
+        ],
+        [
+          "শক্ত",
+          "shokto",
+          "Hard"
+        ]
+      ]
+    },
+    {
+      "n": "Construction",
+      "p": [
+        [
+          "ইট",
+          "it",
+          "Brick"
+        ],
+        [
+          "সিমেন্ট",
+          "siment",
+          "Cement"
+        ],
+        [
+          "বালু",
+          "balu",
+          "Sand"
+        ],
+        [
+          "লোহা",
+          "loha",
+          "Iron"
+        ],
+        [
+          "কাঠ",
+          "kath",
+          "Wood"
+        ],
+        [
+          "রং",
+          "ron",
+          "Paint"
+        ]
+      ]
+    },
+    {
+      "n": "Senses",
+      "p": [
+        [
+          "গন্ধ",
+          "gondh",
+          "Smell"
+        ],
+        [
+          "স্বাদ",
+          "shad",
+          "Taste"
+        ],
+        [
+          "স্পর্শ",
+          "sporsho",
+          "Touch"
+        ],
+        [
+          "শব্দ",
+          "shobdo",
+          "Sound"
+        ],
+        [
+          "দৃষ্টি",
+          "drishti",
+          "Sight"
+        ],
+        [
+          "শ্রবণ",
+          "shrobon",
+          "Hearing"
+        ]
+      ]
+    },
+    {
+      "n": "Travel",
+      "p": [
+        [
+          "টিকিট",
+          "tiket",
+          "Ticket"
+        ],
+        [
+          "পাসপোর্ট",
+          "passport",
+          "Passport"
+        ],
+        [
+          "ভিসা",
+          "visa",
+          "Visa"
+        ],
+        [
+          "হোটেল",
+          "hotel",
+          "Hotel"
+        ],
+        [
+          "লাগেজ",
+          "luggage",
+          "Luggage"
+        ],
+        [
+          "ভ্রমণ",
+          "bhromon",
+          "Journey"
+        ]
+      ]
+    },
+    {
+      "n": "Sports",
+      "p": [
+        [
+          "খেলা",
+          "khela",
+          "Game"
+        ],
+        [
+          "ক্রিকেট",
+          "cricket",
+          "Cricket"
+        ],
+        [
+          "ফুটবল",
+          "football",
+          "Football"
+        ],
+        [
+          "দল",
+          "dol",
+          "Team"
+        ],
+        [
+          "প্রতিযোগিতা",
+          "protijogita",
+          "Competition"
+        ],
+        [
+          "চ্যাম্পিয়ন",
+          "champion",
+          "Champion"
+        ]
+      ]
+    },
+    {
+      "n": "Instruments",
+      "p": [
+        [
+          "তবলা",
+          "tabla",
+          "Tabla"
+        ],
+        [
+          "হারমোনিয়াম",
+          "harmonium",
+          "Harmonium"
+        ],
+        [
+          "বাঁশি",
+          "banshi",
+          "Flute"
+        ],
+        [
+          "সেতার",
+          "setar",
+          "Sitar"
+        ],
+        [
+          "ঢোল",
+          "dhol",
+          "Drum"
+        ],
+        [
+          "বেহালা",
+          "behala",
+          "Violin"
+        ]
+      ]
+    },
+    {
+      "n": "Agriculture",
+      "p": [
+        [
+          "চাষ",
+          "chash",
+          "Cultivation"
+        ],
+        [
+          "ফসল",
+          "foshol",
+          "Crop"
+        ],
+        [
+          "জমি",
+          "jomi",
+          "Land"
+        ],
+        [
+          "সেচ",
+          "shech",
+          "Irrigation"
+        ],
+        [
+          "কৃষি",
+          "krishi",
+          "Agriculture"
+        ],
+        [
+          "ফলন",
+          "pholon",
+          "Harvest"
+        ]
+      ]
+    },
+    {
+      "n": "Measurements",
+      "p": [
+        [
+          "দৈর্ঘ্য",
+          "doirgho",
+          "Length"
+        ],
+        [
+          "প্রস্থ",
+          "prostho",
+          "Width"
+        ],
+        [
+          "উচ্চতা",
+          "uchchota",
+          "Height"
+        ],
+        [
+          "ওজন",
+          "ozon",
+          "Weight"
+        ],
+        [
+          "আয়তন",
+          "ayoton",
+          "Volume"
+        ],
+        [
+          "তাপমাত্রা",
+          "tapmatra",
+          "Temperature"
+        ]
+      ]
+    },
+    {
+      "n": "Food Prep",
+      "p": [
+        [
+          "মেশানো",
+          "meshano",
+          "To mix"
+        ],
+        [
+          "কাটা",
+          "kata",
+          "To cut"
+        ],
+        [
+          "বাটা",
+          "bata",
+          "To mash"
+        ],
+        [
+          "ছাঁকা",
+          "chanka",
+          "To strain"
+        ],
+        [
+          "জমানো",
+          "jamano",
+          "To set"
+        ],
+        [
+          "গরম করা",
+          "gorom kora",
+          "To heat"
+        ]
+      ]
+    },
+    {
+      "n": "Social Issues",
+      "p": [
+        [
+          "দারিদ্র্য",
+          "daridryo",
+          "Poverty"
+        ],
+        [
+          "বেকারত্ব",
+          "bekartto",
+          "Unemployment"
+        ],
+        [
+          "শিক্ষা",
+          "shikkha",
+          "Education"
+        ],
+        [
+          "স্বাস্থ্য",
+          "shasthyo",
+          "Health"
+        ],
+        [
+          "পরিবেশ",
+          "poribesh",
+          "Environment"
+        ],
+        [
+          "দূষণ",
+          "dushon",
+          "Pollution"
+        ]
+      ]
+    },
+    {
+      "n": "Fitness",
+      "p": [
+        [
+          "ব্যায়াম",
+          "bayam",
+          "Exercise"
+        ],
+        [
+          "দৌড়",
+          "dour",
+          "Running"
+        ],
+        [
+          "সাঁতার",
+          "satar",
+          "Swimming"
+        ],
+        [
+          "জিম",
+          "jim",
+          "Gym"
+        ],
+        [
+          "যোগব্যায়াম",
+          "yogbayam",
+          "Yoga"
+        ],
+        [
+          "পেশি গড়া",
+          "peshi gora",
+          "Bodybuilding"
+        ]
+      ]
+    },
+    {
+      "n": "Maritime",
+      "p": [
+        [
+          "জাহাজ",
+          "jahaz",
+          "Ship"
+        ],
+        [
+          "নাবিক",
+          "nabik",
+          "Sailor"
+        ],
+        [
+          "বন্দর",
+          "bondor",
+          "Port"
+        ],
+        [
+          "নোঙর",
+          "nongor",
+          "Anchor"
+        ],
+        [
+          "জোয়ার",
+          "joyar",
+          "Tide"
+        ],
+        [
+          "লাইটহাউস",
+          "lighthouse",
+          "Lighthouse"
+        ]
+      ]
+    },
+    {
+      "n": "Cinema",
+      "p": [
+        [
+          "সিনেমা",
+          "cinema",
+          "Cinema"
+        ],
+        [
+          "চলচ্চিত্র",
+          "cholchitra",
+          "Film"
+        ],
+        [
+          "অভিনেতা",
+          "abhineta",
+          "Actor"
+        ],
+        [
+          "অভিনেত্রী",
+          "abhinetri",
+          "Actress"
+        ],
+        [
+          "পরিচালক",
+          "porichalak",
+          "Director"
+        ],
+        [
+          "চিত্রনাট্য",
+          "chitranatya",
+          "Screenplay"
+        ]
+      ]
+    },
+    {
+      "n": "Science",
+      "p": [
+        [
+          "পরীক্ষাগার",
+          "porikkhagar",
+          "Laboratory"
+        ],
+        [
+          "পরমাণু",
+          "porimanu",
+          "Atom"
+        ],
+        [
+          "অণু",
+          "onu",
+          "Molecule"
+        ],
+        [
+          "শক্তি",
+          "shokti",
+          "Energy"
+        ],
+        [
+          "বিকিরণ",
+          "bikiran",
+          "Radiation"
+        ],
+        [
+          "পরীক্ষণ",
+          "porikkhon",
+          "Experiment"
+        ]
+      ]
+    },
+    {
+      "n": "Politics",
+      "p": [
+        [
+          "গণতন্ত্র",
+          "gonotontro",
+          "Democracy"
+        ],
+        [
+          "স্বৈরাচার",
+          "shoirachar",
+          "Dictatorship"
+        ],
+        [
+          "বিপ্লব",
+          "biplob",
+          "Revolution"
+        ],
+        [
+          "সংস্কার",
+          "shongskar",
+          "Reform"
+        ],
+        [
+          "প্রতিরোধ",
+          "protirodh",
+          "Resistance"
+        ],
+        [
+          "আন্দোলন",
+          "andolon",
+          "Movement"
+        ]
+      ]
+    },
+    {
+      "n": "Economics",
+      "p": [
+        [
+          "উৎপাদন",
+          "utpadon",
+          "Production"
+        ],
+        [
+          "ভোগ",
+          "bhog",
+          "Consumption"
+        ],
+        [
+          "বাজারজাতকরণ",
+          "bazarjatokoron",
+          "Marketing"
+        ],
+        [
+          "রপ্তানি",
+          "roptani",
+          "Export"
+        ],
+        [
+          "আমদানি",
+          "amadani",
+          "Import"
+        ],
+        [
+          "মুদ্রাস্ফীতি",
+          "mudrasphiti",
+          "Inflation"
+        ]
+      ]
+    },
+    {
+      "n": "Environment",
+      "p": [
+        [
+          "জলবায়ু",
+          "jolbayu",
+          "Climate"
+        ],
+        [
+          "বন উজাড়",
+          "bon ujar",
+          "Deforestation"
+        ],
+        [
+          "জীববৈচিত্র্য",
+          "jiboboichitro",
+          "Biodiversity"
+        ],
+        [
+          "বাস্তুতন্ত্র",
+          "bastutontro",
+          "Ecosystem"
+        ],
+        [
+          "টেকসই",
+          "teksai",
+          "Sustainable"
+        ],
+        [
+          "অরণ্যায়ন",
+          "oronnayon",
+          "Afforestation"
+        ]
+      ]
+    },
+    {
+      "n": "History",
+      "p": [
+        [
+          "প্রাচীন",
+          "prachin",
+          "Ancient"
+        ],
+        [
+          "প্রত্নতত্ত্ব",
+          "protontotto",
+          "Archaeology"
+        ],
+        [
+          "সভ্যতা",
+          "shobota",
+          "Civilization"
+        ],
+        [
+          "রাজবংশ",
+          "rojbongsho",
+          "Dynasty"
+        ],
+        [
+          "স্বাধীনতা সংগ্রাম",
+          "shadhinota shonggram",
+          "Independence struggle"
+        ],
+        [
+          "স্মারক",
+          "smarak",
+          "Monument"
+        ]
+      ]
+    },
+    {
+      "n": "Culture",
+      "p": [
+        [
+          "ঐতিহ্য",
+          "oitihyo",
+          "Heritage"
+        ],
+        [
+          "রীতি",
+          "riti",
+          "Custom"
+        ],
+        [
+          "প্রথা",
+          "protha",
+          "Tradition"
+        ],
+        [
+          "লোকসংস্কৃতি",
+          "lokoshongskriti",
+          "Folk culture"
+        ],
+        [
+          "আচার",
+          "achar",
+          "Ritual"
+        ],
+        [
+          "ঐকতান",
+          "oikotan",
+          "Harmony / unison"
+        ]
+      ]
+    },
+    {
+      "n": "Linguistics",
+      "p": [
+        [
+          "ব্যাকরণ",
+          "byakaron",
+          "Grammar"
+        ],
+        [
+          "বাক্য",
+          "bakkya",
+          "Sentence"
+        ],
+        [
+          "বর্ণ",
+          "borno",
+          "Letter / character"
+        ],
+        [
+          "অর্থ",
+          "ortho",
+          "Meaning"
+        ],
+        [
+          "উচ্চারণ",
+          "uchcharon",
+          "Pronunciation"
+        ],
+        [
+          "ভাষা",
+          "bhasha",
+          "Language"
+        ]
+      ]
+    },
+    {
+      "n": "In-Laws",
+      "p": [
+        [
+          "শ্বশুর",
+          "shoshur",
+          "Father-in-law"
+        ],
+        [
+          "শাশুড়ি",
+          "shashuri",
+          "Mother-in-law"
+        ],
+        [
+          "দেবর",
+          "debor",
+          "Husband's younger brother"
+        ],
+        [
+          "ননদ",
+          "nond",
+          "Husband's sister"
+        ],
+        [
+          "জেঠ",
+          "jeth",
+          "Father's elder brother / paternal uncle"
+        ],
+        [
+          "বউ",
+          "bou",
+          "Daughter-in-law"
+        ]
+      ]
+    },
+    {
+      "n": "Internal Organs",
+      "p": [
+        [
+          "যকৃত",
+          "jokrit",
+          "Liver"
+        ],
+        [
+          "বৃক্ক",
+          "brikko",
+          "Kidney"
+        ],
+        [
+          "পেশি",
+          "peshi",
+          "Muscle"
+        ],
+        [
+          "জোড়া",
+          "jora",
+          "Joint"
+        ],
+        [
+          "রোগ",
+          "rog",
+          "Disease"
+        ],
+        [
+          "প্রতিকার",
+          "protikar",
+          "Remedy"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Cooking",
+      "p": [
+        [
+          "মশলা",
+          "moshla",
+          "Spice mix"
+        ],
+        [
+          "তরকারি",
+          "torkari",
+          "Curry vegetables"
+        ],
+        [
+          "ঝোল",
+          "jhol",
+          "Watery curry"
+        ],
+        [
+          "ভুনা",
+          "bhuna",
+          "Roasted / browned"
+        ],
+        [
+          "সেদ্ধ",
+          "sheddho",
+          "Boiled"
+        ],
+        [
+          "চাটনি",
+          "chatni",
+          "Chutney"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Dress",
+      "p": [
+        [
+          "শাড়ি",
+          "shari",
+          "Sari"
+        ],
+        [
+          "ধুতি",
+          "dhuti",
+          "Traditional dhoti"
+        ],
+        [
+          "গেঞ্জি",
+          "genji",
+          "Undershirt / vest"
+        ],
+        [
+          "চোলা",
+          "chola",
+          "Upper garment"
+        ],
+        [
+          "ওড়না",
+          "orna",
+          "Scarf / veil"
+        ],
+        [
+          "লুঙ্গি",
+          "lungi",
+          "Lungi"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Crafts",
+      "p": [
+        [
+          "মৃৎশিল্প",
+          "mritshilpo",
+          "Pottery"
+        ],
+        [
+          "তাঁত",
+          "tant",
+          "Handloom"
+        ],
+        [
+          "বুনন",
+          "bunon",
+          "Weaving"
+        ],
+        [
+          "জামদানি",
+          "jamadani",
+          "Jamdani weaving"
+        ],
+        [
+          "নকশি",
+          "nokshi",
+          "Nakshi embroidery"
+        ],
+        [
+          "মসলিন",
+          "moslin",
+          "Muslin"
+        ]
+      ]
+    },
+    {
+      "n": "Severe Weather",
+      "p": [
+        [
+          "বজ্রপাত",
+          "bojropat",
+          "Lightning"
+        ],
+        [
+          "ঘূর্ণিঝড়",
+          "ghurnijhor",
+          "Cyclone"
+        ],
+        [
+          "কুয়াশা",
+          "kuyasha",
+          "Fog / mist"
+        ],
+        [
+          "হিমপাত",
+          "himapat",
+          "Snowfall"
+        ],
+        [
+          "ভূমিকম্প",
+          "bhoomikomp",
+          "Earthquake"
+        ],
+        [
+          "বন্যা",
+          "bonna",
+          "Flood"
+        ]
+      ]
+    },
+    {
+      "n": "Wildlife",
+      "p": [
+        [
+          "শেয়াল",
+          "sheyal",
+          "Jackal"
+        ],
+        [
+          "কুমির",
+          "kumir",
+          "Crocodile"
+        ],
+        [
+          "হরিণ",
+          "horin",
+          "Deer"
+        ],
+        [
+          "বানর",
+          "bonor",
+          "Monkey"
+        ],
+        [
+          "কেউটে",
+          "keute",
+          "Cobra"
+        ],
+        [
+          "বিবিটি",
+          "bibiti",
+          "Mongoose"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Geography",
+      "p": [
+        [
+          "মরুভূমি",
+          "morubhumi",
+          "Desert"
+        ],
+        [
+          "চর",
+          "chor",
+          "Riverine island"
+        ],
+        [
+          "খাল",
+          "khal",
+          "Canal"
+        ],
+        [
+          "বিল",
+          "bil",
+          "Wetland / lake"
+        ],
+        [
+          "জলাশয়",
+          "jolashoy",
+          "Reservoir"
+        ],
+        [
+          "উপত্যকা",
+          "upotyoka",
+          "Valley"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Jobs",
+      "p": [
+        [
+          "কারিগর",
+          "karigor",
+          "Artisan"
+        ],
+        [
+          "রাজমিস্ত্রি",
+          "rajamistri",
+          "Mason"
+        ],
+        [
+          "জেলে",
+          "jele",
+          "Fisherman"
+        ],
+        [
+          "কৃষক",
+          "krishok",
+          "Farmer"
+        ],
+        [
+          "বণিক",
+          "bonik",
+          "Merchant"
+        ],
+        [
+          "স্থপতি",
+          "sthapoti",
+          "Architect"
+        ]
+      ]
+    },
+    {
+      "n": "Commerce",
+      "p": [
+        [
+          "মুনাফা",
+          "munafa",
+          "Profit"
+        ],
+        [
+          "ক্ষতি",
+          "khoti",
+          "Loss"
+        ],
+        [
+          "লেনদেন",
+          "lenden",
+          "Transaction"
+        ],
+        [
+          "বিনিয়োগ",
+          "binioyog",
+          "Investment"
+        ],
+        [
+          "ঋণ",
+          "rin",
+          "Debt / loan"
+        ],
+        [
+          "সঞ্চয়",
+          "sonchoy",
+          "Savings"
+        ]
+      ]
+    },
+    {
+      "n": "Social Relations",
+      "p": [
+        [
+          "সম্মান",
+          "shomman",
+          "Respect"
+        ],
+        [
+          "অপমান",
+          "opoman",
+          "Disrespect"
+        ],
+        [
+          "বিশ্বাস",
+          "bishwash",
+          "Trust"
+        ],
+        [
+          "সহানুভূতি",
+          "shahanubhuti",
+          "Empathy"
+        ],
+        [
+          "ঈর্ষা",
+          "irsha",
+          "Jealousy"
+        ],
+        [
+          "অহংকার",
+          "ohongkar",
+          "Arrogance"
+        ]
+      ]
+    },
+    {
+      "n": "Justice",
+      "p": [
+        [
+          "বিচার",
+          "bichar",
+          "Judgment"
+        ],
+        [
+          "আদালত",
+          "adalot",
+          "Court"
+        ],
+        [
+          "আইন",
+          "ain",
+          "Law"
+        ],
+        [
+          "সাক্ষী",
+          "sakshi",
+          "Witness"
+        ],
+        [
+          "বন্দি",
+          "bondi",
+          "Prisoner"
+        ],
+        [
+          "দণ্ড",
+          "dondo",
+          "Punishment"
+        ]
+      ]
+    },
+    {
+      "n": "Seasons",
+      "p": [
+        [
+          "বসন্ত",
+          "boshonto",
+          "Spring"
+        ],
+        [
+          "গ্রীষ্ম",
+          "grishmo",
+          "Summer"
+        ],
+        [
+          "বর্ষা",
+          "borsha",
+          "Monsoon"
+        ],
+        [
+          "শরৎ",
+          "shorot",
+          "Autumn"
+        ],
+        [
+          "হেমন্ত",
+          "hemonto",
+          "Pre-winter"
+        ],
+        [
+          "শীত",
+          "shit",
+          "Winter"
+        ]
+      ]
+    },
+    {
+      "n": "Deep Emotions",
+      "p": [
+        [
+          "আনন্দ",
+          "anondo",
+          "Joy"
+        ],
+        [
+          "বিষণ্ণতা",
+          "bishonnota",
+          "Melancholy"
+        ],
+        [
+          "উদ্বেগ",
+          "udveg",
+          "Anxiety"
+        ],
+        [
+          "আতঙ্ক",
+          "atongko",
+          "Terror / panic"
+        ],
+        [
+          "অনুতাপ",
+          "onutap",
+          "Regret"
+        ],
+        [
+          "অভিমান",
+          "obhiman",
+          "Offended pride"
+        ]
+      ]
+    },
+    {
+      "n": "Core Values",
+      "p": [
+        [
+          "স্বাধীনতা",
+          "shadhinota",
+          "Freedom"
+        ],
+        [
+          "সত্য",
+          "sotto",
+          "Truth"
+        ],
+        [
+          "মিথ্যা",
+          "mithya",
+          "Falsehood"
+        ],
+        [
+          "ন্যায়",
+          "nay",
+          "Justice"
+        ],
+        [
+          "অন্যায়",
+          "onnay",
+          "Injustice"
+        ],
+        [
+          "কর্তব্য",
+          "kortobbo",
+          "Duty"
+        ]
+      ]
+    },
+    {
+      "n": "Literary Nature",
+      "p": [
+        [
+          "নিসর্গ",
+          "nishorgo",
+          "Nature"
+        ],
+        [
+          "অরণ্য",
+          "oranno",
+          "Forest / woodland"
+        ],
+        [
+          "দিগন্ত",
+          "digonto",
+          "Horizon"
+        ],
+        [
+          "রজনী",
+          "rojoni",
+          "Night (literary)"
+        ],
+        [
+          "সন্ধ্যা",
+          "sandhya",
+          "Dusk / evening"
+        ],
+        [
+          "প্রভাত",
+          "probhat",
+          "Early morning"
+        ]
+      ]
+    },
+    {
+      "n": "Literature Forms",
+      "p": [
+        [
+          "কবিতা",
+          "kobita",
+          "Poetry"
+        ],
+        [
+          "উপন্যাস",
+          "uponash",
+          "Novel"
+        ],
+        [
+          "নাটক",
+          "natok",
+          "Drama / play"
+        ],
+        [
+          "প্রবন্ধ",
+          "probonddho",
+          "Essay"
+        ],
+        [
+          "গদ্য",
+          "goddo",
+          "Prose"
+        ],
+        [
+          "পদ্য",
+          "poddo",
+          "Verse"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Register",
+      "p": [
+        [
+          "উপস্থিতি",
+          "uposthiti",
+          "Presence"
+        ],
+        [
+          "অনুপস্থিতি",
+          "onuposthiti",
+          "Absence"
+        ],
+        [
+          "সম্মতি",
+          "shomoti",
+          "Consent"
+        ],
+        [
+          "অসম্মতি",
+          "oshomoti",
+          "Dissent"
+        ],
+        [
+          "আহ্বান",
+          "ahhwan",
+          "Summons / call"
+        ],
+        [
+          "প্রত্যাখ্যান",
+          "protyakhyan",
+          "Rejection"
+        ]
+      ]
+    },
+    {
+      "n": "Journalism",
+      "p": [
+        [
+          "সংবাদ",
+          "shongbad",
+          "News"
+        ],
+        [
+          "সম্পাদক",
+          "shompadok",
+          "Editor"
+        ],
+        [
+          "প্রতিবেদন",
+          "protibedon",
+          "Report"
+        ],
+        [
+          "বিবৃতি",
+          "bibriti",
+          "Statement"
+        ],
+        [
+          "মন্তব্য",
+          "montobbo",
+          "Commentary"
+        ],
+        [
+          "সাক্ষাৎকার",
+          "shakkhatkar",
+          "Interview"
+        ]
+      ]
+    },
+    {
+      "n": "Academic",
+      "p": [
+        [
+          "গবেষণা",
+          "gobeshona",
+          "Research"
+        ],
+        [
+          "তত্ত্ব",
+          "totto",
+          "Theory"
+        ],
+        [
+          "প্রমাণ",
+          "proman",
+          "Evidence / proof"
+        ],
+        [
+          "পর্যবেক্ষণ",
+          "porjovekkhon",
+          "Observation"
+        ],
+        [
+          "বিশ্লেষণ",
+          "bishleshon",
+          "Analysis"
+        ],
+        [
+          "সংশ্লেষণ",
+          "shongshleshon",
+          "Synthesis"
+        ]
+      ]
+    },
+    {
+      "n": "Poetic Words",
+      "p": [
+        [
+          "অম্বর",
+          "ompor",
+          "Sky (poetic)"
+        ],
+        [
+          "অন্ধকার",
+          "ondhokar",
+          "Darkness"
+        ],
+        [
+          "কিরণ",
+          "kiron",
+          "Ray of light"
+        ],
+        [
+          "শশধর",
+          "shoshodhor",
+          "Moon (poetic)"
+        ],
+        [
+          "অরুণ",
+          "arun",
+          "Dawn / reddish"
+        ],
+        [
+          "আলোক",
+          "alok",
+          "Light"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Connectors",
+      "p": [
+        [
+          "অতএব",
+          "oteyob",
+          "Therefore"
+        ],
+        [
+          "তদনুসারে",
+          "todonusare",
+          "Accordingly"
+        ],
+        [
+          "প্রণালীবদ্ধ",
+          "pronalibodhho",
+          "Systematic"
+        ],
+        [
+          "অপরিহার্য",
+          "aporiharyo",
+          "Indispensable"
+        ],
+        [
+          "আপাতত",
+          "apatat",
+          "For now / temporarily"
+        ],
+        [
+          "অবিলম্বে",
+          "obilombe",
+          "Immediately"
+        ]
+      ]
+    },
+    {
+      "n": "Sophisticated Adj.",
+      "p": [
+        [
+          "অবিচ্ছিন্ন",
+          "obichchhinno",
+          "Uninterrupted"
+        ],
+        [
+          "অপরিসীম",
+          "oporisim",
+          "Limitless / boundless"
+        ],
+        [
+          "অদৃশ্য",
+          "odrishsho",
+          "Invisible"
+        ],
+        [
+          "অনন্ত",
+          "ononto",
+          "Infinite"
+        ],
+        [
+          "অকৃত্রিম",
+          "okritrimo",
+          "Natural / genuine"
+        ],
+        [
+          "অপ্রতিহত",
+          "oprotihoto",
+          "Unhindered"
+        ]
+      ]
+    },
+    {
+      "n": "Philosophy",
+      "p": [
+        [
+          "অস্তিত্ব",
+          "ostitto",
+          "Existence"
+        ],
+        [
+          "চেতনা",
+          "chetona",
+          "Consciousness"
+        ],
+        [
+          "জ্ঞান",
+          "gyan",
+          "Knowledge"
+        ],
+        [
+          "অজ্ঞান",
+          "ogyan",
+          "Ignorance"
+        ],
+        [
+          "মুক্তি",
+          "mukti",
+          "Liberation"
+        ],
+        [
+          "বন্ধন",
+          "bondhon",
+          "Bondage"
+        ]
+      ]
+    },
+    {
+      "n": "Time Concepts",
+      "p": [
+        [
+          "ক্ষণ",
+          "khon",
+          "Moment"
+        ],
+        [
+          "নিমেষ",
+          "nimesh",
+          "Blink of an eye"
+        ],
+        [
+          "যুগ",
+          "jug",
+          "Era / epoch"
+        ],
+        [
+          "অতীত",
+          "otit",
+          "Past"
+        ],
+        [
+          "অনন্তকাল",
+          "onontokal",
+          "Eternity"
+        ],
+        [
+          "ক্ষণিক",
+          "khonik",
+          "Momentary / fleeting"
+        ]
+      ]
+    },
+    {
+      "n": "Mathematics",
+      "p": [
+        [
+          "যোগ",
+          "jog",
+          "Addition"
+        ],
+        [
+          "বিয়োগ",
+          "biyog",
+          "Subtraction"
+        ],
+        [
+          "গুণ",
+          "gun",
+          "Multiplication"
+        ],
+        [
+          "ভাগ",
+          "bhag",
+          "Division"
+        ],
+        [
+          "সমীকরণ",
+          "shomikoron",
+          "Equation"
+        ],
+        [
+          "জ্যামিতি",
+          "jyamiti",
+          "Geometry"
+        ]
+      ]
+    },
+    {
+      "n": "Music and Arts",
+      "p": [
+        [
+          "সুর",
+          "sur",
+          "Melody / note"
+        ],
+        [
+          "তাল",
+          "tal",
+          "Rhythm / beat"
+        ],
+        [
+          "বাদন",
+          "badon",
+          "Instrumental performance"
+        ],
+        [
+          "সঙ্গীত",
+          "shonggit",
+          "Music"
+        ],
+        [
+          "নৃত্য",
+          "nritto",
+          "Dance"
+        ],
+        [
+          "আবৃত্তি",
+          "obritti",
+          "Recitation"
+        ]
+      ]
+    },
+    {
+      "n": "Descriptive Compounds",
+      "p": [
+        [
+          "হাসিমুখ",
+          "hashimukh",
+          "Smiling face"
+        ],
+        [
+          "কান্নাভেজা",
+          "kannabheja",
+          "Tearful"
+        ],
+        [
+          "মনোরম",
+          "monorom",
+          "Pleasant / scenic"
+        ],
+        [
+          "দুর্গম",
+          "durgam",
+          "Inaccessible"
+        ],
+        [
+          "সুলভ",
+          "shulobh",
+          "Easily available"
+        ],
+        [
+          "দুর্লভ",
+          "durlabh",
+          "Rare / scarce"
+        ]
+      ]
+    },
+    {
+      "n": "Negative Prefixes",
+      "p": [
+        [
+          "অনধিকার",
+          "onodhikar",
+          "Unauthorized"
+        ],
+        [
+          "অনাবশ্যক",
+          "onabashyok",
+          "Unnecessary"
+        ],
+        [
+          "অসাধু",
+          "oshadhu",
+          "Dishonest"
+        ],
+        [
+          "অকৃতজ্ঞ",
+          "okritoggo",
+          "Ungrateful"
+        ],
+        [
+          "অবাস্তব",
+          "obastob",
+          "Unreal"
+        ],
+        [
+          "অদম্য",
+          "odomyo",
+          "Unyielding"
+        ]
+      ]
+    },
+    {
+      "n": "Rise and Fall",
+      "p": [
+        [
+          "পরাভব",
+          "porabhob",
+          "Defeat / downfall"
+        ],
+        [
+          "উত্থান",
+          "utthan",
+          "Ascension / rise"
+        ],
+        [
+          "পতন",
+          "poton",
+          "Fall / decline"
+        ],
+        [
+          "পুনরুত্থান",
+          "punorutthan",
+          "Revival"
+        ],
+        [
+          "অবনতি",
+          "obonoti",
+          "Degeneration"
+        ],
+        [
+          "উন্নতি",
+          "unnoti",
+          "Progress / improvement"
+        ]
+      ]
+    },
+    {
+      "n": "Breakfast",
+      "p": [
+        [
+          "নাশতা",
+          "nashta",
+          "Breakfast"
+        ],
+        [
+          "পরোটা",
+          "porota",
+          "Flatbread"
+        ],
+        [
+          "মুড়ি",
+          "muri",
+          "Puffed rice"
+        ],
+        [
+          "মাখন",
+          "makhon",
+          "Butter"
+        ],
+        [
+          "মধু",
+          "modhu",
+          "Honey"
+        ],
+        [
+          "জ্যাম",
+          "jam",
+          "Jam"
+        ]
+      ]
+    },
+    {
+      "n": "Desserts",
+      "p": [
+        [
+          "পায়েস",
+          "payesh",
+          "Rice pudding"
+        ],
+        [
+          "রসগোল্লা",
+          "roshogolla",
+          "Rasgulla"
+        ],
+        [
+          "সন্দেশ",
+          "shondesh",
+          "Sandesh"
+        ],
+        [
+          "পিঠা",
+          "pitha",
+          "Rice cake"
+        ],
+        [
+          "ক্ষীর",
+          "kheer",
+          "Kheer"
+        ],
+        [
+          "আইসক্রিম",
+          "ice cream",
+          "Ice cream"
+        ]
+      ]
+    },
+    {
+      "n": "Seafood",
+      "p": [
+        [
+          "ইলিশ",
+          "ilish",
+          "Hilsa"
+        ],
+        [
+          "চিংড়ি",
+          "chingri",
+          "Prawn"
+        ],
+        [
+          "কাঁকড়া",
+          "kakra",
+          "Crab"
+        ],
+        [
+          "ঝিনুক",
+          "jhinuk",
+          "Oyster"
+        ],
+        [
+          "টুনা",
+          "tuna",
+          "Tuna"
+        ],
+        [
+          "শুঁটকি",
+          "shutki",
+          "Dried fish"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Actions",
+      "p": [
+        [
+          "ধোয়া",
+          "dhoa",
+          "To wash"
+        ],
+        [
+          "ভেজানো",
+          "bhejano",
+          "To soak"
+        ],
+        [
+          "সিদ্ধ করা",
+          "shiddho kora",
+          "To boil"
+        ],
+        [
+          "সেঁকা",
+          "sheka",
+          "To roast"
+        ],
+        [
+          "পরিবেশন",
+          "poribeshon",
+          "Serving"
+        ],
+        [
+          "স্বাদ নেওয়া",
+          "shad neoa",
+          "To taste"
+        ]
+      ]
+    },
+    {
+      "n": "Bathroom",
+      "p": [
+        [
+          "সাবান",
+          "saban",
+          "Soap"
+        ],
+        [
+          "তোয়ালে",
+          "toyaley",
+          "Towel"
+        ],
+        [
+          "ব্রাশ",
+          "brush",
+          "Brush"
+        ],
+        [
+          "দাঁত মাজা",
+          "dat maja",
+          "To brush teeth"
+        ],
+        [
+          "বেসিন",
+          "basin",
+          "Washbasin"
+        ],
+        [
+          "ঝরনা",
+          "jhorna",
+          "Shower"
+        ]
+      ]
+    },
+    {
+      "n": "Bedroom",
+      "p": [
+        [
+          "চাদর",
+          "chador",
+          "Bedsheet"
+        ],
+        [
+          "মশারি",
+          "moshari",
+          "Mosquito net"
+        ],
+        [
+          "আলনা",
+          "alna",
+          "Clothes rack"
+        ],
+        [
+          "কমোড",
+          "komod",
+          "Commode / toilet"
+        ],
+        [
+          "ঘুম",
+          "ghum",
+          "Sleep"
+        ],
+        [
+          "স্বপ্ন",
+          "shopno",
+          "Dream"
+        ]
+      ]
+    },
+    {
+      "n": "Tools",
+      "p": [
+        [
+          "হাতুড়ি",
+          "haturi",
+          "Hammer"
+        ],
+        [
+          "স্ক্রু",
+          "skru",
+          "Screw"
+        ],
+        [
+          "করাত",
+          "korat",
+          "Saw"
+        ],
+        [
+          "পেরেক",
+          "perek",
+          "Nail"
+        ],
+        [
+          "রেঞ্চ",
+          "rench",
+          "Wrench"
+        ],
+        [
+          "দড়ি",
+          "dori",
+          "Rope"
+        ]
+      ]
+    },
+    {
+      "n": "Repairs",
+      "p": [
+        [
+          "মেরামত",
+          "meramot",
+          "Repair"
+        ],
+        [
+          "ভাঙা",
+          "bhanga",
+          "Broken"
+        ],
+        [
+          "জোড়া লাগানো",
+          "jora lagano",
+          "To join"
+        ],
+        [
+          "লিক",
+          "lik",
+          "Leak"
+        ],
+        [
+          "পরিষ্কার",
+          "porishkar",
+          "Clean"
+        ],
+        [
+          "বদলানো",
+          "bodlano",
+          "Replace"
+        ]
+      ]
+    },
+    {
+      "n": "Road Travel",
+      "p": [
+        [
+          "বাসস্ট্যান্ড",
+          "bus stand",
+          "Bus stop"
+        ],
+        [
+          "গন্তব্য",
+          "gontobbo",
+          "Destination"
+        ],
+        [
+          "চালক",
+          "chalok",
+          "Driver"
+        ],
+        [
+          "যাত্রী",
+          "jatri",
+          "Passenger"
+        ],
+        [
+          "সেতু",
+          "setu",
+          "Bridge"
+        ],
+        [
+          "মোড়",
+          "mor",
+          "Turn"
+        ]
+      ]
+    },
+    {
+      "n": "Air Travel",
+      "p": [
+        [
+          "বিমানবন্দর",
+          "bimanbondor",
+          "Airport"
+        ],
+        [
+          "উড়ান",
+          "uran",
+          "Flight"
+        ],
+        [
+          "পাইলট",
+          "pilot",
+          "Pilot"
+        ],
+        [
+          "আসন",
+          "ashon",
+          "Seat"
+        ],
+        [
+          "বোর্ডিং",
+          "boarding",
+          "Boarding"
+        ],
+        [
+          "সুটকেস",
+          "sutkes",
+          "Suitcase"
+        ]
+      ]
+    },
+    {
+      "n": "Train Travel",
+      "p": [
+        [
+          "রেলগাড়ি",
+          "relgari",
+          "Train"
+        ],
+        [
+          "স্টেশন",
+          "steshon",
+          "Station"
+        ],
+        [
+          "টিকিটঘর",
+          "tiketghor",
+          "Ticket office"
+        ],
+        [
+          "লাইন",
+          "lain",
+          "Line"
+        ],
+        [
+          "কামরা",
+          "kamra",
+          "Carriage"
+        ],
+        [
+          "সিগন্যাল",
+          "signal",
+          "Signal"
+        ]
+      ]
+    },
+    {
+      "n": "School Subjects",
+      "p": [
+        [
+          "বাংলা",
+          "bangla",
+          "Bengali"
+        ],
+        [
+          "ইংরেজি",
+          "ingreji",
+          "English"
+        ],
+        [
+          "ইতিহাস",
+          "itihash",
+          "History"
+        ],
+        [
+          "ভূগোল",
+          "bhugol",
+          "Geography"
+        ],
+        [
+          "বিজ্ঞান",
+          "biggan",
+          "Science"
+        ],
+        [
+          "গণিত",
+          "gonit",
+          "Mathematics"
+        ]
+      ]
+    },
+    {
+      "n": "Classroom",
+      "p": [
+        [
+          "শিক্ষক",
+          "shikkhok",
+          "Teacher"
+        ],
+        [
+          "ছাত্র",
+          "chhatro",
+          "Student"
+        ],
+        [
+          "ব্ল্যাকবোর্ড",
+          "blackboard",
+          "Blackboard"
+        ],
+        [
+          "খাতা",
+          "khata",
+          "Notebook"
+        ],
+        [
+          "বইয়ের তাক",
+          "boier tak",
+          "Bookshelf"
+        ],
+        [
+          "পরীক্ষা",
+          "porikkha",
+          "Exam"
+        ]
+      ]
+    },
+    {
+      "n": "University",
+      "p": [
+        [
+          "বিশ্ববিদ্যালয়",
+          "bishwabidyaloy",
+          "University"
+        ],
+        [
+          "অধ্যাপক",
+          "oddhapok",
+          "Professor"
+        ],
+        [
+          "ডিগ্রি",
+          "digri",
+          "Degree"
+        ],
+        [
+          "বিভাগ",
+          "bibhag",
+          "Department"
+        ],
+        [
+          "গ্রন্থাগার",
+          "gronthagar",
+          "Library"
+        ],
+        [
+          "সেমিনার",
+          "seminar",
+          "Seminar"
+        ]
+      ]
+    },
+    {
+      "n": "Workplace",
+      "p": [
+        [
+          "চাকরি",
+          "chakri",
+          "Job"
+        ],
+        [
+          "বেতন",
+          "beton",
+          "Salary"
+        ],
+        [
+          "বিরতি",
+          "biroti",
+          "Break"
+        ],
+        [
+          "দক্ষতা",
+          "dokkota",
+          "Skill"
+        ],
+        [
+          "দায়িত্ব",
+          "dayitto",
+          "Responsibility"
+        ],
+        [
+          "সাক্ষাৎ",
+          "shakkhat",
+          "Appointment"
+        ]
+      ]
+    },
+    {
+      "n": "Business Terms",
+      "p": [
+        [
+          "লাভ",
+          "labh",
+          "Profit"
+        ],
+        [
+          "রাজস্ব",
+          "rajoshsho",
+          "Revenue"
+        ],
+        [
+          "উদ্যোক্তা",
+          "udyokta",
+          "Entrepreneur"
+        ],
+        [
+          "কোম্পানি",
+          "kompani",
+          "Company"
+        ],
+        [
+          "শেয়ার",
+          "sheyar",
+          "Share"
+        ],
+        [
+          "অংশীদারিত্ব",
+          "ongshidaritto",
+          "Partnership"
+        ]
+      ]
+    },
+    {
+      "n": "Money Matters",
+      "p": [
+        [
+          "নোট",
+          "not",
+          "Banknote"
+        ],
+        [
+          "মুদ্রা",
+          "mudra",
+          "Coin"
+        ],
+        [
+          "কিস্তি",
+          "kisti",
+          "Installment"
+        ],
+        [
+          "সুদ",
+          "shud",
+          "Interest"
+        ],
+        [
+          "বাজেট",
+          "budget",
+          "Budget"
+        ],
+        [
+          "খরচ",
+          "khoroch",
+          "Expense"
+        ]
+      ]
+    },
+    {
+      "n": "Health Care",
+      "p": [
+        [
+          "স্বাস্থ্যকেন্দ্র",
+          "shasthyokendro",
+          "Health center"
+        ],
+        [
+          "রোগী",
+          "rogi",
+          "Patient"
+        ],
+        [
+          "ডাক্তারখানা",
+          "daktarkhana",
+          "Clinic"
+        ],
+        [
+          "ধাত্রী",
+          "dhatri",
+          "Midwife"
+        ],
+        [
+          "অপারেশন",
+          "operation",
+          "Operation"
+        ],
+        [
+          "চিকিৎসা",
+          "chikitsa",
+          "Treatment"
+        ]
+      ]
+    },
+    {
+      "n": "At the Doctor",
+      "p": [
+        [
+          "শরীর",
+          "shorir",
+          "Body"
+        ],
+        [
+          "নাড়ি",
+          "nari",
+          "Pulse"
+        ],
+        [
+          "রক্ত",
+          "rokto",
+          "Blood"
+        ],
+        [
+          "গলা",
+          "gola",
+          "Throat"
+        ],
+        [
+          "শ্বাস",
+          "shash",
+          "Breath"
+        ],
+        [
+          "বিশ্রাম",
+          "bishram",
+          "Rest"
+        ]
+      ]
+    },
+    {
+      "n": "Feelings",
+      "p": [
+        [
+          "আশা",
+          "asha",
+          "Hope"
+        ],
+        [
+          "হতাশা",
+          "hotasha",
+          "Disappointment"
+        ],
+        [
+          "লজ্জা",
+          "lojja",
+          "Shame"
+        ],
+        [
+          "সহমর্মিতা",
+          "shohomormita",
+          "Empathy"
+        ],
+        [
+          "গর্ব",
+          "gorbo",
+          "Pride"
+        ],
+        [
+          "শান্তি",
+          "shanti",
+          "Peace"
+        ]
+      ]
+    },
+    {
+      "n": "Character Traits",
+      "p": [
+        [
+          "সৎ",
+          "shot",
+          "Honest"
+        ],
+        [
+          "পরিশ্রমী",
+          "porishromi",
+          "Hardworking"
+        ],
+        [
+          "শান্ত",
+          "shanto",
+          "Calm"
+        ],
+        [
+          "চঞ্চল",
+          "chonchol",
+          "Restless"
+        ],
+        [
+          "সহানুভূতিশীল",
+          "shohanubhutishil",
+          "Compassionate"
+        ],
+        [
+          "বিশ্বস্ত",
+          "bishwasto",
+          "Loyal"
+        ]
+      ]
+    },
+    {
+      "n": "Conversation",
+      "p": [
+        [
+          "প্রশ্ন",
+          "proshno",
+          "Question"
+        ],
+        [
+          "জবাব",
+          "jobab",
+          "Response"
+        ],
+        [
+          "কারণ",
+          "karon",
+          "Reason"
+        ],
+        [
+          "উদাহরণ",
+          "udahoron",
+          "Example"
+        ],
+        [
+          "সমস্যা",
+          "shomoshsha",
+          "Problem"
+        ],
+        [
+          "সমাধান",
+          "shomadhan",
+          "Solution"
+        ]
+      ]
+    },
+    {
+      "n": "Grammar Words",
+      "p": [
+        [
+          "উপসর্গ",
+          "uposhorgo",
+          "Prefix"
+        ],
+        [
+          "অব্যয়",
+          "obboy",
+          "Particle (grammar)"
+        ],
+        [
+          "নাম",
+          "nam",
+          "Noun"
+        ],
+        [
+          "ক্রিয়া",
+          "kriya",
+          "Verb"
+        ],
+        [
+          "বিশেষণ",
+          "bisheshon",
+          "Adjective"
+        ],
+        [
+          "সর্বনাম",
+          "shorbonam",
+          "Pronoun"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Prepositions",
+      "p": [
+        [
+          "সঙ্গে",
+          "shonge",
+          "With"
+        ],
+        [
+          "জন্য",
+          "jonno",
+          "For"
+        ],
+        [
+          "থেকে",
+          "theke",
+          "From"
+        ],
+        [
+          "দিকে",
+          "dike",
+          "Toward"
+        ],
+        [
+          "মধ্যে",
+          "moddhe",
+          "Between"
+        ],
+        [
+          "নিচে",
+          "niche",
+          "Below"
+        ]
+      ]
+    },
+    {
+      "n": "Shapes",
+      "p": [
+        [
+          "বৃত্ত",
+          "britto",
+          "Circle"
+        ],
+        [
+          "বর্গ",
+          "borgo",
+          "Square"
+        ],
+        [
+          "ত্রিভুজ",
+          "tribhuj",
+          "Triangle"
+        ],
+        [
+          "আয়তক্ষেত্র",
+          "ayotokkhetro",
+          "Rectangle"
+        ],
+        [
+          "রেখা",
+          "rekha",
+          "Line"
+        ],
+        [
+          "কোণ",
+          "kon",
+          "Angle"
+        ]
+      ]
+    },
+    {
+      "n": "Numbers",
+      "p": [
+        [
+          "শূন্য",
+          "shunno",
+          "Zero"
+        ],
+        [
+          "দশ",
+          "dosh",
+          "Ten"
+        ],
+        [
+          "শত",
+          "shot",
+          "Hundred"
+        ],
+        [
+          "হাজার",
+          "hajar",
+          "Thousand"
+        ],
+        [
+          "প্রথম",
+          "prothom",
+          "First"
+        ],
+        [
+          "শেষ",
+          "shesh",
+          "Last"
+        ]
+      ]
+    },
+    {
+      "n": "Calendar",
+      "p": [
+        [
+          "সপ্তাহ",
+          "shoptaho",
+          "Week"
+        ],
+        [
+          "মাস",
+          "mash",
+          "Month"
+        ],
+        [
+          "বছর",
+          "bochor",
+          "Year"
+        ],
+        [
+          "সোমবার",
+          "shombar",
+          "Monday"
+        ],
+        [
+          "শুক্রবার",
+          "shukrobar",
+          "Friday"
+        ],
+        [
+          "রবিবার",
+          "robibar",
+          "Sunday"
+        ]
+      ]
+    },
+    {
+      "n": "Seasonal Changes",
+      "p": [
+        [
+          "গ্রীষ্মের দাবদাহ",
+          "grishmer dabdaho",
+          "Summer heat"
+        ],
+        [
+          "বর্ষার বৃষ্টি",
+          "borshar brishti",
+          "Monsoon rain"
+        ],
+        [
+          "শরতের আকাশ",
+          "shoroter akash",
+          "Autumn sky"
+        ],
+        [
+          "হেমন্তের নবান্ন",
+          "hemontor nobanno",
+          "Harvest festival"
+        ],
+        [
+          "শীতের কুয়াশা",
+          "shiter kuasha",
+          "Winter mist"
+        ],
+        [
+          "বসন্তের ফুল",
+          "boshonter phul",
+          "Spring blossoms"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Advanced",
+      "p": [
+        [
+          "ঝড়",
+          "jhor",
+          "Storm"
+        ],
+        [
+          "বজ্রধ্বনি",
+          "bojrodhoni",
+          "Thunder"
+        ],
+        [
+          "ধোঁয়াশা",
+          "dhoashha",
+          "Haze"
+        ],
+        [
+          "শিশির",
+          "shishir",
+          "Dew"
+        ],
+        [
+          "তুষার",
+          "tushar",
+          "Snow"
+        ],
+        [
+          "আর্দ্রতা",
+          "ardrota",
+          "Humidity"
+        ]
+      ]
+    },
+    {
+      "n": "Plants",
+      "p": [
+        [
+          "পাতা",
+          "pata",
+          "Leaf"
+        ],
+        [
+          "শাখা",
+          "shakha",
+          "Branch"
+        ],
+        [
+          "শিকড়",
+          "shikor",
+          "Root"
+        ],
+        [
+          "কাণ্ড",
+          "kando",
+          "Stem"
+        ],
+        [
+          "ফল",
+          "phol",
+          "Fruit"
+        ],
+        [
+          "কুঁড়ি",
+          "kuri",
+          "Bud"
+        ]
+      ]
+    },
+    {
+      "n": "Wild Animals",
+      "p": [
+        [
+          "নেকড়ে",
+          "nekre",
+          "Wolf"
+        ],
+        [
+          "গণ্ডার",
+          "gondar",
+          "Rhinoceros"
+        ],
+        [
+          "শিয়াল",
+          "shiyal",
+          "Fox"
+        ],
+        [
+          "ভালুক",
+          "bhaluk",
+          "Bear"
+        ],
+        [
+          "জিরাফ",
+          "jiraf",
+          "Giraffe"
+        ],
+        [
+          "জেব্রা",
+          "jebra",
+          "Zebra"
+        ]
+      ]
+    },
+    {
+      "n": "Birds",
+      "p": [
+        [
+          "পাখি",
+          "pakhi",
+          "Bird"
+        ],
+        [
+          "কবুতর",
+          "kobutor",
+          "Pigeon"
+        ],
+        [
+          "চড়ুই",
+          "chorui",
+          "Sparrow"
+        ],
+        [
+          "টিয়া",
+          "tiya",
+          "Parrot"
+        ],
+        [
+          "ময়ূর",
+          "moyur",
+          "Peacock"
+        ],
+        [
+          "ঈগল",
+          "igol",
+          "Eagle"
+        ]
+      ]
+    },
+    {
+      "n": "Insects",
+      "p": [
+        [
+          "মশা",
+          "mosha",
+          "Mosquito"
+        ],
+        [
+          "মাছি",
+          "machhi",
+          "Fly"
+        ],
+        [
+          "পিঁপড়া",
+          "pipra",
+          "Ant"
+        ],
+        [
+          "মৌমাছি",
+          "moumachi",
+          "Bee"
+        ],
+        [
+          "প্রজাপতি",
+          "projapoti",
+          "Butterfly"
+        ],
+        [
+          "ফড়িং",
+          "phoring",
+          "Dragonfly"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean Life",
+      "p": [
+        [
+          "তিমি",
+          "timi",
+          "Whale"
+        ],
+        [
+          "ডলফিন",
+          "dolfin",
+          "Dolphin"
+        ],
+        [
+          "হাঙর",
+          "hangor",
+          "Shark"
+        ],
+        [
+          "অক্টোপাস",
+          "octopus",
+          "Octopus"
+        ],
+        [
+          "সামুদ্রিক কচ্ছপ",
+          "shomudrik kochhop",
+          "Sea turtle"
+        ],
+        [
+          "প্রবাল",
+          "probal",
+          "Coral"
+        ]
+      ]
+    },
+    {
+      "n": "Arts",
+      "p": [
+        [
+          "তুলি",
+          "tuli",
+          "Paintbrush"
+        ],
+        [
+          "ক্যানভাস",
+          "canvas",
+          "Canvas"
+        ],
+        [
+          "রংতুলি",
+          "rongtuli",
+          "Brush"
+        ],
+        [
+          "ভাস্কর্য",
+          "bhaskorjo",
+          "Sculpture"
+        ],
+        [
+          "প্রদর্শনী",
+          "prodorshoni",
+          "Exhibition"
+        ],
+        [
+          "নকশা",
+          "noksha",
+          "Design"
+        ]
+      ]
+    },
+    {
+      "n": "Music",
+      "p": [
+        [
+          "গায়ক",
+          "gayok",
+          "Singer"
+        ],
+        [
+          "বাদ্যশিল্পী",
+          "baddhoshilpi",
+          "Musician"
+        ],
+        [
+          "বাদ্যযন্ত্র",
+          "badyajontro",
+          "Instrument"
+        ],
+        [
+          "মঞ্চ",
+          "moncho",
+          "Stage"
+        ],
+        [
+          "শ্রোতা",
+          "shrota",
+          "Listener"
+        ],
+        [
+          "অনুশীলন",
+          "onushilon",
+          "Practice"
+        ]
+      ]
+    },
+    {
+      "n": "Reading",
+      "p": [
+        [
+          "পৃষ্ঠা",
+          "prishtha",
+          "Page"
+        ],
+        [
+          "মলাট",
+          "molat",
+          "Cover"
+        ],
+        [
+          "বইয়ের নাম",
+          "boier nam",
+          "Book title"
+        ],
+        [
+          "অধ্যায়",
+          "oddhay",
+          "Chapter"
+        ],
+        [
+          "গল্প",
+          "golpo",
+          "Story"
+        ],
+        [
+          "চরিত্র",
+          "choritro",
+          "Character"
+        ]
+      ]
+    },
+    {
+      "n": "News",
+      "p": [
+        [
+          "শিরোনাম",
+          "shironam",
+          "Headline"
+        ],
+        [
+          "খবরের কাগজ",
+          "khoborer kagoj",
+          "Newspaper"
+        ],
+        [
+          "রেডিও",
+          "redio",
+          "Radio"
+        ],
+        [
+          "সম্প্রচার",
+          "shomprochar",
+          "Broadcast"
+        ],
+        [
+          "ঘটনা",
+          "ghotona",
+          "Event"
+        ],
+        [
+          "দর্শক",
+          "dorshok",
+          "Viewer"
+        ]
+      ]
+    },
+    {
+      "n": "Photography",
+      "p": [
+        [
+          "ক্যামেরা",
+          "camera",
+          "Camera"
+        ],
+        [
+          "লেন্স",
+          "lens",
+          "Lens"
+        ],
+        [
+          "আলো",
+          "alo",
+          "Light"
+        ],
+        [
+          "ছায়া",
+          "chhaya",
+          "Shadow"
+        ],
+        [
+          "ফোকাস",
+          "fokus",
+          "Focus"
+        ],
+        [
+          "আলোকচিত্র",
+          "alokchitro",
+          "Photograph"
+        ]
+      ]
+    },
+    {
+      "n": "Sports Gear",
+      "p": [
+        [
+          "বল",
+          "bol",
+          "Ball"
+        ],
+        [
+          "ব্যাট",
+          "bat",
+          "Bat"
+        ],
+        [
+          "জাল",
+          "jal",
+          "Net"
+        ],
+        [
+          "জার্সি",
+          "jarsi",
+          "Jersey"
+        ],
+        [
+          "জুতো",
+          "juto",
+          "Sports shoe"
+        ],
+        [
+          "মাঠ",
+          "math",
+          "Field"
+        ]
+      ]
+    },
+    {
+      "n": "Home Appliances",
+      "p": [
+        [
+          "ফ্রিজ",
+          "frij",
+          "Refrigerator"
+        ],
+        [
+          "ফ্যান",
+          "fan",
+          "Fan"
+        ],
+        [
+          "টেলিভিশন",
+          "television",
+          "Television"
+        ],
+        [
+          "ওয়াশিং মেশিন",
+          "washing machine",
+          "Washing machine"
+        ],
+        [
+          "ভ্যাকুয়াম",
+          "vacuum",
+          "Vacuum cleaner"
+        ],
+        [
+          "ইস্ত্রি",
+          "istri",
+          "Iron"
+        ]
+      ]
+    },
+    {
+      "n": "Market Shopping",
+      "p": [
+        [
+          "সামগ্রী",
+          "shamogri",
+          "Goods"
+        ],
+        [
+          "পণ্য",
+          "ponno",
+          "Product"
+        ],
+        [
+          "দাম",
+          "dam",
+          "Price"
+        ],
+        [
+          "ঝুড়ি",
+          "jhuri",
+          "Basket"
+        ],
+        [
+          "থলে",
+          "thole",
+          "Bag"
+        ],
+        [
+          "কেনাকাটা",
+          "kenakata",
+          "Shopping"
+        ]
+      ]
+    },
+    {
+      "n": "Village Life",
+      "p": [
+        [
+          "গ্রাম",
+          "gram",
+          "Village"
+        ],
+        [
+          "পুকুর",
+          "pukur",
+          "Pond"
+        ],
+        [
+          "ধান",
+          "dhan",
+          "Paddy"
+        ],
+        [
+          "গরুর গাড়ি",
+          "gorur gari",
+          "Bullock cart"
+        ],
+        [
+          "কুঁড়েঘর",
+          "kureghor",
+          "Hut"
+        ],
+        [
+          "হাট",
+          "hat",
+          "Rural market"
+        ]
+      ]
+    },
+    {
+      "n": "City Life",
+      "p": [
+        [
+          "শহর",
+          "shohor",
+          "City"
+        ],
+        [
+          "ট্রাফিক",
+          "traffic",
+          "Traffic"
+        ],
+        [
+          "ফুটপাত",
+          "phutpath",
+          "Sidewalk"
+        ],
+        [
+          "বহুতল",
+          "bohutol",
+          "High-rise building"
+        ],
+        [
+          "বাতি",
+          "bati",
+          "Streetlight"
+        ],
+        [
+          "যানজট",
+          "janjot",
+          "Traffic jam"
+        ]
+      ]
+    },
+    {
+      "n": "Relationships",
+      "p": [
+        [
+          "বন্ধু",
+          "bondhu",
+          "Friend"
+        ],
+        [
+          "প্রতিবেশী",
+          "protibeshi",
+          "Neighbor"
+        ],
+        [
+          "অতিথি",
+          "otithi",
+          "Guest"
+        ],
+        [
+          "পরিবার",
+          "poribar",
+          "Family"
+        ],
+        [
+          "বিবাহ",
+          "bibaho",
+          "Marriage"
+        ],
+        [
+          "ভালোবাসা",
+          "bhalobasha",
+          "Love"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Adverbs",
+      "p": [
+        [
+          "এখানে",
+          "ekhane",
+          "Here"
+        ],
+        [
+          "সেখানে",
+          "sekhane",
+          "There"
+        ],
+        [
+          "এখন",
+          "ekhon",
+          "Now"
+        ],
+        [
+          "পরে",
+          "pore",
+          "Later"
+        ],
+        [
+          "দ্রুত",
+          "druto",
+          "Quickly"
+        ],
+        [
+          "ধীরে",
+          "dhire",
+          "Slowly"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Advanced",
+      "p": [
+        [
+          "বন",
+          "bon",
+          "Forest"
+        ],
+        [
+          "পাহাড়",
+          "pahar",
+          "Mountain"
+        ],
+        [
+          "ঝর্ণা",
+          "jhorna",
+          "Waterfall"
+        ],
+        [
+          "বালুচর",
+          "baluchar",
+          "Sandbar"
+        ],
+        [
+          "জলাবদ্ধতা",
+          "jolaboddhota",
+          "Waterlogging"
+        ],
+        [
+          "খরা",
+          "khora",
+          "Drought"
+        ]
+      ]
+    },
+    {
+      "n": "Celebrations",
+      "p": [
+        [
+          "উপহার",
+          "upohar",
+          "Gift"
+        ],
+        [
+          "কেক",
+          "cake",
+          "Cake"
+        ],
+        [
+          "মোমবাতি",
+          "mombati",
+          "Candle"
+        ],
+        [
+          "নিমন্ত্রণ",
+          "nimonton",
+          "Invitation"
+        ],
+        [
+          "সাজসজ্জা",
+          "sajsajja",
+          "Decoration"
+        ],
+        [
+          "উৎসব",
+          "utshob",
+          "Festival"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Life",
+      "p": [
+        [
+          "অ্যাপ",
+          "app",
+          "App"
+        ],
+        [
+          "ফাইল",
+          "file",
+          "File"
+        ],
+        [
+          "ছবি তোলা",
+          "chhobi tola",
+          "Taking a photo"
+        ],
+        [
+          "ডাউনলোড",
+          "download",
+          "Download"
+        ],
+        [
+          "আপলোড",
+          "upload",
+          "Upload"
+        ],
+        [
+          "বার্তা পাঠানো",
+          "barta pathano",
+          "Sending a message"
+        ]
+      ]
+    },
+    {
+      "n": "Everyday Phrases",
+      "p": [
+        [
+          "নমস্কার",
+          "nomoskar",
+          "Hello"
+        ],
+        [
+          "ধন্যবাদ",
+          "dhonnobad",
+          "Thank you"
+        ],
+        [
+          "দয়া করে",
+          "doya kore",
+          "Please"
+        ],
+        [
+          "মাফ করবেন",
+          "maf korben",
+          "Excuse me"
+        ],
+        [
+          "বিদায়",
+          "biday",
+          "Goodbye"
+        ],
+        [
+          "অভিনন্দন",
+          "obhinondon",
+          "Congratulations"
+        ]
+      ]
+    },
+    {
+      "n": "Baking",
+      "p": [
+        [
+          "ময়দা",
+          "moyda",
+          "Flour"
+        ],
+        [
+          "খামির",
+          "khamir",
+          "Yeast"
+        ],
+        [
+          "ওভেন",
+          "oven",
+          "Oven"
+        ],
+        [
+          "বিস্কুট",
+          "biscut",
+          "Biscuit"
+        ],
+        [
+          "পেস্ট্রি",
+          "pestry",
+          "Pastry"
+        ],
+        [
+          "বেকারি",
+          "bekari",
+          "Bakery"
+        ]
+      ]
+    },
+    {
+      "n": "Dairy Products",
+      "p": [
+        [
+          "দই",
+          "doi",
+          "Yogurt"
+        ],
+        [
+          "পনির",
+          "ponir",
+          "Paneer"
+        ],
+        [
+          "ঘি",
+          "ghi",
+          "Ghee"
+        ],
+        [
+          "ছানা",
+          "chhana",
+          "Fresh cheese"
+        ],
+        [
+          "মালাই",
+          "malai",
+          "Cream"
+        ],
+        [
+          "মাঠা",
+          "matha",
+          "Buttermilk"
+        ]
+      ]
+    },
+    {
+      "n": "Herbs and Spices",
+      "p": [
+        [
+          "লবঙ্গ",
+          "lobongo",
+          "Clove"
+        ],
+        [
+          "এলাচ",
+          "elach",
+          "Cardamom"
+        ],
+        [
+          "দারুচিনি",
+          "daruchini",
+          "Cinnamon"
+        ],
+        [
+          "গোলমরিচ",
+          "golmorich",
+          "Black pepper"
+        ],
+        [
+          "জায়ফল",
+          "jaifol",
+          "Nutmeg"
+        ],
+        [
+          "জয়ত্রী",
+          "joyotri",
+          "Mace"
+        ]
+      ]
+    },
+    {
+      "n": "Street Snacks",
+      "p": [
+        [
+          "সিঙ্গারা",
+          "singara",
+          "Singara pastry"
+        ],
+        [
+          "সমুচা",
+          "shomucha",
+          "Samosa"
+        ],
+        [
+          "পাকোড়া",
+          "pakora",
+          "Fritter"
+        ],
+        [
+          "চানাচুর",
+          "chanachur",
+          "Spicy snack mix"
+        ],
+        [
+          "ফুচকা",
+          "phuchka",
+          "Pani puri"
+        ],
+        [
+          "চপ",
+          "chop",
+          "Savory fritter"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Accessories",
+      "p": [
+        [
+          "মোজা",
+          "moja",
+          "Socks"
+        ],
+        [
+          "বেল্ট",
+          "belt",
+          "Belt"
+        ],
+        [
+          "স্কার্ফ",
+          "scarf",
+          "Scarf"
+        ],
+        [
+          "দস্তানা",
+          "dostana",
+          "Gloves"
+        ],
+        [
+          "বোতাম",
+          "botam",
+          "Button"
+        ],
+        [
+          "চেইন",
+          "chein",
+          "Chain"
+        ]
+      ]
+    },
+    {
+      "n": "Fabrics",
+      "p": [
+        [
+          "তুলা",
+          "tula",
+          "Cotton"
+        ],
+        [
+          "রেশম",
+          "reshom",
+          "Silk"
+        ],
+        [
+          "উল",
+          "ul",
+          "Wool"
+        ],
+        [
+          "মখমল",
+          "mokhomol",
+          "Velvet"
+        ],
+        [
+          "লিনেন",
+          "linen",
+          "Linen"
+        ],
+        [
+          "কাপড়",
+          "kapor",
+          "Fabric"
+        ]
+      ]
+    },
+    {
+      "n": "Footwear",
+      "p": [
+        [
+          "স্যান্ডেল",
+          "sandel",
+          "Sandals"
+        ],
+        [
+          "বুট",
+          "but",
+          "Boots"
+        ],
+        [
+          "চটি",
+          "choti",
+          "Slippers"
+        ],
+        [
+          "জুতার ফিতা",
+          "jutar fita",
+          "Shoelace"
+        ],
+        [
+          "জুতার সোল",
+          "jutar shol",
+          "Shoe sole"
+        ],
+        [
+          "হিল",
+          "hil",
+          "Heel"
+        ]
+      ]
+    },
+    {
+      "n": "Jewelry",
+      "p": [
+        [
+          "নেকলেস",
+          "nekles",
+          "Necklace"
+        ],
+        [
+          "কানের দুল",
+          "kaner dul",
+          "Earrings"
+        ],
+        [
+          "চুড়ি",
+          "churi",
+          "Bangle"
+        ],
+        [
+          "নূপুর",
+          "nupur",
+          "Anklet"
+        ],
+        [
+          "লকেট",
+          "loket",
+          "Locket"
+        ],
+        [
+          "ব্রোচ",
+          "broch",
+          "Brooch"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Grooming",
+      "p": [
+        [
+          "চিরুনি",
+          "chiruni",
+          "Comb"
+        ],
+        [
+          "শ্যাম্পু",
+          "shampoo",
+          "Shampoo"
+        ],
+        [
+          "নখ",
+          "nokh",
+          "Nail"
+        ],
+        [
+          "নখ কাটার",
+          "nokh katar",
+          "Nail clipper"
+        ],
+        [
+          "ক্ষুর",
+          "khur",
+          "Razor"
+        ],
+        [
+          "সুগন্ধি",
+          "shugondhi",
+          "Perfume"
+        ]
+      ]
+    },
+    {
+      "n": "Laundry",
+      "p": [
+        [
+          "কাপড় কাচা",
+          "kapor kacha",
+          "Washing clothes"
+        ],
+        [
+          "ডিটারজেন্ট",
+          "detergent",
+          "Detergent"
+        ],
+        [
+          "শুকানো",
+          "shukano",
+          "Drying"
+        ],
+        [
+          "ভাঁজ করা",
+          "bhanj kora",
+          "Folding"
+        ],
+        [
+          "দাগ",
+          "dag",
+          "Stain"
+        ],
+        [
+          "কাপড়ের ঝুড়ি",
+          "kaporer jhuri",
+          "Laundry basket"
+        ]
+      ]
+    },
+    {
+      "n": "Cleaning Tools",
+      "p": [
+        [
+          "ঝাড়ু",
+          "jharu",
+          "Broom"
+        ],
+        [
+          "মোছার মপ",
+          "mochar mop",
+          "Mop"
+        ],
+        [
+          "স্পঞ্জ",
+          "sponge",
+          "Sponge"
+        ],
+        [
+          "ঝাড়ন",
+          "jharon",
+          "Duster"
+        ],
+        [
+          "আবর্জনার ঝুড়ি",
+          "aborjonar jhuri",
+          "Wastebasket"
+        ],
+        [
+          "জীবাণুনাশক",
+          "jibanu nashok",
+          "Disinfectant"
+        ]
+      ]
+    },
+    {
+      "n": "Household Chores",
+      "p": [
+        [
+          "ঘর মোছা",
+          "ghor mocha",
+          "Mopping the floor"
+        ],
+        [
+          "ঝাড় দেওয়া",
+          "jhar deoa",
+          "Sweeping"
+        ],
+        [
+          "বাসন মাজা",
+          "bashon maja",
+          "Washing dishes"
+        ],
+        [
+          "বিছানা গোছানো",
+          "bichhana gochhano",
+          "Making the bed"
+        ],
+        [
+          "রান্না করা",
+          "ranna kora",
+          "Cooking"
+        ],
+        [
+          "গাছপালায় পানি দেওয়া",
+          "gachpalay pani deoa",
+          "Watering plants"
+        ]
+      ]
+    },
+    {
+      "n": "Office Supplies",
+      "p": [
+        [
+          "স্ট্যাপলার",
+          "stapler",
+          "Stapler"
+        ],
+        [
+          "পেপার ক্লিপ",
+          "paper clip",
+          "Paper clip"
+        ],
+        [
+          "ফোল্ডার",
+          "folder",
+          "Folder"
+        ],
+        [
+          "মার্কার",
+          "marker",
+          "Marker"
+        ],
+        [
+          "খাম",
+          "kham",
+          "Envelope"
+        ],
+        [
+          "ক্যালকুলেটর",
+          "calculator",
+          "Calculator"
+        ]
+      ]
+    },
+    {
+      "n": "Computer Hardware",
+      "p": [
+        [
+          "কীবোর্ড",
+          "keyboard",
+          "Keyboard"
+        ],
+        [
+          "মাউস",
+          "mouse",
+          "Mouse"
+        ],
+        [
+          "প্রিন্টার",
+          "printer",
+          "Printer"
+        ],
+        [
+          "মনিটর",
+          "monitor",
+          "Monitor"
+        ],
+        [
+          "হার্ড ড্রাইভ",
+          "hard drive",
+          "Hard drive"
+        ],
+        [
+          "চার্জার",
+          "charger",
+          "Charger"
+        ]
+      ]
+    },
+    {
+      "n": "Internet Basics",
+      "p": [
+        [
+          "ব্রাউজার",
+          "browser",
+          "Browser"
+        ],
+        [
+          "লিংক",
+          "link",
+          "Link"
+        ],
+        [
+          "রাউটার",
+          "router",
+          "Router"
+        ],
+        [
+          "নেটওয়ার্ক",
+          "network",
+          "Network"
+        ],
+        [
+          "ওয়াই-ফাই",
+          "wifi",
+          "Wi-Fi"
+        ],
+        [
+          "সার্চ ইঞ্জিন",
+          "search engine",
+          "Search engine"
+        ]
+      ]
+    },
+    {
+      "n": "Mobile Phone",
+      "p": [
+        [
+          "টাচস্ক্রিন",
+          "touchscreen",
+          "Touchscreen"
+        ],
+        [
+          "ব্যাটারি",
+          "battery",
+          "Battery"
+        ],
+        [
+          "কল",
+          "call",
+          "Call"
+        ],
+        [
+          "যোগাযোগ",
+          "jogajog",
+          "Contact"
+        ],
+        [
+          "রিংটোন",
+          "ringtone",
+          "Ringtone"
+        ],
+        [
+          "চার্জ",
+          "charge",
+          "Charge"
+        ]
+      ]
+    },
+    {
+      "n": "Email Terms",
+      "p": [
+        [
+          "ইনবক্স",
+          "inbox",
+          "Inbox"
+        ],
+        [
+          "সংযুক্তি",
+          "shongjukti",
+          "Attachment"
+        ],
+        [
+          "বিষয়",
+          "bishoy",
+          "Subject"
+        ],
+        [
+          "প্রেরক",
+          "prerok",
+          "Sender"
+        ],
+        [
+          "প্রাপক",
+          "prapok",
+          "Recipient"
+        ],
+        [
+          "প্রত্যুত্তর",
+          "protuttor",
+          "Reply"
+        ]
+      ]
+    },
+    {
+      "n": "Social Media",
+      "p": [
+        [
+          "পোস্ট",
+          "post",
+          "Post"
+        ],
+        [
+          "প্রতিক্রিয়া",
+          "protikriya",
+          "Reaction"
+        ],
+        [
+          "পছন্দ",
+          "pochhondo",
+          "Like"
+        ],
+        [
+          "অনুসারী",
+          "onushari",
+          "Follower"
+        ],
+        [
+          "প্রোফাইল",
+          "profile",
+          "Profile"
+        ],
+        [
+          "হ্যাশট্যাগ",
+          "hashtag",
+          "Hashtag"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Safety",
+      "p": [
+        [
+          "গোপনীয়তা",
+          "goponiyota",
+          "Privacy"
+        ],
+        [
+          "যাচাইকরণ",
+          "jachhaikoron",
+          "Verification"
+        ],
+        [
+          "প্রতারণা",
+          "protarona",
+          "Fraud"
+        ],
+        [
+          "সন্দেহজনক",
+          "shondehojonok",
+          "Suspicious"
+        ],
+        [
+          "নিরাপদ সংযোগ",
+          "nirapod shongjog",
+          "Secure connection"
+        ],
+        [
+          "ব্যাকআপ",
+          "backup",
+          "Backup"
+        ]
+      ]
+    },
+    {
+      "n": "Photography Gear",
+      "p": [
+        [
+          "শাটার",
+          "shutter",
+          "Shutter"
+        ],
+        [
+          "ট্রাইপড",
+          "tripod",
+          "Tripod"
+        ],
+        [
+          "ফ্ল্যাশ",
+          "flash",
+          "Flash"
+        ],
+        [
+          "লেন্স ক্যাপ",
+          "lens cap",
+          "Lens cap"
+        ],
+        [
+          "পোর্ট্রেট",
+          "portrait",
+          "Portrait"
+        ],
+        [
+          "ভূদৃশ্য",
+          "bhudrishsho",
+          "Landscape"
+        ]
+      ]
+    },
+    {
+      "n": "Film Making",
+      "p": [
+        [
+          "দৃশ্য",
+          "drishsho",
+          "Scene"
+        ],
+        [
+          "পোশাক",
+          "poshak",
+          "Costume"
+        ],
+        [
+          "সম্পাদনা",
+          "shompadona",
+          "Editing"
+        ],
+        [
+          "উপশিরোনাম",
+          "uposhiro nam",
+          "Subtitle"
+        ],
+        [
+          "চিত্রগ্রহণ",
+          "chitro grohon",
+          "Filming"
+        ],
+        [
+          "শব্দপ্রভাব",
+          "shobdo probhab",
+          "Sound effect"
+        ]
+      ]
+    },
+    {
+      "n": "Theater",
+      "p": [
+        [
+          "মঞ্চনাটক",
+          "monchonatok",
+          "Stage play"
+        ],
+        [
+          "মঞ্চসামগ্রী",
+          "monchoshamogri",
+          "Stage props"
+        ],
+        [
+          "নাট্যপ্রেমী",
+          "natyopremi",
+          "Theatergoer"
+        ],
+        [
+          "সংলাপ",
+          "shonglap",
+          "Dialogue"
+        ],
+        [
+          "মহড়া",
+          "mohora",
+          "Rehearsal"
+        ],
+        [
+          "অভিনয়",
+          "obhinoy",
+          "Acting"
+        ]
+      ]
+    },
+    {
+      "n": "Dance",
+      "p": [
+        [
+          "নৃত্যশিল্পী",
+          "nritto shilpi",
+          "Dancer"
+        ],
+        [
+          "হস্তমুদ্রা",
+          "hostomudra",
+          "Hand gesture"
+        ],
+        [
+          "পদক্ষেপ",
+          "podokkhep",
+          "Step"
+        ],
+        [
+          "ঘূর্ণন",
+          "ghurnon",
+          "Spin"
+        ],
+        [
+          "কোরিওগ্রাফি",
+          "choreography",
+          "Choreography"
+        ],
+        [
+          "দলীয় নাচ",
+          "dolio nach",
+          "Group dance"
+        ]
+      ]
+    },
+    {
+      "n": "Book Genres",
+      "p": [
+        [
+          "জীবনী",
+          "jiboni",
+          "Biography"
+        ],
+        [
+          "আত্মজীবনী",
+          "atttojiboni",
+          "Autobiography"
+        ],
+        [
+          "রহস্যকাহিনি",
+          "rohosshokahini",
+          "Mystery story"
+        ],
+        [
+          "বিজ্ঞান কল্পকাহিনি",
+          "biggan kolpokahini",
+          "Science fiction"
+        ],
+        [
+          "রূপকথা",
+          "rupkotha",
+          "Fairy tale"
+        ],
+        [
+          "ভ্রমণকাহিনি",
+          "bhromonkahini",
+          "Travelogue"
+        ]
+      ]
+    },
+    {
+      "n": "Library Terms",
+      "p": [
+        [
+          "পাঠক",
+          "pathok",
+          "Reader"
+        ],
+        [
+          "ধার",
+          "dhar",
+          "Loan"
+        ],
+        [
+          "ফেরত",
+          "ferot",
+          "Return"
+        ],
+        [
+          "তাক",
+          "tak",
+          "Shelf"
+        ],
+        [
+          "সূচিপত্র",
+          "suchipotro",
+          "Table of contents"
+        ],
+        [
+          "সদস্যপদ",
+          "shodoshshopod",
+          "Membership"
+        ]
+      ]
+    },
+    {
+      "n": "River Geography",
+      "p": [
+        [
+          "উপনদী",
+          "uponodi",
+          "Tributary"
+        ],
+        [
+          "নদীতীর",
+          "noditir",
+          "Riverbank"
+        ],
+        [
+          "উৎস",
+          "utsho",
+          "Source"
+        ],
+        [
+          "মোহনা",
+          "mohona",
+          "Estuary"
+        ],
+        [
+          "বদ্বীপ",
+          "bodwip",
+          "Delta"
+        ],
+        [
+          "স্রোত",
+          "srot",
+          "Current"
+        ]
+      ]
+    },
+    {
+      "n": "Mountain Terms",
+      "p": [
+        [
+          "শৃঙ্গ",
+          "shringo",
+          "Peak"
+        ],
+        [
+          "ঢাল",
+          "dhal",
+          "Slope"
+        ],
+        [
+          "গিরিখাত",
+          "girikhat",
+          "Gorge"
+        ],
+        [
+          "গিরিপথ",
+          "giripoth",
+          "Mountain pass"
+        ],
+        [
+          "পাদদেশ",
+          "padosh",
+          "Foothill"
+        ],
+        [
+          "হিমবাহ",
+          "himobaho",
+          "Glacier"
+        ]
+      ]
+    },
+    {
+      "n": "Environmental Care",
+      "p": [
+        [
+          "পুনর্ব্যবহার",
+          "punorbebohar",
+          "Recycling"
+        ],
+        [
+          "বর্জ্য",
+          "borjo",
+          "Waste"
+        ],
+        [
+          "দূষণমুক্ত",
+          "dushon mukto",
+          "Pollution-free"
+        ],
+        [
+          "সংরক্ষণ",
+          "shongrokkhon",
+          "Conservation"
+        ],
+        [
+          "বনায়ন",
+          "bonayon",
+          "Afforestation"
+        ],
+        [
+          "প্রকৃতিবান্ধব",
+          "prokritibandhob",
+          "Eco-friendly"
+        ]
+      ]
+    },
+    {
+      "n": "Energy Sources",
+      "p": [
+        [
+          "বিদ্যুৎ",
+          "bidyut",
+          "Electricity"
+        ],
+        [
+          "সৌরশক্তি",
+          "shourshokti",
+          "Solar energy"
+        ],
+        [
+          "বায়ুশক্তি",
+          "bayushokti",
+          "Wind power"
+        ],
+        [
+          "জ্বালানি",
+          "jwalani",
+          "Fuel"
+        ],
+        [
+          "কয়লা",
+          "koyla",
+          "Coal"
+        ],
+        [
+          "প্রাকৃতিক গ্যাস",
+          "prakritik gas",
+          "Natural gas"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Animals",
+      "p": [
+        [
+          "ভেড়া",
+          "bhera",
+          "Sheep"
+        ],
+        [
+          "ঘোড়া",
+          "ghora",
+          "Horse"
+        ],
+        [
+          "শূকর",
+          "shukor",
+          "Pig"
+        ],
+        [
+          "মহিষ",
+          "mohish",
+          "Buffalo"
+        ],
+        [
+          "খরগোশ",
+          "khorogosh",
+          "Rabbit"
+        ],
+        [
+          "উট",
+          "ut",
+          "Camel"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Work",
+      "p": [
+        [
+          "লাঙল",
+          "langol",
+          "Plough"
+        ],
+        [
+          "কাস্তে",
+          "kaste",
+          "Sickle"
+        ],
+        [
+          "বীজ বোনা",
+          "bij bona",
+          "Sowing seeds"
+        ],
+        [
+          "আগাছা",
+          "agacha",
+          "Weeds"
+        ],
+        [
+          "সার",
+          "shar",
+          "Fertilizer"
+        ],
+        [
+          "মাড়াই",
+          "marai",
+          "Threshing"
+        ]
+      ]
+    },
+    {
+      "n": "Fruit Trees",
+      "p": [
+        [
+          "কাঁঠাল",
+          "kathal",
+          "Jackfruit"
+        ],
+        [
+          "পেয়ারা",
+          "peyara",
+          "Guava"
+        ],
+        [
+          "জাম",
+          "jam",
+          "Java plum"
+        ],
+        [
+          "তেঁতুল",
+          "tetul",
+          "Tamarind"
+        ],
+        [
+          "নারকেল",
+          "narkel",
+          "Coconut"
+        ],
+        [
+          "পেঁপে",
+          "pepe",
+          "Papaya"
+        ]
+      ]
+    },
+    {
+      "n": "Flowers",
+      "p": [
+        [
+          "গোলাপ",
+          "golap",
+          "Rose"
+        ],
+        [
+          "জুঁই",
+          "jui",
+          "Jasmine"
+        ],
+        [
+          "শাপলা",
+          "shapla",
+          "Water lily"
+        ],
+        [
+          "গাঁদা",
+          "gada",
+          "Marigold"
+        ],
+        [
+          "সূর্যমুখী",
+          "shurjomukhi",
+          "Sunflower"
+        ],
+        [
+          "রজনীগন্ধা",
+          "rojonigondha",
+          "Tuberose"
+        ]
+      ]
+    },
+    {
+      "n": "Reptiles and Amphibians",
+      "p": [
+        [
+          "ব্যাঙ",
+          "byang",
+          "Frog"
+        ],
+        [
+          "টিকটিকি",
+          "tiktiki",
+          "Lizard"
+        ],
+        [
+          "গিরগিটি",
+          "girgiti",
+          "Chameleon"
+        ],
+        [
+          "সালামান্ডার",
+          "salamandar",
+          "Salamander"
+        ],
+        [
+          "অজগর",
+          "ojogor",
+          "Python"
+        ],
+        [
+          "গুইসাপ",
+          "guisap",
+          "Monitor lizard"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Birds",
+      "p": [
+        [
+          "মুরগি",
+          "murgi",
+          "Hen"
+        ],
+        [
+          "মুরগির ছানা",
+          "murgir chhana",
+          "Chick"
+        ],
+        [
+          "টার্কি",
+          "turki",
+          "Turkey"
+        ],
+        [
+          "কোয়েল",
+          "koyel",
+          "Quail"
+        ],
+        [
+          "রাজহাঁস",
+          "rajhash",
+          "Swan"
+        ],
+        [
+          "পেঁচা",
+          "pecha",
+          "Owl"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean and Coast",
+      "p": [
+        [
+          "ঢেউ",
+          "dheu",
+          "Wave"
+        ],
+        [
+          "সমুদ্রতট",
+          "shomudrotot",
+          "Seashore"
+        ],
+        [
+          "বালিয়াড়ি",
+          "baliyari",
+          "Sand dune"
+        ],
+        [
+          "জোয়ারভাটা",
+          "joyarbhata",
+          "Tide"
+        ],
+        [
+          "লবণাক্ত",
+          "lobonakto",
+          "Salty"
+        ],
+        [
+          "সামুদ্রিক",
+          "shamudrik",
+          "Marine"
+        ]
+      ]
+    },
+    {
+      "n": "Digestive System",
+      "p": [
+        [
+          "পাকস্থলী",
+          "pakostholi",
+          "Stomach"
+        ],
+        [
+          "অন্ত্র",
+          "ontro",
+          "Intestine"
+        ],
+        [
+          "যকৃৎ",
+          "jokrit",
+          "Liver"
+        ],
+        [
+          "পিত্ত",
+          "pitt",
+          "Bile"
+        ],
+        [
+          "হজম",
+          "hojom",
+          "Digestion"
+        ],
+        [
+          "ক্ষুধা",
+          "khudha",
+          "Hunger"
+        ]
+      ]
+    },
+    {
+      "n": "Common Symptoms",
+      "p": [
+        [
+          "মাথাব্যথা",
+          "mathabatha",
+          "Headache"
+        ],
+        [
+          "বমি",
+          "bomi",
+          "Vomiting"
+        ],
+        [
+          "মাথা ঘোরা",
+          "matha ghora",
+          "Dizziness"
+        ],
+        [
+          "অ্যালার্জি",
+          "allergy",
+          "Allergy"
+        ],
+        [
+          "ফোলা",
+          "phola",
+          "Swelling"
+        ],
+        [
+          "দুর্বলতা",
+          "durbolota",
+          "Weakness"
+        ]
+      ]
+    },
+    {
+      "n": "At the Pharmacy",
+      "p": [
+        [
+          "বড়ি",
+          "bori",
+          "Pill"
+        ],
+        [
+          "মলম",
+          "molom",
+          "Ointment"
+        ],
+        [
+          "সিরাপ",
+          "shirap",
+          "Syrup"
+        ],
+        [
+          "মাত্রা",
+          "matra",
+          "Dose"
+        ],
+        [
+          "প্রেসক্রিপশন",
+          "prescription",
+          "Prescription"
+        ],
+        [
+          "পার্শ্বপ্রতিক্রিয়া",
+          "parshoprotikriya",
+          "Side effect"
+        ]
+      ]
+    },
+    {
+      "n": "Dental Care",
+      "p": [
+        [
+          "দাঁত",
+          "dat",
+          "Tooth"
+        ],
+        [
+          "মাড়ি",
+          "mari",
+          "Gum"
+        ],
+        [
+          "দাঁতের ডাক্তার",
+          "dater daktar",
+          "Dentist"
+        ],
+        [
+          "টুথপেস্ট",
+          "toothpaste",
+          "Toothpaste"
+        ],
+        [
+          "ফ্লস",
+          "floss",
+          "Dental floss"
+        ],
+        [
+          "দাঁতের ব্যথা",
+          "dater betha",
+          "Toothache"
+        ]
+      ]
+    },
+    {
+      "n": "Hospital Departments",
+      "p": [
+        [
+          "জরুরি বিভাগ",
+          "joruri bibhag",
+          "Emergency department"
+        ],
+        [
+          "প্রসূতি বিভাগ",
+          "proshuti bibhag",
+          "Maternity ward"
+        ],
+        [
+          "শল্যচিকিৎসা",
+          "sholyochikitsa",
+          "Surgery"
+        ],
+        [
+          "রোগনির্ণয়",
+          "rognirnoy",
+          "Diagnosis"
+        ],
+        [
+          "এক্স-রে",
+          "x-ray",
+          "X-ray"
+        ],
+        [
+          "অ্যাম্বুলেন্স",
+          "ambulance",
+          "Ambulance"
+        ]
+      ]
+    },
+    {
+      "n": "Emergency Response",
+      "p": [
+        [
+          "প্রাথমিক চিকিৎসা",
+          "prathomik chikitsa",
+          "First aid"
+        ],
+        [
+          "ব্যান্ডেজ",
+          "bandage",
+          "Bandage"
+        ],
+        [
+          "স্ট্রেচার",
+          "stretcher",
+          "Stretcher"
+        ],
+        [
+          "আগুন নেভানো",
+          "agun nebhano",
+          "Firefighting"
+        ],
+        [
+          "উদ্ধারকারী",
+          "uddharkari",
+          "Rescuer"
+        ],
+        [
+          "ফায়ার সার্ভিস",
+          "fire service",
+          "Fire service"
+        ]
+      ]
+    },
+    {
+      "n": "Athletics",
+      "p": [
+        [
+          "দৌড়বিদ",
+          "dourbid",
+          "Runner"
+        ],
+        [
+          "দৌড় প্রতিযোগিতা",
+          "dour protijogita",
+          "Race"
+        ],
+        [
+          "দূরত্ব",
+          "durotto",
+          "Distance"
+        ],
+        [
+          "বাধা",
+          "badha",
+          "Hurdle"
+        ],
+        [
+          "পদক",
+          "podok",
+          "Medal"
+        ],
+        [
+          "রেকর্ড",
+          "record",
+          "Record"
+        ]
+      ]
+    },
+    {
+      "n": "Cricket Terms",
+      "p": [
+        [
+          "উইকেট",
+          "wicket",
+          "Wicket"
+        ],
+        [
+          "ব্যাটসম্যান",
+          "batsman",
+          "Batter"
+        ],
+        [
+          "বোলার",
+          "bowler",
+          "Bowler"
+        ],
+        [
+          "আম্পায়ার",
+          "umpire",
+          "Umpire"
+        ],
+        [
+          "রান",
+          "run",
+          "Run"
+        ],
+        [
+          "ওভার",
+          "over",
+          "Over"
+        ]
+      ]
+    },
+    {
+      "n": "Football Terms",
+      "p": [
+        [
+          "গোলরক্ষক",
+          "golrokkhok",
+          "Goalkeeper"
+        ],
+        [
+          "গোলপোস্ট",
+          "golpost",
+          "Goalpost"
+        ],
+        [
+          "পেনাল্টি",
+          "penalty",
+          "Penalty"
+        ],
+        [
+          "পাস",
+          "pass",
+          "Pass"
+        ],
+        [
+          "রেফারি",
+          "referee",
+          "Referee"
+        ],
+        [
+          "অর্ধেক",
+          "ordhek",
+          "Half"
+        ]
+      ]
+    },
+    {
+      "n": "Board Games",
+      "p": [
+        [
+          "দাবা",
+          "daba",
+          "Chess"
+        ],
+        [
+          "গুটি",
+          "guti",
+          "Game piece"
+        ],
+        [
+          "পাশা",
+          "pasha",
+          "Dice"
+        ],
+        [
+          "বোর্ড",
+          "board",
+          "Board"
+        ],
+        [
+          "চাল",
+          "chal",
+          "Move"
+        ],
+        [
+          "জয়ী",
+          "joyi",
+          "Winner"
+        ]
+      ]
+    },
+    {
+      "n": "Vehicle Parts",
+      "p": [
+        [
+          "চাকা",
+          "chaka",
+          "Wheel"
+        ],
+        [
+          "ইঞ্জিন",
+          "engine",
+          "Engine"
+        ],
+        [
+          "ব্রেক",
+          "brake",
+          "Brake"
+        ],
+        [
+          "স্টিয়ারিং",
+          "steering",
+          "Steering wheel"
+        ],
+        [
+          "উইন্ডশিল্ড",
+          "windshield",
+          "Windshield"
+        ],
+        [
+          "হেডলাইট",
+          "headlight",
+          "Headlight"
+        ]
+      ]
+    },
+    {
+      "n": "Public Transport",
+      "p": [
+        [
+          "রিকশা",
+          "riksha",
+          "Rickshaw"
+        ],
+        [
+          "সিএনজি",
+          "cng",
+          "Auto-rickshaw"
+        ],
+        [
+          "মেট্রোরেল",
+          "metrorail",
+          "Metro rail"
+        ],
+        [
+          "ভাড়া",
+          "bhara",
+          "Fare"
+        ],
+        [
+          "যাত্রীছাউনি",
+          "jatrichhauni",
+          "Passenger shelter"
+        ],
+        [
+          "রুট",
+          "route",
+          "Route"
+        ]
+      ]
+    },
+    {
+      "n": "Road Signs",
+      "p": [
+        [
+          "প্রবেশ নিষেধ",
+          "probesh nishedh",
+          "No entry"
+        ],
+        [
+          "একদিকে",
+          "ekdike",
+          "One way"
+        ],
+        [
+          "গতি সীমা",
+          "goti shima",
+          "Speed limit"
+        ],
+        [
+          "সতর্ক সংকেত",
+          "shotorko shongket",
+          "Warning sign"
+        ],
+        [
+          "পারাপার",
+          "parapar",
+          "Crossing"
+        ],
+        [
+          "ট্রাফিক বাতি",
+          "traffic bati",
+          "Traffic light"
+        ]
+      ]
+    },
+    {
+      "n": "At the Airport",
+      "p": [
+        [
+          "চেক-ইন",
+          "check-in",
+          "Check-in"
+        ],
+        [
+          "পাসপোর্ট নিয়ন্ত্রণ",
+          "passport niyontron",
+          "Passport control"
+        ],
+        [
+          "প্রস্থান",
+          "prosthan",
+          "Departure"
+        ],
+        [
+          "আগমন",
+          "agomon",
+          "Arrival"
+        ],
+        [
+          "লাগেজ সংগ্রহ",
+          "luggage shongroho",
+          "Baggage claim"
+        ],
+        [
+          "নিরাপত্তা পরীক্ষা",
+          "nirapotta porikkha",
+          "Security check"
+        ]
+      ]
+    }
+  ]
+}
