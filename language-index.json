@@ -1,0 +1,58 @@
+[
+  {
+    "code": "ar",
+    "name": "Arabic",
+    "nativeName": "العربية",
+    "title": "Arabic Link",
+    "fontFamily": "Noto Sans Arabic",
+    "description": "Match Arabic words with their English meanings"
+  },
+  {
+    "code": "bn",
+    "name": "Bengali",
+    "nativeName": "বাংলা",
+    "title": "Bengali Link",
+    "fontFamily": "Noto Sans Bengali",
+    "description": "Match Bengali words with their English meanings"
+  },
+  {
+    "code": "de",
+    "name": "German",
+    "nativeName": "Deutsch",
+    "title": "German Link",
+    "fontFamily": "Outfit",
+    "description": "Match German words with their English meanings"
+  },
+  {
+    "code": "es",
+    "name": "Spanish",
+    "nativeName": "Español",
+    "title": "Spanish Link",
+    "fontFamily": "Outfit",
+    "description": "Match Spanish words with their English meanings"
+  },
+  {
+    "code": "fa",
+    "name": "Persian",
+    "nativeName": "فارسی",
+    "title": "Persian Link",
+    "fontFamily": "Noto Sans Arabic",
+    "description": "Match Persian words with their English meanings"
+  },
+  {
+    "code": "fr",
+    "name": "French",
+    "nativeName": "Français",
+    "title": "French Link",
+    "fontFamily": "Outfit",
+    "description": "Match French words with their English meanings"
+  },
+  {
+    "code": "hi",
+    "name": "Hindi",
+    "nativeName": "हिन्दी",
+    "title": "Hindi Link",
+    "fontFamily": "Noto Sans Devanagari",
+    "description": "Match Hindi words with their English meanings"
+  }
+]
