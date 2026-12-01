@@ -82,9 +82,9 @@
       "n": "Fruits",
       "p": [
         [
-          "Apfel",
-          "der",
-          "Apple"
+          "Mango",
+          "die",
+          "Mango"
         ],
         [
           "Orange",
@@ -97,6 +97,11 @@
           "Banana"
         ],
         [
+          "Apfel",
+          "der",
+          "Apple"
+        ],
+        [
           "Zitrone",
           "die",
           "Lemon"
@@ -105,11 +110,6 @@
           "Traube",
           "die",
           "Grape"
-        ],
-        [
-          "Erdbeere",
-          "die",
-          "Strawberry"
         ]
       ]
     },
@@ -159,7 +159,7 @@
         [
           "Hose",
           "die",
-          "Trousers"
+          "Pants"
         ],
         [
           "Schuh",
@@ -257,9 +257,9 @@
       "n": "Personal Items",
       "p": [
         [
-          "Handy",
+          "Telefon",
           "das",
-          "Mobile phone"
+          "Phone"
         ],
         [
           "Schlüssel",
@@ -272,9 +272,9 @@
           "Watch"
         ],
         [
-          "Geldbörse",
+          "Handtasche",
           "die",
-          "Wallet"
+          "Purse"
         ],
         [
           "Brille",
@@ -339,7 +339,7 @@
         [
           "Straße",
           "die",
-          "Street"
+          "Road"
         ],
         [
           "Brücke",
@@ -372,9 +372,9 @@
           "Chicken"
         ],
         [
-          "Linse",
+          "Linsen",
           "die",
-          "Lentil"
+          "Lentils"
         ],
         [
           "Gemüse",
@@ -382,14 +382,14 @@
           "Vegetables"
         ],
         [
-          "Süßigkeit",
+          "Süßigkeiten",
           "die",
-          "Sweet / candy"
+          "Sweets"
         ],
         [
-          "Nudel",
+          "Nudeln",
           "die",
-          "Noodle"
+          "Noodles"
         ]
       ]
     },
@@ -417,14 +417,14 @@
           "Water"
         ],
         [
-          "Limonade",
-          "die",
-          "Lemonade"
+          "Lassi",
+          "der",
+          "Lassi"
         ],
         [
-          "Bier",
+          "Kaltgetränk",
           "das",
-          "Beer"
+          "Cold drink"
         ]
       ]
     },
@@ -447,9 +447,9 @@
           "To sleep"
         ],
         [
-          "gehen",
-          "verb",
-          "To walk / go"
+          "zu Fuß gehen",
+          "verb phrase",
+          "To walk"
         ],
         [
           "laufen",
@@ -564,7 +564,7 @@
         [
           "Fahrrad",
           "das",
-          "Bicycle"
+          "Cycle"
         ]
       ]
     },
@@ -705,6 +705,6306 @@
           "Tochter",
           "die",
           "Daughter"
+        ]
+      ]
+    },
+    {
+      "n": "Vegetables",
+      "p": [
+        [
+          "Kartoffel",
+          "die",
+          "Potato"
+        ],
+        [
+          "Zwiebel",
+          "die",
+          "Onion"
+        ],
+        [
+          "Knoblauch",
+          "der",
+          "Garlic"
+        ],
+        [
+          "Flaschenkürbis",
+          "der",
+          "Bottle gourd"
+        ],
+        [
+          "Kochbanane",
+          "die",
+          "Raw banana"
+        ],
+        [
+          "Radieschen",
+          "das",
+          "Radish"
+        ]
+      ]
+    },
+    {
+      "n": "Spices",
+      "p": [
+        [
+          "Kurkumapulver",
+          "das",
+          "Turmeric powder"
+        ],
+        [
+          "Chilischote",
+          "die",
+          "Chili"
+        ],
+        [
+          "Kreuzkümmel",
+          "der",
+          "Cumin"
+        ],
+        [
+          "Koriander",
+          "der",
+          "Coriander"
+        ],
+        [
+          "Öl",
+          "das",
+          "Oil"
+        ],
+        [
+          "Salz",
+          "das",
+          "Salt"
+        ]
+      ]
+    },
+    {
+      "n": "Cooking Methods",
+      "p": [
+        [
+          "gebraten",
+          "adjective",
+          "Fried"
+        ],
+        [
+          "gekocht",
+          "adjective",
+          "Cooked"
+        ],
+        [
+          "verbrannt",
+          "adjective",
+          "Burnt"
+        ],
+        [
+          "roh",
+          "adjective",
+          "Raw"
+        ],
+        [
+          "frisch",
+          "adjective",
+          "Fresh"
+        ],
+        [
+          "wässrig",
+          "adjective",
+          "Thin / watery"
+        ]
+      ]
+    },
+    {
+      "n": "Furniture",
+      "p": [
+        [
+          "Kleiderschrank",
+          "der",
+          "Wardrobe"
+        ],
+        [
+          "Tischlampe",
+          "die",
+          "Table lamp"
+        ],
+        [
+          "Sofa",
+          "das",
+          "Sofa"
+        ],
+        [
+          "Teppich",
+          "der",
+          "Carpet"
+        ],
+        [
+          "Vorhang",
+          "der",
+          "Curtain"
+        ],
+        [
+          "Kronleuchter",
+          "der",
+          "Chandelier"
+        ]
+      ]
+    },
+    {
+      "n": "Rooms",
+      "p": [
+        [
+          "Küche",
+          "die",
+          "Kitchen"
+        ],
+        [
+          "Badezimmer",
+          "das",
+          "Bathroom"
+        ],
+        [
+          "Wohnzimmer",
+          "das",
+          "Drawing room"
+        ],
+        [
+          "Veranda",
+          "die",
+          "Veranda"
+        ],
+        [
+          "Dachterrasse",
+          "die",
+          "Rooftop"
+        ],
+        [
+          "Garage",
+          "die",
+          "Garage"
+        ]
+      ]
+    },
+    {
+      "n": "Garden",
+      "p": [
+        [
+          "Blume",
+          "die",
+          "Flower"
+        ],
+        [
+          "Baum",
+          "der",
+          "Tree"
+        ],
+        [
+          "Gras",
+          "das",
+          "Grass"
+        ],
+        [
+          "Ranke",
+          "die",
+          "Vine"
+        ],
+        [
+          "Samen",
+          "der",
+          "Seed"
+        ],
+        [
+          "Erde",
+          "die",
+          "Soil"
+        ]
+      ]
+    },
+    {
+      "n": "Quantity Words",
+      "p": [
+        [
+          "eins",
+          "quantifier",
+          "One item"
+        ],
+        [
+          "zwei",
+          "quantifier",
+          "Two items"
+        ],
+        [
+          "mehrere",
+          "quantifier",
+          "Several"
+        ],
+        [
+          "viele",
+          "quantifier",
+          "Many"
+        ],
+        [
+          "wenige",
+          "quantifier",
+          "Few"
+        ],
+        [
+          "alle",
+          "quantifier",
+          "All"
+        ]
+      ]
+    },
+    {
+      "n": "Directions",
+      "p": [
+        [
+          "Norden",
+          "der",
+          "North"
+        ],
+        [
+          "Süden",
+          "der",
+          "South"
+        ],
+        [
+          "Osten",
+          "der",
+          "East"
+        ],
+        [
+          "Westen",
+          "der",
+          "West"
+        ],
+        [
+          "oben",
+          "adverb",
+          "Up"
+        ],
+        [
+          "unten",
+          "adverb",
+          "Down"
+        ]
+      ]
+    },
+    {
+      "n": "More Animals",
+      "p": [
+        [
+          "Elefant",
+          "der",
+          "Elephant"
+        ],
+        [
+          "Tiger",
+          "der",
+          "Tiger"
+        ],
+        [
+          "Löwe",
+          "der",
+          "Lion"
+        ],
+        [
+          "Krähe",
+          "die",
+          "Crow"
+        ],
+        [
+          "Schlange",
+          "die",
+          "Snake"
+        ],
+        [
+          "Schildkröte",
+          "die",
+          "Turtle"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Basics",
+      "p": [
+        [
+          "Fluss",
+          "der",
+          "River"
+        ],
+        [
+          "Meer",
+          "das",
+          "Sea"
+        ],
+        [
+          "Himmel",
+          "der",
+          "Sky"
+        ],
+        [
+          "Sonne",
+          "die",
+          "Sun"
+        ],
+        [
+          "Mond",
+          "der",
+          "Moon"
+        ],
+        [
+          "Stern",
+          "der",
+          "Star"
+        ]
+      ]
+    },
+    {
+      "n": "Generations",
+      "p": [
+        [
+          "Großvater",
+          "der",
+          "Grandfather"
+        ],
+        [
+          "Großmutter",
+          "die",
+          "Grandmother"
+        ],
+        [
+          "Enkel",
+          "der",
+          "Grandson"
+        ],
+        [
+          "Enkelin",
+          "die",
+          "Granddaughter"
+        ],
+        [
+          "Sohn",
+          "der",
+          "Son"
+        ],
+        [
+          "Kind",
+          "das",
+          "Child / offspring"
+        ]
+      ]
+    },
+    {
+      "n": "Body Advanced",
+      "p": [
+        [
+          "Rücken",
+          "der",
+          "Back"
+        ],
+        [
+          "Taille",
+          "die",
+          "Waist"
+        ],
+        [
+          "Schulter",
+          "die",
+          "Shoulder"
+        ],
+        [
+          "Knie",
+          "das",
+          "Knee"
+        ],
+        [
+          "Bein",
+          "das",
+          "Leg"
+        ],
+        [
+          "Finger",
+          "der",
+          "Finger"
+        ]
+      ]
+    },
+    {
+      "n": "Health",
+      "p": [
+        [
+          "Medikament",
+          "das",
+          "Medicine"
+        ],
+        [
+          "Schmerz",
+          "der",
+          "Pain"
+        ],
+        [
+          "Fieber",
+          "das",
+          "Fever"
+        ],
+        [
+          "Husten",
+          "der",
+          "Cough"
+        ],
+        [
+          "Erkältung",
+          "die",
+          "Cold"
+        ],
+        [
+          "Magenverstimmung",
+          "die",
+          "Upset stomach"
+        ]
+      ]
+    },
+    {
+      "n": "Basic Emotions",
+      "p": [
+        [
+          "glücklich",
+          "adjective",
+          "Happy"
+        ],
+        [
+          "traurig",
+          "adjective",
+          "Sad"
+        ],
+        [
+          "Angst",
+          "die",
+          "Fear"
+        ],
+        [
+          "Ärger",
+          "der",
+          "Anger"
+        ],
+        [
+          "überrascht",
+          "adjective",
+          "Surprised"
+        ],
+        [
+          "verärgert",
+          "adjective",
+          "Annoyed"
+        ]
+      ]
+    },
+    {
+      "n": "Personality",
+      "p": [
+        [
+          "intelligent",
+          "adjective",
+          "Intelligent"
+        ],
+        [
+          "warmherzig",
+          "adjective",
+          "Kind-hearted"
+        ],
+        [
+          "gierig",
+          "adjective",
+          "Greedy"
+        ],
+        [
+          "mutig",
+          "adjective",
+          "Brave"
+        ],
+        [
+          "faul",
+          "adjective",
+          "Lazy"
+        ],
+        [
+          "bescheiden",
+          "adjective",
+          "Humble"
+        ]
+      ]
+    },
+    {
+      "n": "Social Actions",
+      "p": [
+        [
+          "sprechen",
+          "verb",
+          "To talk"
+        ],
+        [
+          "zuhören",
+          "verb",
+          "To listen"
+        ],
+        [
+          "sehen",
+          "verb",
+          "To see"
+        ],
+        [
+          "verstehen",
+          "verb",
+          "To understand"
+        ],
+        [
+          "vergessen",
+          "verb",
+          "To forget"
+        ],
+        [
+          "sich erinnern",
+          "verb phrase",
+          "To remember"
+        ]
+      ]
+    },
+    {
+      "n": "School Life",
+      "p": [
+        [
+          "lernen",
+          "verb",
+          "To study"
+        ],
+        [
+          "schreiben",
+          "verb",
+          "To write"
+        ],
+        [
+          "Klasse",
+          "die",
+          "Class"
+        ],
+        [
+          "Ferien",
+          "die",
+          "Holiday"
+        ],
+        [
+          "Hausaufgaben",
+          "die",
+          "Homework"
+        ],
+        [
+          "Unterrichtsstunde",
+          "die",
+          "Lesson"
+        ]
+      ]
+    },
+    {
+      "n": "Office",
+      "p": [
+        [
+          "Büro",
+          "das",
+          "Office"
+        ],
+        [
+          "Meeting",
+          "das",
+          "Meeting"
+        ],
+        [
+          "Projekt",
+          "das",
+          "Project"
+        ],
+        [
+          "Frist",
+          "die",
+          "Deadline"
+        ],
+        [
+          "Chef",
+          "der",
+          "Boss"
+        ],
+        [
+          "Kollege",
+          "der",
+          "Colleague"
+        ]
+      ]
+    },
+    {
+      "n": "Technology",
+      "p": [
+        [
+          "Computer",
+          "der",
+          "Computer"
+        ],
+        [
+          "Internet",
+          "das",
+          "Internet"
+        ],
+        [
+          "Website",
+          "die",
+          "Website"
+        ],
+        [
+          "E-Mail",
+          "die",
+          "Email"
+        ],
+        [
+          "Passwort",
+          "das",
+          "Password"
+        ],
+        [
+          "Bildschirm",
+          "der",
+          "Screen"
+        ]
+      ]
+    },
+    {
+      "n": "Communication",
+      "p": [
+        [
+          "Brief",
+          "der",
+          "Letter"
+        ],
+        [
+          "Nachricht",
+          "die",
+          "News"
+        ],
+        [
+          "Mitteilung",
+          "die",
+          "Message"
+        ],
+        [
+          "Anruf",
+          "der",
+          "Phone call"
+        ],
+        [
+          "Videoanruf",
+          "der",
+          "Video call"
+        ],
+        [
+          "Bekanntmachung",
+          "die",
+          "Notice"
+        ]
+      ]
+    },
+    {
+      "n": "Skilled Professions",
+      "p": [
+        [
+          "Arzt",
+          "der",
+          "Doctor"
+        ],
+        [
+          "Ingenieur",
+          "der",
+          "Engineer"
+        ],
+        [
+          "Anwalt",
+          "der",
+          "Lawyer"
+        ],
+        [
+          "Krankenschwester",
+          "die",
+          "Nurse"
+        ],
+        [
+          "Künstler",
+          "der",
+          "Artist"
+        ],
+        [
+          "Schriftsteller",
+          "der",
+          "Writer"
+        ]
+      ]
+    },
+    {
+      "n": "Government",
+      "p": [
+        [
+          "Regierung",
+          "die",
+          "Government"
+        ],
+        [
+          "Wahl",
+          "die",
+          "Election"
+        ],
+        [
+          "Stimme",
+          "die",
+          "Vote"
+        ],
+        [
+          "Präsident",
+          "der",
+          "President"
+        ],
+        [
+          "Minister",
+          "der",
+          "Minister"
+        ],
+        [
+          "Parlament",
+          "das",
+          "Parliament"
+        ]
+      ]
+    },
+    {
+      "n": "Safety",
+      "p": [
+        [
+          "Diebstahl",
+          "der",
+          "Theft"
+        ],
+        [
+          "Unfall",
+          "der",
+          "Accident"
+        ],
+        [
+          "Notfall",
+          "der",
+          "Emergency"
+        ],
+        [
+          "Sicherheit",
+          "die",
+          "Safety"
+        ],
+        [
+          "Rettung",
+          "die",
+          "Rescue"
+        ],
+        [
+          "Wachsamkeit",
+          "die",
+          "Alertness"
+        ]
+      ]
+    },
+    {
+      "n": "Trade",
+      "p": [
+        [
+          "Geschäft",
+          "das",
+          "Business"
+        ],
+        [
+          "Ladenbesitzer",
+          "der",
+          "Shopkeeper"
+        ],
+        [
+          "Käufer",
+          "der",
+          "Buyer"
+        ],
+        [
+          "Verkäufer",
+          "der",
+          "Seller"
+        ],
+        [
+          "Preis",
+          "der",
+          "Price"
+        ],
+        [
+          "Vereinbarung",
+          "die",
+          "Agreement"
+        ]
+      ]
+    },
+    {
+      "n": "Banking",
+      "p": [
+        [
+          "Geld",
+          "das",
+          "Money"
+        ],
+        [
+          "Bank",
+          "die",
+          "Bank"
+        ],
+        [
+          "Konto",
+          "das",
+          "Account"
+        ],
+        [
+          "Abhebung",
+          "die",
+          "Withdrawal"
+        ],
+        [
+          "Einzahlung",
+          "die",
+          "Deposit"
+        ],
+        [
+          "Buchhaltung",
+          "die",
+          "Accounting"
+        ]
+      ]
+    },
+    {
+      "n": "Landforms",
+      "p": [
+        [
+          "Insel",
+          "die",
+          "Island"
+        ],
+        [
+          "Wasserfall",
+          "der",
+          "Waterfall"
+        ],
+        [
+          "See",
+          "der",
+          "Lake"
+        ],
+        [
+          "Hochland",
+          "das",
+          "Plateau"
+        ],
+        [
+          "Küste",
+          "die",
+          "Coast"
+        ],
+        [
+          "Meerenge",
+          "die",
+          "Strait"
+        ]
+      ]
+    },
+    {
+      "n": "Places",
+      "p": [
+        [
+          "Indien",
+          "proper noun",
+          "India"
+        ],
+        [
+          "Bangladesch",
+          "proper noun",
+          "Bangladesh"
+        ],
+        [
+          "Dhaka",
+          "proper noun",
+          "Dhaka"
+        ],
+        [
+          "Kolkata",
+          "proper noun",
+          "Kolkata"
+        ],
+        [
+          "London",
+          "proper noun",
+          "London"
+        ],
+        [
+          "New York",
+          "proper noun",
+          "New York"
+        ]
+      ]
+    },
+    {
+      "n": "Worship",
+      "p": [
+        [
+          "Tempel",
+          "der",
+          "Temple"
+        ],
+        [
+          "Moschee",
+          "die",
+          "Mosque"
+        ],
+        [
+          "Kirche",
+          "die",
+          "Church"
+        ],
+        [
+          "Gebet",
+          "das",
+          "Prayer"
+        ],
+        [
+          "Religion",
+          "die",
+          "Religion"
+        ],
+        [
+          "Anbetung",
+          "die",
+          "Worship"
+        ]
+      ]
+    },
+    {
+      "n": "Festivals",
+      "p": [
+        [
+          "religiöse Zeremonie",
+          "die",
+          "Worship ceremony"
+        ],
+        [
+          "Eidfest",
+          "das",
+          "Eid"
+        ],
+        [
+          "Weihnachten",
+          "noun",
+          "Christmas"
+        ],
+        [
+          "Neujahr",
+          "das",
+          "New Year"
+        ],
+        [
+          "Feuerwerk",
+          "das",
+          "Fireworks"
+        ],
+        [
+          "Feier",
+          "die",
+          "Ceremony"
+        ]
+      ]
+    },
+    {
+      "n": "Creativity",
+      "p": [
+        [
+          "Bild",
+          "das",
+          "Picture"
+        ],
+        [
+          "zeichnen",
+          "verb",
+          "To draw"
+        ],
+        [
+          "Lied",
+          "das",
+          "Song"
+        ],
+        [
+          "ein Instrument spielen",
+          "verb phrase",
+          "To play instrument"
+        ],
+        [
+          "tanzen",
+          "verb",
+          "To dance"
+        ],
+        [
+          "erschaffen",
+          "verb",
+          "To create"
+        ]
+      ]
+    },
+    {
+      "n": "Taste and Texture",
+      "p": [
+        [
+          "klebrig",
+          "adjective",
+          "Sticky"
+        ],
+        [
+          "sauer",
+          "adjective",
+          "Sour"
+        ],
+        [
+          "salzig",
+          "adjective",
+          "Salty"
+        ],
+        [
+          "scharf",
+          "adjective",
+          "Spicy"
+        ],
+        [
+          "weich",
+          "adjective",
+          "Soft"
+        ],
+        [
+          "hart",
+          "adjective",
+          "Hard"
+        ]
+      ]
+    },
+    {
+      "n": "Construction",
+      "p": [
+        [
+          "Ziegelstein",
+          "der",
+          "Brick"
+        ],
+        [
+          "Zement",
+          "der",
+          "Cement"
+        ],
+        [
+          "Sand",
+          "der",
+          "Sand"
+        ],
+        [
+          "Eisen",
+          "das",
+          "Iron"
+        ],
+        [
+          "Holz",
+          "das",
+          "Wood"
+        ],
+        [
+          "Farbe",
+          "die",
+          "Paint"
+        ]
+      ]
+    },
+    {
+      "n": "Senses",
+      "p": [
+        [
+          "Geruch",
+          "der",
+          "Smell"
+        ],
+        [
+          "Geschmack",
+          "der",
+          "Taste"
+        ],
+        [
+          "Berührung",
+          "die",
+          "Touch"
+        ],
+        [
+          "Geräusch",
+          "das",
+          "Sound"
+        ],
+        [
+          "Sehen",
+          "das",
+          "Sight"
+        ],
+        [
+          "Gehör",
+          "das",
+          "Hearing"
+        ]
+      ]
+    },
+    {
+      "n": "Travel",
+      "p": [
+        [
+          "Ticket",
+          "das",
+          "Ticket"
+        ],
+        [
+          "Reisepass",
+          "der",
+          "Passport"
+        ],
+        [
+          "Visum",
+          "das",
+          "Visa"
+        ],
+        [
+          "Hotel",
+          "das",
+          "Hotel"
+        ],
+        [
+          "Gepäck",
+          "das",
+          "Luggage"
+        ],
+        [
+          "Reise",
+          "die",
+          "Journey"
+        ]
+      ]
+    },
+    {
+      "n": "Sports",
+      "p": [
+        [
+          "Spiel",
+          "das",
+          "Game"
+        ],
+        [
+          "Cricket",
+          "das",
+          "Cricket"
+        ],
+        [
+          "Fußball",
+          "der",
+          "Football"
+        ],
+        [
+          "Mannschaft",
+          "die",
+          "Team"
+        ],
+        [
+          "Wettbewerb",
+          "der",
+          "Competition"
+        ],
+        [
+          "Champion",
+          "der",
+          "Champion"
+        ]
+      ]
+    },
+    {
+      "n": "Instruments",
+      "p": [
+        [
+          "Tabla",
+          "die",
+          "Tabla"
+        ],
+        [
+          "Harmonium",
+          "das",
+          "Harmonium"
+        ],
+        [
+          "Flöte",
+          "die",
+          "Flute"
+        ],
+        [
+          "Sitar",
+          "die",
+          "Sitar"
+        ],
+        [
+          "Trommel",
+          "die",
+          "Drum"
+        ],
+        [
+          "Geige",
+          "die",
+          "Violin"
+        ]
+      ]
+    },
+    {
+      "n": "Agriculture",
+      "p": [
+        [
+          "Anbau",
+          "der",
+          "Cultivation"
+        ],
+        [
+          "Ernte",
+          "die",
+          "Crop"
+        ],
+        [
+          "Land",
+          "das",
+          "Land"
+        ],
+        [
+          "Bewässerung",
+          "die",
+          "Irrigation"
+        ],
+        [
+          "Landwirtschaft",
+          "die",
+          "Agriculture"
+        ],
+        [
+          "Erntezeit",
+          "die",
+          "Harvest"
+        ]
+      ]
+    },
+    {
+      "n": "Measurements",
+      "p": [
+        [
+          "Länge",
+          "die",
+          "Length"
+        ],
+        [
+          "Breite",
+          "die",
+          "Width"
+        ],
+        [
+          "Höhe",
+          "die",
+          "Height"
+        ],
+        [
+          "Gewicht",
+          "das",
+          "Weight"
+        ],
+        [
+          "Volumen",
+          "das",
+          "Volume"
+        ],
+        [
+          "Temperatur",
+          "die",
+          "Temperature"
+        ]
+      ]
+    },
+    {
+      "n": "Food Prep",
+      "p": [
+        [
+          "mischen",
+          "verb",
+          "To mix"
+        ],
+        [
+          "schneiden",
+          "verb",
+          "To cut"
+        ],
+        [
+          "zerdrücken",
+          "verb",
+          "To mash"
+        ],
+        [
+          "abseihen",
+          "verb",
+          "To strain"
+        ],
+        [
+          "stocken",
+          "verb",
+          "To set"
+        ],
+        [
+          "erhitzen",
+          "verb",
+          "To heat"
+        ]
+      ]
+    },
+    {
+      "n": "Social Issues",
+      "p": [
+        [
+          "Armut",
+          "die",
+          "Poverty"
+        ],
+        [
+          "Arbeitslosigkeit",
+          "die",
+          "Unemployment"
+        ],
+        [
+          "Bildung",
+          "die",
+          "Education"
+        ],
+        [
+          "Gesundheit",
+          "die",
+          "Health"
+        ],
+        [
+          "Umwelt",
+          "die",
+          "Environment"
+        ],
+        [
+          "Umweltverschmutzung",
+          "die",
+          "Pollution"
+        ]
+      ]
+    },
+    {
+      "n": "Fitness",
+      "p": [
+        [
+          "Training",
+          "das",
+          "Exercise"
+        ],
+        [
+          "Laufen",
+          "das",
+          "Running"
+        ],
+        [
+          "Schwimmen",
+          "das",
+          "Swimming"
+        ],
+        [
+          "Fitnessstudio",
+          "das",
+          "Gym"
+        ],
+        [
+          "Yoga",
+          "das",
+          "Yoga"
+        ],
+        [
+          "Bodybuilding",
+          "das",
+          "Bodybuilding"
+        ]
+      ]
+    },
+    {
+      "n": "Maritime",
+      "p": [
+        [
+          "Schiff",
+          "das",
+          "Ship"
+        ],
+        [
+          "Seemann",
+          "der",
+          "Sailor"
+        ],
+        [
+          "Hafen",
+          "der",
+          "Port"
+        ],
+        [
+          "Anker",
+          "der",
+          "Anchor"
+        ],
+        [
+          "Gezeiten",
+          "die",
+          "Tide"
+        ],
+        [
+          "Leuchtturm",
+          "der",
+          "Lighthouse"
+        ]
+      ]
+    },
+    {
+      "n": "Cinema",
+      "p": [
+        [
+          "Kino",
+          "das",
+          "Cinema"
+        ],
+        [
+          "Film",
+          "der",
+          "Film"
+        ],
+        [
+          "Schauspieler",
+          "der",
+          "Actor"
+        ],
+        [
+          "Schauspielerin",
+          "die",
+          "Actress"
+        ],
+        [
+          "Regisseur",
+          "der",
+          "Director"
+        ],
+        [
+          "Drehbuch",
+          "das",
+          "Screenplay"
+        ]
+      ]
+    },
+    {
+      "n": "Science",
+      "p": [
+        [
+          "Labor",
+          "das",
+          "Laboratory"
+        ],
+        [
+          "Atom",
+          "das",
+          "Atom"
+        ],
+        [
+          "Molekül",
+          "das",
+          "Molecule"
+        ],
+        [
+          "Energie",
+          "die",
+          "Energy"
+        ],
+        [
+          "Strahlung",
+          "die",
+          "Radiation"
+        ],
+        [
+          "Experiment",
+          "das",
+          "Experiment"
+        ]
+      ]
+    },
+    {
+      "n": "Politics",
+      "p": [
+        [
+          "Demokratie",
+          "die",
+          "Democracy"
+        ],
+        [
+          "Diktatur",
+          "die",
+          "Dictatorship"
+        ],
+        [
+          "Revolution",
+          "die",
+          "Revolution"
+        ],
+        [
+          "Reform",
+          "die",
+          "Reform"
+        ],
+        [
+          "Widerstand",
+          "der",
+          "Resistance"
+        ],
+        [
+          "Bewegung",
+          "die",
+          "Movement"
+        ]
+      ]
+    },
+    {
+      "n": "Economics",
+      "p": [
+        [
+          "Produktion",
+          "die",
+          "Production"
+        ],
+        [
+          "Verbrauch",
+          "der",
+          "Consumption"
+        ],
+        [
+          "Marketing",
+          "das",
+          "Marketing"
+        ],
+        [
+          "Export",
+          "der",
+          "Export"
+        ],
+        [
+          "Import",
+          "der",
+          "Import"
+        ],
+        [
+          "Inflation",
+          "die",
+          "Inflation"
+        ]
+      ]
+    },
+    {
+      "n": "Environment",
+      "p": [
+        [
+          "Klima",
+          "das",
+          "Climate"
+        ],
+        [
+          "Entwaldung",
+          "die",
+          "Deforestation"
+        ],
+        [
+          "Artenvielfalt",
+          "die",
+          "Biodiversity"
+        ],
+        [
+          "Ökosystem",
+          "das",
+          "Ecosystem"
+        ],
+        [
+          "nachhaltig",
+          "adjective",
+          "Sustainable"
+        ],
+        [
+          "Aufforstung",
+          "die",
+          "Afforestation"
+        ]
+      ]
+    },
+    {
+      "n": "History",
+      "p": [
+        [
+          "uralt",
+          "adjective",
+          "Ancient"
+        ],
+        [
+          "Archäologie",
+          "die",
+          "Archaeology"
+        ],
+        [
+          "Zivilisation",
+          "die",
+          "Civilization"
+        ],
+        [
+          "Dynastie",
+          "die",
+          "Dynasty"
+        ],
+        [
+          "Unabhängigkeitskampf",
+          "der",
+          "Independence struggle"
+        ],
+        [
+          "Denkmal",
+          "das",
+          "Monument"
+        ]
+      ]
+    },
+    {
+      "n": "Culture",
+      "p": [
+        [
+          "Erbe",
+          "das",
+          "Heritage"
+        ],
+        [
+          "Brauch",
+          "der",
+          "Custom"
+        ],
+        [
+          "Tradition",
+          "die",
+          "Tradition"
+        ],
+        [
+          "Volkskultur",
+          "die",
+          "Folk culture"
+        ],
+        [
+          "Ritual",
+          "das",
+          "Ritual"
+        ],
+        [
+          "Harmonie",
+          "die",
+          "Harmony / unison"
+        ]
+      ]
+    },
+    {
+      "n": "Linguistics",
+      "p": [
+        [
+          "Grammatik",
+          "die",
+          "Grammar"
+        ],
+        [
+          "Satz",
+          "der",
+          "Sentence"
+        ],
+        [
+          "Buchstabe",
+          "der",
+          "Letter / character"
+        ],
+        [
+          "Bedeutung",
+          "die",
+          "Meaning"
+        ],
+        [
+          "Aussprache",
+          "die",
+          "Pronunciation"
+        ],
+        [
+          "Sprache",
+          "die",
+          "Language"
+        ]
+      ]
+    },
+    {
+      "n": "In-Laws",
+      "p": [
+        [
+          "Schwiegervater",
+          "der",
+          "Father-in-law"
+        ],
+        [
+          "Schwiegermutter",
+          "die",
+          "Mother-in-law"
+        ],
+        [
+          "Schwager",
+          "der",
+          "Husband's younger brother"
+        ],
+        [
+          "Schwägerin",
+          "die",
+          "Husband's sister"
+        ],
+        [
+          "älterer Onkel väterlicherseits",
+          "der",
+          "Father's elder brother / paternal uncle"
+        ],
+        [
+          "Schwiegertochter",
+          "die",
+          "Daughter-in-law"
+        ]
+      ]
+    },
+    {
+      "n": "Internal Organs",
+      "p": [
+        [
+          "Leber",
+          "die",
+          "Liver"
+        ],
+        [
+          "Niere",
+          "die",
+          "Kidney"
+        ],
+        [
+          "Muskel",
+          "der",
+          "Muscle"
+        ],
+        [
+          "Gelenk",
+          "das",
+          "Joint"
+        ],
+        [
+          "Krankheit",
+          "die",
+          "Disease"
+        ],
+        [
+          "Heilmittel",
+          "das",
+          "Remedy"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Cooking",
+      "p": [
+        [
+          "Gewürzmischung",
+          "die",
+          "Spice mix"
+        ],
+        [
+          "Gemüsecurry",
+          "das",
+          "Curry vegetables"
+        ],
+        [
+          "dünnflüssige Curry",
+          "das",
+          "Watery curry"
+        ],
+        [
+          "geröstet",
+          "adjective",
+          "Roasted / browned"
+        ],
+        [
+          "gekocht",
+          "adjective",
+          "Boiled"
+        ],
+        [
+          "Chutney",
+          "das",
+          "Chutney"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Dress",
+      "p": [
+        [
+          "Sari",
+          "die",
+          "Sari"
+        ],
+        [
+          "Dhoti",
+          "der",
+          "Traditional dhoti"
+        ],
+        [
+          "Unterhemd",
+          "das",
+          "Undershirt / vest"
+        ],
+        [
+          "Obergewand",
+          "das",
+          "Upper garment"
+        ],
+        [
+          "Schleier",
+          "der",
+          "Scarf / veil"
+        ],
+        [
+          "Lunghi",
+          "der",
+          "Lungi"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Crafts",
+      "p": [
+        [
+          "Töpferei",
+          "die",
+          "Pottery"
+        ],
+        [
+          "Handwebstuhl",
+          "der",
+          "Handloom"
+        ],
+        [
+          "Weben",
+          "das",
+          "Weaving"
+        ],
+        [
+          "Jamdani-Weberei",
+          "die",
+          "Jamdani weaving"
+        ],
+        [
+          "Nakshi-Stickerei",
+          "die",
+          "Nakshi embroidery"
+        ],
+        [
+          "Musselin",
+          "der",
+          "Muslin"
+        ]
+      ]
+    },
+    {
+      "n": "Severe Weather",
+      "p": [
+        [
+          "Blitz",
+          "der",
+          "Lightning"
+        ],
+        [
+          "Wirbelsturm",
+          "der",
+          "Cyclone"
+        ],
+        [
+          "Nebel",
+          "der",
+          "Fog / mist"
+        ],
+        [
+          "Schneefall",
+          "der",
+          "Snowfall"
+        ],
+        [
+          "Erdbeben",
+          "das",
+          "Earthquake"
+        ],
+        [
+          "Überschwemmung",
+          "die",
+          "Flood"
+        ]
+      ]
+    },
+    {
+      "n": "Wildlife",
+      "p": [
+        [
+          "Schakal",
+          "der",
+          "Jackal"
+        ],
+        [
+          "Krokodil",
+          "das",
+          "Crocodile"
+        ],
+        [
+          "Hirsch",
+          "der",
+          "Deer"
+        ],
+        [
+          "Affe",
+          "der",
+          "Monkey"
+        ],
+        [
+          "Kobra",
+          "die",
+          "Cobra"
+        ],
+        [
+          "Mungo",
+          "das",
+          "Mongoose"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Geography",
+      "p": [
+        [
+          "Wüste",
+          "die",
+          "Desert"
+        ],
+        [
+          "Flussinsel",
+          "die",
+          "Riverine island"
+        ],
+        [
+          "Kanal",
+          "der",
+          "Canal"
+        ],
+        [
+          "Feuchtgebiet",
+          "das",
+          "Wetland / lake"
+        ],
+        [
+          "Stausee",
+          "der",
+          "Reservoir"
+        ],
+        [
+          "Tal",
+          "das",
+          "Valley"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Jobs",
+      "p": [
+        [
+          "Kunsthandwerker",
+          "der",
+          "Artisan"
+        ],
+        [
+          "Maurer",
+          "der",
+          "Mason"
+        ],
+        [
+          "Fischer",
+          "der",
+          "Fisherman"
+        ],
+        [
+          "Bauer",
+          "der",
+          "Farmer"
+        ],
+        [
+          "Händler",
+          "der",
+          "Merchant"
+        ],
+        [
+          "Architekt",
+          "der",
+          "Architect"
+        ]
+      ]
+    },
+    {
+      "n": "Commerce",
+      "p": [
+        [
+          "Gewinn",
+          "der",
+          "Profit"
+        ],
+        [
+          "Verlust",
+          "der",
+          "Loss"
+        ],
+        [
+          "Transaktion",
+          "die",
+          "Transaction"
+        ],
+        [
+          "Investition",
+          "die",
+          "Investment"
+        ],
+        [
+          "Darlehen",
+          "das",
+          "Debt / loan"
+        ],
+        [
+          "Ersparnisse",
+          "die",
+          "Savings"
+        ]
+      ]
+    },
+    {
+      "n": "Social Relations",
+      "p": [
+        [
+          "Respekt",
+          "der",
+          "Respect"
+        ],
+        [
+          "Respektlosigkeit",
+          "die",
+          "Disrespect"
+        ],
+        [
+          "Vertrauen",
+          "das",
+          "Trust"
+        ],
+        [
+          "Mitgefühl",
+          "das",
+          "Empathy"
+        ],
+        [
+          "Eifersucht",
+          "die",
+          "Jealousy"
+        ],
+        [
+          "Arroganz",
+          "die",
+          "Arrogance"
+        ]
+      ]
+    },
+    {
+      "n": "Justice",
+      "p": [
+        [
+          "Urteil",
+          "das",
+          "Judgment"
+        ],
+        [
+          "Gericht",
+          "das",
+          "Court"
+        ],
+        [
+          "Gesetz",
+          "das",
+          "Law"
+        ],
+        [
+          "Zeuge",
+          "der",
+          "Witness"
+        ],
+        [
+          "Gefangene",
+          "der",
+          "Prisoner"
+        ],
+        [
+          "Strafe",
+          "die",
+          "Punishment"
+        ]
+      ]
+    },
+    {
+      "n": "Seasons",
+      "p": [
+        [
+          "Frühling",
+          "der",
+          "Spring"
+        ],
+        [
+          "Sommer",
+          "der",
+          "Summer"
+        ],
+        [
+          "Monsunzeit",
+          "die",
+          "Monsoon"
+        ],
+        [
+          "Herbst",
+          "der",
+          "Autumn"
+        ],
+        [
+          "Vorwinter",
+          "der",
+          "Pre-winter"
+        ],
+        [
+          "Winter",
+          "der",
+          "Winter"
+        ]
+      ]
+    },
+    {
+      "n": "Deep Emotions",
+      "p": [
+        [
+          "Freude",
+          "die",
+          "Joy"
+        ],
+        [
+          "Melancholie",
+          "die",
+          "Melancholy"
+        ],
+        [
+          "Angst",
+          "die",
+          "Anxiety"
+        ],
+        [
+          "Panik",
+          "die",
+          "Terror / panic"
+        ],
+        [
+          "Bedauern",
+          "das",
+          "Regret"
+        ],
+        [
+          "verletzte Stolz",
+          "der",
+          "Offended pride"
+        ]
+      ]
+    },
+    {
+      "n": "Core Values",
+      "p": [
+        [
+          "Freiheit",
+          "die",
+          "Freedom"
+        ],
+        [
+          "Wahrheit",
+          "die",
+          "Truth"
+        ],
+        [
+          "Lüge",
+          "die",
+          "Falsehood"
+        ],
+        [
+          "Gerechtigkeit",
+          "die",
+          "Justice"
+        ],
+        [
+          "Unrecht",
+          "das",
+          "Injustice"
+        ],
+        [
+          "Pflicht",
+          "die",
+          "Duty"
+        ]
+      ]
+    },
+    {
+      "n": "Literary Nature",
+      "p": [
+        [
+          "Natur",
+          "die",
+          "Nature"
+        ],
+        [
+          "Wald",
+          "der",
+          "Forest / woodland"
+        ],
+        [
+          "Horizont",
+          "der",
+          "Horizon"
+        ],
+        [
+          "Nacht",
+          "die",
+          "Night (literary)"
+        ],
+        [
+          "Abenddämmerung",
+          "die",
+          "Dusk / evening"
+        ],
+        [
+          "frühe Morgen",
+          "der",
+          "Early morning"
+        ]
+      ]
+    },
+    {
+      "n": "Literature Forms",
+      "p": [
+        [
+          "Lyrik",
+          "die",
+          "Poetry"
+        ],
+        [
+          "Roman",
+          "der",
+          "Novel"
+        ],
+        [
+          "Drama",
+          "das",
+          "Drama / play"
+        ],
+        [
+          "Aufsatz",
+          "der",
+          "Essay"
+        ],
+        [
+          "Prosa",
+          "die",
+          "Prose"
+        ],
+        [
+          "Vers",
+          "der",
+          "Verse"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Register",
+      "p": [
+        [
+          "Anwesenheit",
+          "die",
+          "Presence"
+        ],
+        [
+          "Abwesenheit",
+          "die",
+          "Absence"
+        ],
+        [
+          "Zustimmung",
+          "die",
+          "Consent"
+        ],
+        [
+          "Widerspruch",
+          "der",
+          "Dissent"
+        ],
+        [
+          "Vorladung",
+          "die",
+          "Summons / call"
+        ],
+        [
+          "Ablehnung",
+          "die",
+          "Rejection"
+        ]
+      ]
+    },
+    {
+      "n": "Journalism",
+      "p": [
+        [
+          "Nachricht",
+          "die",
+          "News"
+        ],
+        [
+          "Redakteur",
+          "der",
+          "Editor"
+        ],
+        [
+          "Bericht",
+          "der",
+          "Report"
+        ],
+        [
+          "Stellungnahme",
+          "die",
+          "Statement"
+        ],
+        [
+          "Kommentar",
+          "der",
+          "Commentary"
+        ],
+        [
+          "Interview",
+          "das",
+          "Interview"
+        ]
+      ]
+    },
+    {
+      "n": "Academic",
+      "p": [
+        [
+          "Forschung",
+          "die",
+          "Research"
+        ],
+        [
+          "Theorie",
+          "die",
+          "Theory"
+        ],
+        [
+          "Beweis",
+          "der",
+          "Evidence / proof"
+        ],
+        [
+          "Beobachtung",
+          "die",
+          "Observation"
+        ],
+        [
+          "Analyse",
+          "die",
+          "Analysis"
+        ],
+        [
+          "Synthese",
+          "die",
+          "Synthesis"
+        ]
+      ]
+    },
+    {
+      "n": "Poetic Words",
+      "p": [
+        [
+          "Himmel",
+          "der",
+          "Sky (poetic)"
+        ],
+        [
+          "Dunkelheit",
+          "die",
+          "Darkness"
+        ],
+        [
+          "Lichtstrahl",
+          "der",
+          "Ray of light"
+        ],
+        [
+          "Mond",
+          "der",
+          "Moon (poetic)"
+        ],
+        [
+          "Morgenröte",
+          "die",
+          "Dawn / reddish"
+        ],
+        [
+          "Licht",
+          "das",
+          "Light"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Connectors",
+      "p": [
+        [
+          "daher",
+          "adverb",
+          "Therefore"
+        ],
+        [
+          "demgemäß",
+          "adverb",
+          "Accordingly"
+        ],
+        [
+          "systematisch",
+          "adjective",
+          "Systematic"
+        ],
+        [
+          "unentbehrlich",
+          "adjective",
+          "Indispensable"
+        ],
+        [
+          "vorerst",
+          "adverb",
+          "For now / temporarily"
+        ],
+        [
+          "sofort",
+          "adverb",
+          "Immediately"
+        ]
+      ]
+    },
+    {
+      "n": "Sophisticated Adj.",
+      "p": [
+        [
+          "ununterbrochen",
+          "adjective",
+          "Uninterrupted"
+        ],
+        [
+          "grenzenlos",
+          "adjective",
+          "Limitless / boundless"
+        ],
+        [
+          "unsichtbar",
+          "adjective",
+          "Invisible"
+        ],
+        [
+          "unendlich",
+          "adjective",
+          "Infinite"
+        ],
+        [
+          "natürlich",
+          "adjective",
+          "Natural / genuine"
+        ],
+        [
+          "ungehindert",
+          "adjective",
+          "Unhindered"
+        ]
+      ]
+    },
+    {
+      "n": "Philosophy",
+      "p": [
+        [
+          "Existenz",
+          "die",
+          "Existence"
+        ],
+        [
+          "Bewusstsein",
+          "das",
+          "Consciousness"
+        ],
+        [
+          "Wissen",
+          "das",
+          "Knowledge"
+        ],
+        [
+          "Unwissenheit",
+          "die",
+          "Ignorance"
+        ],
+        [
+          "Befreiung",
+          "die",
+          "Liberation"
+        ],
+        [
+          "Gefangenschaft",
+          "die",
+          "Bondage"
+        ]
+      ]
+    },
+    {
+      "n": "Time Concepts",
+      "p": [
+        [
+          "Augenblick",
+          "der",
+          "Moment"
+        ],
+        [
+          "Wimpernschlag",
+          "der",
+          "Blink of an eye"
+        ],
+        [
+          "Epoche",
+          "die",
+          "Era / epoch"
+        ],
+        [
+          "Vergangenheit",
+          "die",
+          "Past"
+        ],
+        [
+          "Ewigkeit",
+          "die",
+          "Eternity"
+        ],
+        [
+          "flüchtig",
+          "adjective",
+          "Momentary / fleeting"
+        ]
+      ]
+    },
+    {
+      "n": "Mathematics",
+      "p": [
+        [
+          "Addition",
+          "die",
+          "Addition"
+        ],
+        [
+          "Subtraktion",
+          "die",
+          "Subtraction"
+        ],
+        [
+          "Multiplikation",
+          "die",
+          "Multiplication"
+        ],
+        [
+          "Division",
+          "die",
+          "Division"
+        ],
+        [
+          "Gleichung",
+          "die",
+          "Equation"
+        ],
+        [
+          "Geometrie",
+          "die",
+          "Geometry"
+        ]
+      ]
+    },
+    {
+      "n": "Music and Arts",
+      "p": [
+        [
+          "Melodie",
+          "die",
+          "Melody / note"
+        ],
+        [
+          "Rhythmus",
+          "der",
+          "Rhythm / beat"
+        ],
+        [
+          "Instrumentalspiel",
+          "das",
+          "Instrumental performance"
+        ],
+        [
+          "Musik",
+          "die",
+          "Music"
+        ],
+        [
+          "Tanz",
+          "der",
+          "Dance"
+        ],
+        [
+          "Vortrag",
+          "der",
+          "Recitation"
+        ]
+      ]
+    },
+    {
+      "n": "Descriptive Compounds",
+      "p": [
+        [
+          "lächelnde Gesicht",
+          "das",
+          "Smiling face"
+        ],
+        [
+          "weinerlich",
+          "adjective",
+          "Tearful"
+        ],
+        [
+          "malerisch",
+          "adjective",
+          "Pleasant / scenic"
+        ],
+        [
+          "unzugänglich",
+          "adjective",
+          "Inaccessible"
+        ],
+        [
+          "leicht verfügbar",
+          "adjective",
+          "Easily available"
+        ],
+        [
+          "selten",
+          "adjective",
+          "Rare / scarce"
+        ]
+      ]
+    },
+    {
+      "n": "Negative Prefixes",
+      "p": [
+        [
+          "unbefugt",
+          "adjective",
+          "Unauthorized"
+        ],
+        [
+          "unnötig",
+          "adjective",
+          "Unnecessary"
+        ],
+        [
+          "unehrlich",
+          "adjective",
+          "Dishonest"
+        ],
+        [
+          "undankbar",
+          "adjective",
+          "Ungrateful"
+        ],
+        [
+          "unwirklich",
+          "adjective",
+          "Unreal"
+        ],
+        [
+          "unbeugsam",
+          "adjective",
+          "Unyielding"
+        ]
+      ]
+    },
+    {
+      "n": "Rise and Fall",
+      "p": [
+        [
+          "Niederlage",
+          "die",
+          "Defeat / downfall"
+        ],
+        [
+          "Aufstieg",
+          "der",
+          "Ascension / rise"
+        ],
+        [
+          "Niedergang",
+          "der",
+          "Fall / decline"
+        ],
+        [
+          "Wiederbelebung",
+          "die",
+          "Revival"
+        ],
+        [
+          "Verfall",
+          "der",
+          "Degeneration"
+        ],
+        [
+          "Fortschritt",
+          "der",
+          "Progress / improvement"
+        ]
+      ]
+    },
+    {
+      "n": "Breakfast",
+      "p": [
+        [
+          "Frühstück",
+          "das",
+          "Breakfast"
+        ],
+        [
+          "Fladenbrot",
+          "das",
+          "Flatbread"
+        ],
+        [
+          "Puffreis",
+          "der",
+          "Puffed rice"
+        ],
+        [
+          "Butter",
+          "die",
+          "Butter"
+        ],
+        [
+          "Honig",
+          "der",
+          "Honey"
+        ],
+        [
+          "Marmelade",
+          "die",
+          "Jam"
+        ]
+      ]
+    },
+    {
+      "n": "Desserts",
+      "p": [
+        [
+          "Milchreis",
+          "der",
+          "Rice pudding"
+        ],
+        [
+          "Rasgulla",
+          "die",
+          "Rasgulla"
+        ],
+        [
+          "Sandesh",
+          "das",
+          "Sandesh"
+        ],
+        [
+          "Reiskuchen",
+          "der",
+          "Rice cake"
+        ],
+        [
+          "Kheer",
+          "der",
+          "Kheer"
+        ],
+        [
+          "Eis",
+          "das",
+          "Ice cream"
+        ]
+      ]
+    },
+    {
+      "n": "Seafood",
+      "p": [
+        [
+          "Hilsa-Fisch",
+          "der",
+          "Hilsa"
+        ],
+        [
+          "Garnele",
+          "die",
+          "Prawn"
+        ],
+        [
+          "Krabbe",
+          "die",
+          "Crab"
+        ],
+        [
+          "Auster",
+          "die",
+          "Oyster"
+        ],
+        [
+          "Thunfisch",
+          "der",
+          "Tuna"
+        ],
+        [
+          "Trockenfisch",
+          "der",
+          "Dried fish"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Actions",
+      "p": [
+        [
+          "waschen",
+          "verb",
+          "To wash"
+        ],
+        [
+          "einweichen",
+          "verb",
+          "To soak"
+        ],
+        [
+          "kochen",
+          "verb",
+          "To boil"
+        ],
+        [
+          "rösten",
+          "verb",
+          "To roast"
+        ],
+        [
+          "das Servieren",
+          "noun",
+          "Serving"
+        ],
+        [
+          "kosten",
+          "verb",
+          "To taste"
+        ]
+      ]
+    },
+    {
+      "n": "Bathroom",
+      "p": [
+        [
+          "Seife",
+          "die",
+          "Soap"
+        ],
+        [
+          "Handtuch",
+          "das",
+          "Towel"
+        ],
+        [
+          "Bürste",
+          "die",
+          "Brush"
+        ],
+        [
+          "Zähne putzen",
+          "verb phrase",
+          "To brush teeth"
+        ],
+        [
+          "Waschbecken",
+          "das",
+          "Washbasin"
+        ],
+        [
+          "Dusche",
+          "die",
+          "Shower"
+        ]
+      ]
+    },
+    {
+      "n": "Bedroom",
+      "p": [
+        [
+          "Bettlaken",
+          "das",
+          "Bedsheet"
+        ],
+        [
+          "Moskitonetz",
+          "das",
+          "Mosquito net"
+        ],
+        [
+          "Kleiderständer",
+          "der",
+          "Clothes rack"
+        ],
+        [
+          "Toilette",
+          "die",
+          "Commode / toilet"
+        ],
+        [
+          "der Schlaf",
+          "noun",
+          "Sleep"
+        ],
+        [
+          "Traum",
+          "der",
+          "Dream"
+        ]
+      ]
+    },
+    {
+      "n": "Tools",
+      "p": [
+        [
+          "Hammer",
+          "der",
+          "Hammer"
+        ],
+        [
+          "Schraube",
+          "die",
+          "Screw"
+        ],
+        [
+          "Säge",
+          "die",
+          "Saw"
+        ],
+        [
+          "Nagel",
+          "der",
+          "Nail"
+        ],
+        [
+          "Schraubenschlüssel",
+          "der",
+          "Wrench"
+        ],
+        [
+          "Seil",
+          "das",
+          "Rope"
+        ]
+      ]
+    },
+    {
+      "n": "Repairs",
+      "p": [
+        [
+          "Reparatur",
+          "die",
+          "Repair"
+        ],
+        [
+          "kaputt",
+          "adjective",
+          "Broken"
+        ],
+        [
+          "verbinden",
+          "verb",
+          "To join"
+        ],
+        [
+          "Leck",
+          "das",
+          "Leak"
+        ],
+        [
+          "sauber",
+          "adjective",
+          "Clean"
+        ],
+        [
+          "ersetzen",
+          "verb",
+          "Replace"
+        ]
+      ]
+    },
+    {
+      "n": "Road Travel",
+      "p": [
+        [
+          "Bushaltestelle",
+          "die",
+          "Bus stop"
+        ],
+        [
+          "Ziel",
+          "das",
+          "Destination"
+        ],
+        [
+          "Fahrer",
+          "der",
+          "Driver"
+        ],
+        [
+          "Fahrgast",
+          "der",
+          "Passenger"
+        ],
+        [
+          "Brücke",
+          "die",
+          "Bridge"
+        ],
+        [
+          "abbiegen",
+          "verb",
+          "Turn"
+        ]
+      ]
+    },
+    {
+      "n": "Air Travel",
+      "p": [
+        [
+          "Flughafen",
+          "der",
+          "Airport"
+        ],
+        [
+          "Flug",
+          "der",
+          "Flight"
+        ],
+        [
+          "Pilot",
+          "der",
+          "Pilot"
+        ],
+        [
+          "Sitzplatz",
+          "der",
+          "Seat"
+        ],
+        [
+          "Boarding",
+          "das",
+          "Boarding"
+        ],
+        [
+          "Koffer",
+          "der",
+          "Suitcase"
+        ]
+      ]
+    },
+    {
+      "n": "Train Travel",
+      "p": [
+        [
+          "Zug",
+          "der",
+          "Train"
+        ],
+        [
+          "Bahnhof",
+          "der",
+          "Station"
+        ],
+        [
+          "Fahrkartenschalter",
+          "der",
+          "Ticket office"
+        ],
+        [
+          "Strecke",
+          "die",
+          "Line"
+        ],
+        [
+          "Waggon",
+          "der",
+          "Carriage"
+        ],
+        [
+          "Signal",
+          "das",
+          "Signal"
+        ]
+      ]
+    },
+    {
+      "n": "School Subjects",
+      "p": [
+        [
+          "Bengalisch",
+          "proper noun",
+          "Bengali"
+        ],
+        [
+          "Englisch",
+          "proper noun",
+          "English"
+        ],
+        [
+          "Geschichte",
+          "die",
+          "History"
+        ],
+        [
+          "Geografie",
+          "die",
+          "Geography"
+        ],
+        [
+          "Naturwissenschaft",
+          "die",
+          "Science"
+        ],
+        [
+          "Mathematik",
+          "die",
+          "Mathematics"
+        ]
+      ]
+    },
+    {
+      "n": "Classroom",
+      "p": [
+        [
+          "Lehrer",
+          "der",
+          "Teacher"
+        ],
+        [
+          "Schüler",
+          "der",
+          "Student"
+        ],
+        [
+          "Tafel",
+          "die",
+          "Blackboard"
+        ],
+        [
+          "Notizbuch",
+          "das",
+          "Notebook"
+        ],
+        [
+          "Bücherregal",
+          "das",
+          "Bookshelf"
+        ],
+        [
+          "Prüfung",
+          "die",
+          "Exam"
+        ]
+      ]
+    },
+    {
+      "n": "University",
+      "p": [
+        [
+          "Universität",
+          "die",
+          "University"
+        ],
+        [
+          "Professor",
+          "der",
+          "Professor"
+        ],
+        [
+          "Abschluss",
+          "der",
+          "Degree"
+        ],
+        [
+          "Institut",
+          "das",
+          "Department"
+        ],
+        [
+          "Bibliothek",
+          "die",
+          "Library"
+        ],
+        [
+          "Seminar",
+          "das",
+          "Seminar"
+        ]
+      ]
+    },
+    {
+      "n": "Workplace",
+      "p": [
+        [
+          "Beruf",
+          "der",
+          "Job"
+        ],
+        [
+          "Gehalt",
+          "das",
+          "Salary"
+        ],
+        [
+          "Pause",
+          "die",
+          "Break"
+        ],
+        [
+          "Fähigkeit",
+          "die",
+          "Skill"
+        ],
+        [
+          "Verantwortung",
+          "die",
+          "Responsibility"
+        ],
+        [
+          "Termin",
+          "der",
+          "Appointment"
+        ]
+      ]
+    },
+    {
+      "n": "Business Terms",
+      "p": [
+        [
+          "Gewinn",
+          "der",
+          "Profit"
+        ],
+        [
+          "Umsatz",
+          "der",
+          "Revenue"
+        ],
+        [
+          "Unternehmer",
+          "der",
+          "Entrepreneur"
+        ],
+        [
+          "Unternehmen",
+          "das",
+          "Company"
+        ],
+        [
+          "Aktie",
+          "die",
+          "Share"
+        ],
+        [
+          "Partnerschaft",
+          "die",
+          "Partnership"
+        ]
+      ]
+    },
+    {
+      "n": "Money Matters",
+      "p": [
+        [
+          "Geldschein",
+          "der",
+          "Banknote"
+        ],
+        [
+          "Münze",
+          "die",
+          "Coin"
+        ],
+        [
+          "Ratenzahlung",
+          "die",
+          "Installment"
+        ],
+        [
+          "Zins",
+          "der",
+          "Interest"
+        ],
+        [
+          "Budget",
+          "das",
+          "Budget"
+        ],
+        [
+          "Ausgabe",
+          "die",
+          "Expense"
+        ]
+      ]
+    },
+    {
+      "n": "Health Care",
+      "p": [
+        [
+          "Gesundheitszentrum",
+          "das",
+          "Health center"
+        ],
+        [
+          "Patient",
+          "der",
+          "Patient"
+        ],
+        [
+          "Klinik",
+          "die",
+          "Clinic"
+        ],
+        [
+          "Hebamme",
+          "die",
+          "Midwife"
+        ],
+        [
+          "Operation",
+          "die",
+          "Operation"
+        ],
+        [
+          "Behandlung",
+          "die",
+          "Treatment"
+        ]
+      ]
+    },
+    {
+      "n": "At the Doctor",
+      "p": [
+        [
+          "Körper",
+          "der",
+          "Body"
+        ],
+        [
+          "Puls",
+          "der",
+          "Pulse"
+        ],
+        [
+          "Blut",
+          "das",
+          "Blood"
+        ],
+        [
+          "Hals",
+          "der",
+          "Throat"
+        ],
+        [
+          "Atem",
+          "der",
+          "Breath"
+        ],
+        [
+          "Ruhe",
+          "die",
+          "Rest"
+        ]
+      ]
+    },
+    {
+      "n": "Feelings",
+      "p": [
+        [
+          "Hoffnung",
+          "die",
+          "Hope"
+        ],
+        [
+          "Enttäuschung",
+          "die",
+          "Disappointment"
+        ],
+        [
+          "Scham",
+          "die",
+          "Shame"
+        ],
+        [
+          "Mitgefühl",
+          "das",
+          "Empathy"
+        ],
+        [
+          "Stolz",
+          "der",
+          "Pride"
+        ],
+        [
+          "Frieden",
+          "der",
+          "Peace"
+        ]
+      ]
+    },
+    {
+      "n": "Character Traits",
+      "p": [
+        [
+          "ehrlich",
+          "adjective",
+          "Honest"
+        ],
+        [
+          "fleißig",
+          "adjective",
+          "Hardworking"
+        ],
+        [
+          "ruhig",
+          "adjective",
+          "Calm"
+        ],
+        [
+          "unruhig",
+          "adjective",
+          "Restless"
+        ],
+        [
+          "mitfühlend",
+          "adjective",
+          "Compassionate"
+        ],
+        [
+          "treu",
+          "adjective",
+          "Loyal"
+        ]
+      ]
+    },
+    {
+      "n": "Conversation",
+      "p": [
+        [
+          "Frage",
+          "die",
+          "Question"
+        ],
+        [
+          "Antwort",
+          "die",
+          "Response"
+        ],
+        [
+          "Grund",
+          "der",
+          "Reason"
+        ],
+        [
+          "Beispiel",
+          "das",
+          "Example"
+        ],
+        [
+          "Problem",
+          "das",
+          "Problem"
+        ],
+        [
+          "Lösung",
+          "die",
+          "Solution"
+        ]
+      ]
+    },
+    {
+      "n": "Grammar Words",
+      "p": [
+        [
+          "Präfix",
+          "das",
+          "Prefix"
+        ],
+        [
+          "Partikel",
+          "die",
+          "Particle (grammar)"
+        ],
+        [
+          "Nomen",
+          "das",
+          "Noun"
+        ],
+        [
+          "Verb",
+          "das",
+          "Verb"
+        ],
+        [
+          "Adjektiv",
+          "das",
+          "Adjective"
+        ],
+        [
+          "Pronomen",
+          "das",
+          "Pronoun"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Prepositions",
+      "p": [
+        [
+          "mit",
+          "preposition",
+          "With"
+        ],
+        [
+          "für",
+          "preposition",
+          "For"
+        ],
+        [
+          "aus",
+          "preposition",
+          "From"
+        ],
+        [
+          "in Richtung",
+          "prepositional phrase",
+          "Toward"
+        ],
+        [
+          "zwischen",
+          "preposition",
+          "Between"
+        ],
+        [
+          "unter",
+          "preposition",
+          "Below"
+        ]
+      ]
+    },
+    {
+      "n": "Shapes",
+      "p": [
+        [
+          "Kreis",
+          "der",
+          "Circle"
+        ],
+        [
+          "Quadrat",
+          "das",
+          "Square"
+        ],
+        [
+          "Dreieck",
+          "das",
+          "Triangle"
+        ],
+        [
+          "Rechteck",
+          "das",
+          "Rectangle"
+        ],
+        [
+          "Linie",
+          "die",
+          "Line"
+        ],
+        [
+          "Winkel",
+          "der",
+          "Angle"
+        ]
+      ]
+    },
+    {
+      "n": "Numbers",
+      "p": [
+        [
+          "Null",
+          "die",
+          "Zero"
+        ],
+        [
+          "Zehn",
+          "die",
+          "Ten"
+        ],
+        [
+          "Hundert",
+          "der",
+          "Hundred"
+        ],
+        [
+          "Tausend",
+          "das",
+          "Thousand"
+        ],
+        [
+          "Erste",
+          "der",
+          "First"
+        ],
+        [
+          "Letzte",
+          "der",
+          "Last"
+        ]
+      ]
+    },
+    {
+      "n": "Calendar",
+      "p": [
+        [
+          "Woche",
+          "die",
+          "Week"
+        ],
+        [
+          "Monat",
+          "der",
+          "Month"
+        ],
+        [
+          "Jahr",
+          "das",
+          "Year"
+        ],
+        [
+          "Montag",
+          "der",
+          "Monday"
+        ],
+        [
+          "Freitag",
+          "der",
+          "Friday"
+        ],
+        [
+          "Sonntag",
+          "der",
+          "Sunday"
+        ]
+      ]
+    },
+    {
+      "n": "Seasonal Changes",
+      "p": [
+        [
+          "Sommerhitze",
+          "die",
+          "Summer heat"
+        ],
+        [
+          "Monsunregen",
+          "der",
+          "Monsoon rain"
+        ],
+        [
+          "Herbsthimmel",
+          "der",
+          "Autumn sky"
+        ],
+        [
+          "Erntefest",
+          "das",
+          "Harvest festival"
+        ],
+        [
+          "Winternebel",
+          "der",
+          "Winter mist"
+        ],
+        [
+          "Frühlingsblüte",
+          "die",
+          "Spring blossoms"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Advanced",
+      "p": [
+        [
+          "Sturm",
+          "der",
+          "Storm"
+        ],
+        [
+          "Donner",
+          "der",
+          "Thunder"
+        ],
+        [
+          "Dunst",
+          "der",
+          "Haze"
+        ],
+        [
+          "Tau",
+          "der",
+          "Dew"
+        ],
+        [
+          "Schnee",
+          "der",
+          "Snow"
+        ],
+        [
+          "Luftfeuchtigkeit",
+          "die",
+          "Humidity"
+        ]
+      ]
+    },
+    {
+      "n": "Plants",
+      "p": [
+        [
+          "Blatt",
+          "das",
+          "Leaf"
+        ],
+        [
+          "Ast",
+          "der",
+          "Branch"
+        ],
+        [
+          "Wurzel",
+          "die",
+          "Root"
+        ],
+        [
+          "Stängel",
+          "der",
+          "Stem"
+        ],
+        [
+          "Frucht",
+          "die",
+          "Fruit"
+        ],
+        [
+          "Knospe",
+          "die",
+          "Bud"
+        ]
+      ]
+    },
+    {
+      "n": "Wild Animals",
+      "p": [
+        [
+          "Wolf",
+          "der",
+          "Wolf"
+        ],
+        [
+          "Nashorn",
+          "das",
+          "Rhinoceros"
+        ],
+        [
+          "Fuchs",
+          "der",
+          "Fox"
+        ],
+        [
+          "Bär",
+          "der",
+          "Bear"
+        ],
+        [
+          "Giraffe",
+          "die",
+          "Giraffe"
+        ],
+        [
+          "Zebra",
+          "das",
+          "Zebra"
+        ]
+      ]
+    },
+    {
+      "n": "Birds",
+      "p": [
+        [
+          "Vogel",
+          "der",
+          "Bird"
+        ],
+        [
+          "Taube",
+          "die",
+          "Pigeon"
+        ],
+        [
+          "Spatz",
+          "der",
+          "Sparrow"
+        ],
+        [
+          "Papagei",
+          "der",
+          "Parrot"
+        ],
+        [
+          "Pfau",
+          "der",
+          "Peacock"
+        ],
+        [
+          "Adler",
+          "der",
+          "Eagle"
+        ]
+      ]
+    },
+    {
+      "n": "Insects",
+      "p": [
+        [
+          "Mücke",
+          "die",
+          "Mosquito"
+        ],
+        [
+          "Fliege",
+          "die",
+          "Fly"
+        ],
+        [
+          "Ameise",
+          "die",
+          "Ant"
+        ],
+        [
+          "Biene",
+          "die",
+          "Bee"
+        ],
+        [
+          "Schmetterling",
+          "der",
+          "Butterfly"
+        ],
+        [
+          "Libelle",
+          "die",
+          "Dragonfly"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean Life",
+      "p": [
+        [
+          "Wal",
+          "der",
+          "Whale"
+        ],
+        [
+          "Delfin",
+          "der",
+          "Dolphin"
+        ],
+        [
+          "Hai",
+          "der",
+          "Shark"
+        ],
+        [
+          "Oktopus",
+          "der",
+          "Octopus"
+        ],
+        [
+          "Meeresschildkröte",
+          "die",
+          "Sea turtle"
+        ],
+        [
+          "Koralle",
+          "die",
+          "Coral"
+        ]
+      ]
+    },
+    {
+      "n": "Arts",
+      "p": [
+        [
+          "Pinsel",
+          "der",
+          "Paintbrush"
+        ],
+        [
+          "Leinwand",
+          "die",
+          "Canvas"
+        ],
+        [
+          "Malpinsel",
+          "der",
+          "Brush"
+        ],
+        [
+          "Skulptur",
+          "die",
+          "Sculpture"
+        ],
+        [
+          "Ausstellung",
+          "die",
+          "Exhibition"
+        ],
+        [
+          "Design",
+          "das",
+          "Design"
+        ]
+      ]
+    },
+    {
+      "n": "Music",
+      "p": [
+        [
+          "Sänger",
+          "der",
+          "Singer"
+        ],
+        [
+          "Musiker",
+          "der",
+          "Musician"
+        ],
+        [
+          "Instrument",
+          "das",
+          "Instrument"
+        ],
+        [
+          "Bühne",
+          "die",
+          "Stage"
+        ],
+        [
+          "Zuhörer",
+          "der",
+          "Listener"
+        ],
+        [
+          "Übung",
+          "die",
+          "Practice"
+        ]
+      ]
+    },
+    {
+      "n": "Reading",
+      "p": [
+        [
+          "Seite",
+          "die",
+          "Page"
+        ],
+        [
+          "Einband",
+          "der",
+          "Cover"
+        ],
+        [
+          "Buchtitel",
+          "der",
+          "Book title"
+        ],
+        [
+          "Kapitel",
+          "das",
+          "Chapter"
+        ],
+        [
+          "Geschichte",
+          "die",
+          "Story"
+        ],
+        [
+          "Figur",
+          "die",
+          "Character"
+        ]
+      ]
+    },
+    {
+      "n": "News",
+      "p": [
+        [
+          "Schlagzeile",
+          "die",
+          "Headline"
+        ],
+        [
+          "Zeitung",
+          "die",
+          "Newspaper"
+        ],
+        [
+          "Radio",
+          "das",
+          "Radio"
+        ],
+        [
+          "Sendung",
+          "die",
+          "Broadcast"
+        ],
+        [
+          "Ereignis",
+          "das",
+          "Event"
+        ],
+        [
+          "Zuschauer",
+          "der",
+          "Viewer"
+        ]
+      ]
+    },
+    {
+      "n": "Photography",
+      "p": [
+        [
+          "Kamera",
+          "die",
+          "Camera"
+        ],
+        [
+          "Objektiv",
+          "das",
+          "Lens"
+        ],
+        [
+          "Licht",
+          "das",
+          "Light"
+        ],
+        [
+          "Schatten",
+          "der",
+          "Shadow"
+        ],
+        [
+          "Fokus",
+          "der",
+          "Focus"
+        ],
+        [
+          "Foto",
+          "das",
+          "Photograph"
+        ]
+      ]
+    },
+    {
+      "n": "Sports Gear",
+      "p": [
+        [
+          "Ball",
+          "der",
+          "Ball"
+        ],
+        [
+          "Schläger",
+          "der",
+          "Bat"
+        ],
+        [
+          "Netz",
+          "das",
+          "Net"
+        ],
+        [
+          "Trikot",
+          "das",
+          "Jersey"
+        ],
+        [
+          "Sportschuh",
+          "der",
+          "Sports shoe"
+        ],
+        [
+          "Spielfeld",
+          "das",
+          "Field"
+        ]
+      ]
+    },
+    {
+      "n": "Home Appliances",
+      "p": [
+        [
+          "Kühlschrank",
+          "der",
+          "Refrigerator"
+        ],
+        [
+          "Ventilator",
+          "der",
+          "Fan"
+        ],
+        [
+          "Fernseher",
+          "der",
+          "Television"
+        ],
+        [
+          "Waschmaschine",
+          "die",
+          "Washing machine"
+        ],
+        [
+          "Staubsauger",
+          "der",
+          "Vacuum cleaner"
+        ],
+        [
+          "Bügeleisen",
+          "das",
+          "Iron"
+        ]
+      ]
+    },
+    {
+      "n": "Market Shopping",
+      "p": [
+        [
+          "Ware",
+          "die",
+          "Goods"
+        ],
+        [
+          "Produkt",
+          "das",
+          "Product"
+        ],
+        [
+          "Preis",
+          "der",
+          "Price"
+        ],
+        [
+          "Korb",
+          "der",
+          "Basket"
+        ],
+        [
+          "Tüte",
+          "die",
+          "Bag"
+        ],
+        [
+          "Einkaufen",
+          "das",
+          "Shopping"
+        ]
+      ]
+    },
+    {
+      "n": "Village Life",
+      "p": [
+        [
+          "Dorf",
+          "das",
+          "Village"
+        ],
+        [
+          "Teich",
+          "der",
+          "Pond"
+        ],
+        [
+          "Reisfeld",
+          "das",
+          "Paddy"
+        ],
+        [
+          "Ochsenkarren",
+          "der",
+          "Bullock cart"
+        ],
+        [
+          "Hütte",
+          "die",
+          "Hut"
+        ],
+        [
+          "Dorfmarkt",
+          "der",
+          "Rural market"
+        ]
+      ]
+    },
+    {
+      "n": "City Life",
+      "p": [
+        [
+          "Stadt",
+          "die",
+          "City"
+        ],
+        [
+          "Verkehr",
+          "der",
+          "Traffic"
+        ],
+        [
+          "Gehweg",
+          "der",
+          "Sidewalk"
+        ],
+        [
+          "Hochhaus",
+          "das",
+          "High-rise building"
+        ],
+        [
+          "Straßenlaterne",
+          "die",
+          "Streetlight"
+        ],
+        [
+          "Stau",
+          "der",
+          "Traffic jam"
+        ]
+      ]
+    },
+    {
+      "n": "Relationships",
+      "p": [
+        [
+          "Freund",
+          "der",
+          "Friend"
+        ],
+        [
+          "Nachbar",
+          "der",
+          "Neighbor"
+        ],
+        [
+          "Gast",
+          "der",
+          "Guest"
+        ],
+        [
+          "Familie",
+          "die",
+          "Family"
+        ],
+        [
+          "Ehe",
+          "die",
+          "Marriage"
+        ],
+        [
+          "Liebe",
+          "die",
+          "Love"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Adverbs",
+      "p": [
+        [
+          "hier",
+          "adverb",
+          "Here"
+        ],
+        [
+          "dort",
+          "adverb",
+          "There"
+        ],
+        [
+          "jetzt",
+          "adverb",
+          "Now"
+        ],
+        [
+          "später",
+          "adverb",
+          "Later"
+        ],
+        [
+          "schnell",
+          "adverb",
+          "Quickly"
+        ],
+        [
+          "langsam",
+          "adverb",
+          "Slowly"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Advanced",
+      "p": [
+        [
+          "Wald",
+          "der",
+          "Forest"
+        ],
+        [
+          "Berg",
+          "der",
+          "Mountain"
+        ],
+        [
+          "Wasserfall",
+          "der",
+          "Waterfall"
+        ],
+        [
+          "Sandbank",
+          "die",
+          "Sandbar"
+        ],
+        [
+          "Staunässe",
+          "die",
+          "Waterlogging"
+        ],
+        [
+          "Dürre",
+          "die",
+          "Drought"
+        ]
+      ]
+    },
+    {
+      "n": "Celebrations",
+      "p": [
+        [
+          "Geschenk",
+          "das",
+          "Gift"
+        ],
+        [
+          "Kuchen",
+          "der",
+          "Cake"
+        ],
+        [
+          "Kerze",
+          "die",
+          "Candle"
+        ],
+        [
+          "Einladung",
+          "die",
+          "Invitation"
+        ],
+        [
+          "Dekoration",
+          "die",
+          "Decoration"
+        ],
+        [
+          "Fest",
+          "das",
+          "Festival"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Life",
+      "p": [
+        [
+          "App",
+          "die",
+          "App"
+        ],
+        [
+          "Datei",
+          "die",
+          "File"
+        ],
+        [
+          "Fotografieren",
+          "das",
+          "Taking a photo"
+        ],
+        [
+          "Download",
+          "der",
+          "Download"
+        ],
+        [
+          "Upload",
+          "der",
+          "Upload"
+        ],
+        [
+          "Senden einer Nachricht",
+          "das",
+          "Sending a message"
+        ]
+      ]
+    },
+    {
+      "n": "Everyday Phrases",
+      "p": [
+        [
+          "Hallo",
+          "phrase",
+          "Hello"
+        ],
+        [
+          "Danke",
+          "phrase",
+          "Thank you"
+        ],
+        [
+          "Bitte",
+          "phrase",
+          "Please"
+        ],
+        [
+          "Entschuldigung",
+          "phrase",
+          "Excuse me"
+        ],
+        [
+          "Auf Wiedersehen",
+          "phrase",
+          "Goodbye"
+        ],
+        [
+          "Herzlichen Glückwunsch",
+          "phrase",
+          "Congratulations"
+        ]
+      ]
+    },
+    {
+      "n": "Baking",
+      "p": [
+        [
+          "Mehl",
+          "das",
+          "Flour"
+        ],
+        [
+          "Hefe",
+          "die",
+          "Yeast"
+        ],
+        [
+          "Backofen",
+          "der",
+          "Oven"
+        ],
+        [
+          "Keks",
+          "der",
+          "Biscuit"
+        ],
+        [
+          "Gebäck",
+          "das",
+          "Pastry"
+        ],
+        [
+          "Bäckerei",
+          "die",
+          "Bakery"
+        ]
+      ]
+    },
+    {
+      "n": "Dairy Products",
+      "p": [
+        [
+          "Joghurt",
+          "der",
+          "Yogurt"
+        ],
+        [
+          "Paneer",
+          "der",
+          "Paneer"
+        ],
+        [
+          "Ghee",
+          "das",
+          "Ghee"
+        ],
+        [
+          "Frischkäse",
+          "der",
+          "Fresh cheese"
+        ],
+        [
+          "Sahne",
+          "die",
+          "Cream"
+        ],
+        [
+          "Buttermilch",
+          "die",
+          "Buttermilk"
+        ]
+      ]
+    },
+    {
+      "n": "Herbs and Spices",
+      "p": [
+        [
+          "Gewürznelke",
+          "die",
+          "Clove"
+        ],
+        [
+          "Kardamom",
+          "der",
+          "Cardamom"
+        ],
+        [
+          "Zimt",
+          "der",
+          "Cinnamon"
+        ],
+        [
+          "schwarze Pfeffer",
+          "der",
+          "Black pepper"
+        ],
+        [
+          "Muskatnuss",
+          "die",
+          "Nutmeg"
+        ],
+        [
+          "Muskatblüte",
+          "die",
+          "Mace"
+        ]
+      ]
+    },
+    {
+      "n": "Street Snacks",
+      "p": [
+        [
+          "Singara-Teigtasche",
+          "die",
+          "Singara pastry"
+        ],
+        [
+          "Samosa",
+          "die",
+          "Samosa"
+        ],
+        [
+          "frittierte Gebäck",
+          "das",
+          "Fritter"
+        ],
+        [
+          "würzige Snackmix",
+          "der",
+          "Spicy snack mix"
+        ],
+        [
+          "Pani Puri",
+          "das",
+          "Pani puri"
+        ],
+        [
+          "herzhafte Fritter",
+          "der",
+          "Savory fritter"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Accessories",
+      "p": [
+        [
+          "Socke",
+          "die",
+          "Socks"
+        ],
+        [
+          "Gürtel",
+          "der",
+          "Belt"
+        ],
+        [
+          "Schal",
+          "der",
+          "Scarf"
+        ],
+        [
+          "Handschuh",
+          "der",
+          "Gloves"
+        ],
+        [
+          "Knopf",
+          "der",
+          "Button"
+        ],
+        [
+          "Kette",
+          "die",
+          "Chain"
+        ]
+      ]
+    },
+    {
+      "n": "Fabrics",
+      "p": [
+        [
+          "Baumwolle",
+          "die",
+          "Cotton"
+        ],
+        [
+          "Seide",
+          "die",
+          "Silk"
+        ],
+        [
+          "Wolle",
+          "die",
+          "Wool"
+        ],
+        [
+          "Samt",
+          "der",
+          "Velvet"
+        ],
+        [
+          "Leinen",
+          "das",
+          "Linen"
+        ],
+        [
+          "Stoff",
+          "der",
+          "Fabric"
+        ]
+      ]
+    },
+    {
+      "n": "Footwear",
+      "p": [
+        [
+          "Sandale",
+          "die",
+          "Sandals"
+        ],
+        [
+          "Stiefel",
+          "der",
+          "Boots"
+        ],
+        [
+          "Hausschuh",
+          "der",
+          "Slippers"
+        ],
+        [
+          "Schnürsenkel",
+          "der",
+          "Shoelace"
+        ],
+        [
+          "Schuhsohle",
+          "die",
+          "Shoe sole"
+        ],
+        [
+          "Absatz",
+          "der",
+          "Heel"
+        ]
+      ]
+    },
+    {
+      "n": "Jewelry",
+      "p": [
+        [
+          "Halskette",
+          "die",
+          "Necklace"
+        ],
+        [
+          "Ohrring",
+          "der",
+          "Earrings"
+        ],
+        [
+          "Armreif",
+          "der",
+          "Bangle"
+        ],
+        [
+          "Fußkettchen",
+          "das",
+          "Anklet"
+        ],
+        [
+          "Medaillon",
+          "das",
+          "Locket"
+        ],
+        [
+          "Brosche",
+          "die",
+          "Brooch"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Grooming",
+      "p": [
+        [
+          "Kamm",
+          "der",
+          "Comb"
+        ],
+        [
+          "Shampoo",
+          "das",
+          "Shampoo"
+        ],
+        [
+          "Fingernagel",
+          "der",
+          "Nail"
+        ],
+        [
+          "Nagelknipser",
+          "der",
+          "Nail clipper"
+        ],
+        [
+          "Rasierer",
+          "der",
+          "Razor"
+        ],
+        [
+          "Parfüm",
+          "das",
+          "Perfume"
+        ]
+      ]
+    },
+    {
+      "n": "Laundry",
+      "p": [
+        [
+          "Wäschewaschen",
+          "das",
+          "Washing clothes"
+        ],
+        [
+          "Waschmittel",
+          "das",
+          "Detergent"
+        ],
+        [
+          "Trocknen",
+          "das",
+          "Drying"
+        ],
+        [
+          "Zusammenlegen",
+          "das",
+          "Folding"
+        ],
+        [
+          "Fleck",
+          "der",
+          "Stain"
+        ],
+        [
+          "Wäschekorb",
+          "der",
+          "Laundry basket"
+        ]
+      ]
+    },
+    {
+      "n": "Cleaning Tools",
+      "p": [
+        [
+          "Besen",
+          "der",
+          "Broom"
+        ],
+        [
+          "Wischmopp",
+          "der",
+          "Mop"
+        ],
+        [
+          "Schwamm",
+          "der",
+          "Sponge"
+        ],
+        [
+          "Staubwedel",
+          "der",
+          "Duster"
+        ],
+        [
+          "Papierkorb",
+          "der",
+          "Wastebasket"
+        ],
+        [
+          "Desinfektionsmittel",
+          "das",
+          "Disinfectant"
+        ]
+      ]
+    },
+    {
+      "n": "Household Chores",
+      "p": [
+        [
+          "den Boden wischen",
+          "verb phrase",
+          "Mopping the floor"
+        ],
+        [
+          "fegen",
+          "verb",
+          "Sweeping"
+        ],
+        [
+          "das Geschirr spülen",
+          "verb phrase",
+          "Washing dishes"
+        ],
+        [
+          "das Bett machen",
+          "verb phrase",
+          "Making the bed"
+        ],
+        [
+          "kochen",
+          "verb",
+          "Cooking"
+        ],
+        [
+          "die Pflanzen gießen",
+          "verb phrase",
+          "Watering plants"
+        ]
+      ]
+    },
+    {
+      "n": "Office Supplies",
+      "p": [
+        [
+          "Hefter",
+          "der",
+          "Stapler"
+        ],
+        [
+          "Büroklammer",
+          "die",
+          "Paper clip"
+        ],
+        [
+          "Ordner",
+          "der",
+          "Folder"
+        ],
+        [
+          "Marker",
+          "der",
+          "Marker"
+        ],
+        [
+          "Umschlag",
+          "der",
+          "Envelope"
+        ],
+        [
+          "Taschenrechner",
+          "der",
+          "Calculator"
+        ]
+      ]
+    },
+    {
+      "n": "Computer Hardware",
+      "p": [
+        [
+          "Tastatur",
+          "die",
+          "Keyboard"
+        ],
+        [
+          "Maus",
+          "die",
+          "Mouse"
+        ],
+        [
+          "Drucker",
+          "der",
+          "Printer"
+        ],
+        [
+          "Monitor",
+          "der",
+          "Monitor"
+        ],
+        [
+          "Festplatte",
+          "die",
+          "Hard drive"
+        ],
+        [
+          "Ladegerät",
+          "das",
+          "Charger"
+        ]
+      ]
+    },
+    {
+      "n": "Internet Basics",
+      "p": [
+        [
+          "Browser",
+          "der",
+          "Browser"
+        ],
+        [
+          "Link",
+          "der",
+          "Link"
+        ],
+        [
+          "Router",
+          "der",
+          "Router"
+        ],
+        [
+          "Netzwerk",
+          "das",
+          "Network"
+        ],
+        [
+          "WLAN",
+          "das",
+          "Wi-Fi"
+        ],
+        [
+          "Suchmaschine",
+          "die",
+          "Search engine"
+        ]
+      ]
+    },
+    {
+      "n": "Mobile Phone",
+      "p": [
+        [
+          "Touchscreen",
+          "der",
+          "Touchscreen"
+        ],
+        [
+          "Akku",
+          "der",
+          "Battery"
+        ],
+        [
+          "Anruf",
+          "der",
+          "Call"
+        ],
+        [
+          "Kontakt",
+          "der",
+          "Contact"
+        ],
+        [
+          "Klingelton",
+          "der",
+          "Ringtone"
+        ],
+        [
+          "Aufladen",
+          "das",
+          "Charge"
+        ]
+      ]
+    },
+    {
+      "n": "Email Terms",
+      "p": [
+        [
+          "Posteingang",
+          "der",
+          "Inbox"
+        ],
+        [
+          "Anhang",
+          "der",
+          "Attachment"
+        ],
+        [
+          "Betreff",
+          "der",
+          "Subject"
+        ],
+        [
+          "Absender",
+          "der",
+          "Sender"
+        ],
+        [
+          "Empfänger",
+          "der",
+          "Recipient"
+        ],
+        [
+          "Antwort",
+          "die",
+          "Reply"
+        ]
+      ]
+    },
+    {
+      "n": "Social Media",
+      "p": [
+        [
+          "Beitrag",
+          "der",
+          "Post"
+        ],
+        [
+          "Reaktion",
+          "die",
+          "Reaction"
+        ],
+        [
+          "Like",
+          "das",
+          "Like"
+        ],
+        [
+          "Follower",
+          "der",
+          "Follower"
+        ],
+        [
+          "Profil",
+          "das",
+          "Profile"
+        ],
+        [
+          "Hashtag",
+          "der",
+          "Hashtag"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Safety",
+      "p": [
+        [
+          "Privatsphäre",
+          "die",
+          "Privacy"
+        ],
+        [
+          "Verifizierung",
+          "die",
+          "Verification"
+        ],
+        [
+          "Betrug",
+          "der",
+          "Fraud"
+        ],
+        [
+          "verdächtig",
+          "adjective",
+          "Suspicious"
+        ],
+        [
+          "sichere Verbindung",
+          "die",
+          "Secure connection"
+        ],
+        [
+          "Sicherungskopie",
+          "die",
+          "Backup"
+        ]
+      ]
+    },
+    {
+      "n": "Photography Gear",
+      "p": [
+        [
+          "Auslöser",
+          "der",
+          "Shutter"
+        ],
+        [
+          "Stativ",
+          "das",
+          "Tripod"
+        ],
+        [
+          "Blitz",
+          "der",
+          "Flash"
+        ],
+        [
+          "Objektivdeckel",
+          "der",
+          "Lens cap"
+        ],
+        [
+          "Porträt",
+          "das",
+          "Portrait"
+        ],
+        [
+          "Landschaft",
+          "die",
+          "Landscape"
+        ]
+      ]
+    },
+    {
+      "n": "Film Making",
+      "p": [
+        [
+          "Szene",
+          "die",
+          "Scene"
+        ],
+        [
+          "Kostüm",
+          "das",
+          "Costume"
+        ],
+        [
+          "Schnitt",
+          "der",
+          "Editing"
+        ],
+        [
+          "Untertitel",
+          "der",
+          "Subtitle"
+        ],
+        [
+          "Filmen",
+          "das",
+          "Filming"
+        ],
+        [
+          "Soundeffekt",
+          "der",
+          "Sound effect"
+        ]
+      ]
+    },
+    {
+      "n": "Theater",
+      "p": [
+        [
+          "Bühnenstück",
+          "das",
+          "Stage play"
+        ],
+        [
+          "Requisite",
+          "die",
+          "Stage props"
+        ],
+        [
+          "Theaterbesucher",
+          "der",
+          "Theatergoer"
+        ],
+        [
+          "Dialog",
+          "der",
+          "Dialogue"
+        ],
+        [
+          "Probe",
+          "die",
+          "Rehearsal"
+        ],
+        [
+          "Schauspielerei",
+          "die",
+          "Acting"
+        ]
+      ]
+    },
+    {
+      "n": "Dance",
+      "p": [
+        [
+          "Tänzer",
+          "der",
+          "Dancer"
+        ],
+        [
+          "die Handgeste",
+          "die",
+          "Hand gesture"
+        ],
+        [
+          "Schritt",
+          "der",
+          "Step"
+        ],
+        [
+          "Drehung",
+          "die",
+          "Spin"
+        ],
+        [
+          "Choreografie",
+          "die",
+          "Choreography"
+        ],
+        [
+          "Gruppentanz",
+          "der",
+          "Group dance"
+        ]
+      ]
+    },
+    {
+      "n": "Book Genres",
+      "p": [
+        [
+          "Biografie",
+          "die",
+          "Biography"
+        ],
+        [
+          "Autobiografie",
+          "die",
+          "Autobiography"
+        ],
+        [
+          "Kriminalgeschichte",
+          "die",
+          "Mystery story"
+        ],
+        [
+          "Science-Fiction",
+          "die",
+          "Science fiction"
+        ],
+        [
+          "Märchen",
+          "das",
+          "Fairy tale"
+        ],
+        [
+          "Reisebericht",
+          "der",
+          "Travelogue"
+        ]
+      ]
+    },
+    {
+      "n": "Library Terms",
+      "p": [
+        [
+          "Leser",
+          "der",
+          "Reader"
+        ],
+        [
+          "Ausleihe",
+          "die",
+          "Loan"
+        ],
+        [
+          "Rückgabe",
+          "die",
+          "Return"
+        ],
+        [
+          "Regal",
+          "das",
+          "Shelf"
+        ],
+        [
+          "Inhaltsverzeichnis",
+          "das",
+          "Table of contents"
+        ],
+        [
+          "Mitgliedschaft",
+          "die",
+          "Membership"
+        ]
+      ]
+    },
+    {
+      "n": "River Geography",
+      "p": [
+        [
+          "Nebenfluss",
+          "der",
+          "Tributary"
+        ],
+        [
+          "Flussufer",
+          "das",
+          "Riverbank"
+        ],
+        [
+          "Quelle",
+          "die",
+          "Source"
+        ],
+        [
+          "Flussmündung",
+          "die",
+          "Estuary"
+        ],
+        [
+          "Delta",
+          "das",
+          "Delta"
+        ],
+        [
+          "Strömung",
+          "die",
+          "Current"
+        ]
+      ]
+    },
+    {
+      "n": "Mountain Terms",
+      "p": [
+        [
+          "Gipfel",
+          "der",
+          "Peak"
+        ],
+        [
+          "Hang",
+          "der",
+          "Slope"
+        ],
+        [
+          "Schlucht",
+          "die",
+          "Gorge"
+        ],
+        [
+          "Gebirgspass",
+          "der",
+          "Mountain pass"
+        ],
+        [
+          "Ausläufer",
+          "der",
+          "Foothill"
+        ],
+        [
+          "Gletscher",
+          "der",
+          "Glacier"
+        ]
+      ]
+    },
+    {
+      "n": "Environmental Care",
+      "p": [
+        [
+          "Recycling",
+          "das",
+          "Recycling"
+        ],
+        [
+          "Abfall",
+          "der",
+          "Waste"
+        ],
+        [
+          "schadstofffrei",
+          "adjective",
+          "Pollution-free"
+        ],
+        [
+          "Naturschutz",
+          "der",
+          "Conservation"
+        ],
+        [
+          "Aufforstung",
+          "die",
+          "Afforestation"
+        ],
+        [
+          "umweltfreundlich",
+          "adjective",
+          "Eco-friendly"
+        ]
+      ]
+    },
+    {
+      "n": "Energy Sources",
+      "p": [
+        [
+          "Strom",
+          "der",
+          "Electricity"
+        ],
+        [
+          "Solarenergie",
+          "die",
+          "Solar energy"
+        ],
+        [
+          "Windenergie",
+          "die",
+          "Wind power"
+        ],
+        [
+          "Treibstoff",
+          "der",
+          "Fuel"
+        ],
+        [
+          "Kohle",
+          "die",
+          "Coal"
+        ],
+        [
+          "Erdgas",
+          "das",
+          "Natural gas"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Animals",
+      "p": [
+        [
+          "Schaf",
+          "das",
+          "Sheep"
+        ],
+        [
+          "Pferd",
+          "das",
+          "Horse"
+        ],
+        [
+          "Schwein",
+          "das",
+          "Pig"
+        ],
+        [
+          "Büffel",
+          "der",
+          "Buffalo"
+        ],
+        [
+          "Kaninchen",
+          "das",
+          "Rabbit"
+        ],
+        [
+          "Kamel",
+          "das",
+          "Camel"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Work",
+      "p": [
+        [
+          "Pflug",
+          "der",
+          "Plough"
+        ],
+        [
+          "Sichel",
+          "die",
+          "Sickle"
+        ],
+        [
+          "Aussaat",
+          "die",
+          "Sowing seeds"
+        ],
+        [
+          "Unkraut",
+          "das",
+          "Weeds"
+        ],
+        [
+          "Dünger",
+          "der",
+          "Fertilizer"
+        ],
+        [
+          "Dreschen",
+          "das",
+          "Threshing"
+        ]
+      ]
+    },
+    {
+      "n": "Fruit Trees",
+      "p": [
+        [
+          "Jackfruchtbaum",
+          "der",
+          "Jackfruit"
+        ],
+        [
+          "Guavenbaum",
+          "der",
+          "Guava"
+        ],
+        [
+          "Java-Pflaumenbaum",
+          "der",
+          "Java plum"
+        ],
+        [
+          "Tamarindenbaum",
+          "der",
+          "Tamarind"
+        ],
+        [
+          "Kokospalme",
+          "die",
+          "Coconut"
+        ],
+        [
+          "Papayabaum",
+          "der",
+          "Papaya"
+        ]
+      ]
+    },
+    {
+      "n": "Flowers",
+      "p": [
+        [
+          "Rose",
+          "die",
+          "Rose"
+        ],
+        [
+          "Jasmin",
+          "der",
+          "Jasmine"
+        ],
+        [
+          "Seerose",
+          "die",
+          "Water lily"
+        ],
+        [
+          "Ringelblume",
+          "die",
+          "Marigold"
+        ],
+        [
+          "Sonnenblume",
+          "die",
+          "Sunflower"
+        ],
+        [
+          "Tuberose",
+          "die",
+          "Tuberose"
+        ]
+      ]
+    },
+    {
+      "n": "Reptiles and Amphibians",
+      "p": [
+        [
+          "Frosch",
+          "der",
+          "Frog"
+        ],
+        [
+          "Eidechse",
+          "die",
+          "Lizard"
+        ],
+        [
+          "Chamäleon",
+          "das",
+          "Chameleon"
+        ],
+        [
+          "Salamander",
+          "der",
+          "Salamander"
+        ],
+        [
+          "Python",
+          "der",
+          "Python"
+        ],
+        [
+          "Waran",
+          "der",
+          "Monitor lizard"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Birds",
+      "p": [
+        [
+          "Henne",
+          "die",
+          "Hen"
+        ],
+        [
+          "Küken",
+          "das",
+          "Chick"
+        ],
+        [
+          "Truthahn",
+          "der",
+          "Turkey"
+        ],
+        [
+          "Wachtel",
+          "die",
+          "Quail"
+        ],
+        [
+          "Schwan",
+          "der",
+          "Swan"
+        ],
+        [
+          "Eule",
+          "die",
+          "Owl"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean and Coast",
+      "p": [
+        [
+          "Welle",
+          "die",
+          "Wave"
+        ],
+        [
+          "Küste",
+          "die",
+          "Seashore"
+        ],
+        [
+          "Sanddüne",
+          "die",
+          "Sand dune"
+        ],
+        [
+          "Gezeiten",
+          "die",
+          "Tide"
+        ],
+        [
+          "salzig",
+          "adjective",
+          "Salty"
+        ],
+        [
+          "maritim",
+          "adjective",
+          "Marine"
+        ]
+      ]
+    },
+    {
+      "n": "Digestive System",
+      "p": [
+        [
+          "Magen",
+          "der",
+          "Stomach"
+        ],
+        [
+          "Darm",
+          "der",
+          "Intestine"
+        ],
+        [
+          "Leber",
+          "die",
+          "Liver"
+        ],
+        [
+          "Galle",
+          "die",
+          "Bile"
+        ],
+        [
+          "Verdauung",
+          "die",
+          "Digestion"
+        ],
+        [
+          "Hunger",
+          "der",
+          "Hunger"
+        ]
+      ]
+    },
+    {
+      "n": "Common Symptoms",
+      "p": [
+        [
+          "Kopfschmerz",
+          "der",
+          "Headache"
+        ],
+        [
+          "Erbrechen",
+          "das",
+          "Vomiting"
+        ],
+        [
+          "Schwindel",
+          "der",
+          "Dizziness"
+        ],
+        [
+          "Allergie",
+          "die",
+          "Allergy"
+        ],
+        [
+          "Schwellung",
+          "die",
+          "Swelling"
+        ],
+        [
+          "Schwäche",
+          "die",
+          "Weakness"
+        ]
+      ]
+    },
+    {
+      "n": "At the Pharmacy",
+      "p": [
+        [
+          "Tablette",
+          "die",
+          "Pill"
+        ],
+        [
+          "Salbe",
+          "die",
+          "Ointment"
+        ],
+        [
+          "Sirup",
+          "der",
+          "Syrup"
+        ],
+        [
+          "Dosierung",
+          "die",
+          "Dose"
+        ],
+        [
+          "Rezept",
+          "das",
+          "Prescription"
+        ],
+        [
+          "Nebenwirkung",
+          "die",
+          "Side effect"
+        ]
+      ]
+    },
+    {
+      "n": "Dental Care",
+      "p": [
+        [
+          "Zahn",
+          "der",
+          "Tooth"
+        ],
+        [
+          "Zahnfleisch",
+          "das",
+          "Gum"
+        ],
+        [
+          "Zahnarzt",
+          "der",
+          "Dentist"
+        ],
+        [
+          "Zahnpasta",
+          "die",
+          "Toothpaste"
+        ],
+        [
+          "Zahnseide",
+          "die",
+          "Dental floss"
+        ],
+        [
+          "Zahnschmerz",
+          "der",
+          "Toothache"
+        ]
+      ]
+    },
+    {
+      "n": "Hospital Departments",
+      "p": [
+        [
+          "Notaufnahme",
+          "die",
+          "Emergency department"
+        ],
+        [
+          "Entbindungsstation",
+          "die",
+          "Maternity ward"
+        ],
+        [
+          "Chirurgie",
+          "die",
+          "Surgery"
+        ],
+        [
+          "Diagnose",
+          "die",
+          "Diagnosis"
+        ],
+        [
+          "Röntgenbild",
+          "das",
+          "X-ray"
+        ],
+        [
+          "Krankenwagen",
+          "der",
+          "Ambulance"
+        ]
+      ]
+    },
+    {
+      "n": "Emergency Response",
+      "p": [
+        [
+          "Erste Hilfe",
+          "die",
+          "First aid"
+        ],
+        [
+          "Verband",
+          "der",
+          "Bandage"
+        ],
+        [
+          "Trage",
+          "die",
+          "Stretcher"
+        ],
+        [
+          "Brandbekämpfung",
+          "die",
+          "Firefighting"
+        ],
+        [
+          "Retter",
+          "der",
+          "Rescuer"
+        ],
+        [
+          "Feuerwehr",
+          "die",
+          "Fire service"
+        ]
+      ]
+    },
+    {
+      "n": "Athletics",
+      "p": [
+        [
+          "Läufer",
+          "der",
+          "Runner"
+        ],
+        [
+          "Rennen",
+          "das",
+          "Race"
+        ],
+        [
+          "Distanz",
+          "die",
+          "Distance"
+        ],
+        [
+          "Hürde",
+          "die",
+          "Hurdle"
+        ],
+        [
+          "Medaille",
+          "die",
+          "Medal"
+        ],
+        [
+          "Rekord",
+          "der",
+          "Record"
+        ]
+      ]
+    },
+    {
+      "n": "Cricket Terms",
+      "p": [
+        [
+          "Wicket",
+          "das",
+          "Wicket"
+        ],
+        [
+          "Batter",
+          "der",
+          "Batter"
+        ],
+        [
+          "Bowler",
+          "der",
+          "Bowler"
+        ],
+        [
+          "Schiedsrichter",
+          "der",
+          "Umpire"
+        ],
+        [
+          "Run",
+          "der",
+          "Run"
+        ],
+        [
+          "Over",
+          "das",
+          "Over"
+        ]
+      ]
+    },
+    {
+      "n": "Football Terms",
+      "p": [
+        [
+          "Torwart",
+          "der",
+          "Goalkeeper"
+        ],
+        [
+          "Torpfosten",
+          "der",
+          "Goalpost"
+        ],
+        [
+          "Elfmeter",
+          "der",
+          "Penalty"
+        ],
+        [
+          "Pass",
+          "der",
+          "Pass"
+        ],
+        [
+          "Schiedsrichter",
+          "der",
+          "Referee"
+        ],
+        [
+          "Halbzeit",
+          "die",
+          "Half"
+        ]
+      ]
+    },
+    {
+      "n": "Board Games",
+      "p": [
+        [
+          "Schach",
+          "das",
+          "Chess"
+        ],
+        [
+          "Spielfigur",
+          "die",
+          "Game piece"
+        ],
+        [
+          "Würfel",
+          "der",
+          "Dice"
+        ],
+        [
+          "Spielbrett",
+          "das",
+          "Board"
+        ],
+        [
+          "Zug",
+          "der",
+          "Move"
+        ],
+        [
+          "Gewinner",
+          "der",
+          "Winner"
+        ]
+      ]
+    },
+    {
+      "n": "Vehicle Parts",
+      "p": [
+        [
+          "Rad",
+          "das",
+          "Wheel"
+        ],
+        [
+          "Motor",
+          "der",
+          "Engine"
+        ],
+        [
+          "Bremse",
+          "die",
+          "Brake"
+        ],
+        [
+          "Lenkrad",
+          "das",
+          "Steering wheel"
+        ],
+        [
+          "Windschutzscheibe",
+          "die",
+          "Windshield"
+        ],
+        [
+          "Scheinwerfer",
+          "der",
+          "Headlight"
+        ]
+      ]
+    },
+    {
+      "n": "Public Transport",
+      "p": [
+        [
+          "Rikscha",
+          "die",
+          "Rickshaw"
+        ],
+        [
+          "Autorikscha",
+          "die",
+          "Auto-rickshaw"
+        ],
+        [
+          "U-Bahn",
+          "die",
+          "Metro rail"
+        ],
+        [
+          "Fahrpreis",
+          "der",
+          "Fare"
+        ],
+        [
+          "Wartehäuschen",
+          "das",
+          "Passenger shelter"
+        ],
+        [
+          "Strecke",
+          "die",
+          "Route"
+        ]
+      ]
+    },
+    {
+      "n": "Road Signs",
+      "p": [
+        [
+          "Einfahrt verboten",
+          "phrase",
+          "No entry"
+        ],
+        [
+          "Einbahnstraße",
+          "die",
+          "One way"
+        ],
+        [
+          "Tempolimit",
+          "das",
+          "Speed limit"
+        ],
+        [
+          "Warnschild",
+          "das",
+          "Warning sign"
+        ],
+        [
+          "Übergang",
+          "der",
+          "Crossing"
+        ],
+        [
+          "Ampel",
+          "die",
+          "Traffic light"
+        ]
+      ]
+    },
+    {
+      "n": "At the Airport",
+      "p": [
+        [
+          "Check-in",
+          "der",
+          "Check-in"
+        ],
+        [
+          "Passkontrolle",
+          "die",
+          "Passport control"
+        ],
+        [
+          "Abflug",
+          "der",
+          "Departure"
+        ],
+        [
+          "Ankunft",
+          "die",
+          "Arrival"
+        ],
+        [
+          "Gepäckausgabe",
+          "die",
+          "Baggage claim"
+        ],
+        [
+          "Sicherheitskontrolle",
+          "die",
+          "Security check"
         ]
       ]
     }

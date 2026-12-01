@@ -1,0 +1,7012 @@
+{
+  "language": {
+    "code": "fa",
+    "name": "Persian",
+    "nativeName": "فارسی",
+    "title": "Persian Link",
+    "fontFamily": "Noto Sans Arabic",
+    "description": "Match Persian words with their English meanings"
+  },
+  "rounds": [
+    {
+      "n": "Common Objects",
+      "p": [
+        [
+          "کتاب",
+          "katab",
+          "Book"
+        ],
+        [
+          "میز",
+          "miz",
+          "Table"
+        ],
+        [
+          "صندلی",
+          "sanadali",
+          "Chair"
+        ],
+        [
+          "آینه",
+          "ainah",
+          "Mirror"
+        ],
+        [
+          "چتر",
+          "cahatar",
+          "Umbrella"
+        ],
+        [
+          "سطل",
+          "satal",
+          "Bucket"
+        ]
+      ]
+    },
+    {
+      "n": "Food Staples",
+      "p": [
+        [
+          "برنج",
+          "baranaj",
+          "Rice"
+        ],
+        [
+          "ماهی",
+          "mahi",
+          "Fish"
+        ],
+        [
+          "نان",
+          "nan",
+          "Bread"
+        ],
+        [
+          "تخم‌مرغ",
+          "takaham maragah",
+          "Egg"
+        ],
+        [
+          "شیر",
+          "sahir",
+          "Milk"
+        ],
+        [
+          "شکر",
+          "sahakar",
+          "Sugar"
+        ]
+      ]
+    },
+    {
+      "n": "Fruits",
+      "p": [
+        [
+          "انبه",
+          "anabah",
+          "Mango"
+        ],
+        [
+          "پرتقال",
+          "paratagahal",
+          "Orange"
+        ],
+        [
+          "موز",
+          "mavaz",
+          "Banana"
+        ],
+        [
+          "سیب",
+          "sib",
+          "Apple"
+        ],
+        [
+          "لیمو",
+          "limav",
+          "Lemon"
+        ],
+        [
+          "انگور",
+          "anagavar",
+          "Grape"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Utensils",
+      "p": [
+        [
+          "قاشق",
+          "gahasahagah",
+          "Spoon"
+        ],
+        [
+          "چاقو",
+          "cahagahav",
+          "Knife"
+        ],
+        [
+          "بشقاب",
+          "basahagahab",
+          "Plate"
+        ],
+        [
+          "لیوان",
+          "livan",
+          "Glass"
+        ],
+        [
+          "قابلمه",
+          "gahabalamah",
+          "Pot"
+        ],
+        [
+          "اجاق",
+          "ajagah",
+          "Stove"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Basics",
+      "p": [
+        [
+          "پیراهن",
+          "pirahan",
+          "Shirt"
+        ],
+        [
+          "شلوار",
+          "sahalavar",
+          "Pants"
+        ],
+        [
+          "کفش",
+          "kafasah",
+          "Shoe"
+        ],
+        [
+          "کلاه",
+          "kalah",
+          "Cap"
+        ],
+        [
+          "کاپشن",
+          "kapasahan",
+          "Jacket"
+        ],
+        [
+          "دامن",
+          "daman",
+          "Skirt"
+        ]
+      ]
+    },
+    {
+      "n": "Household Items",
+      "p": [
+        [
+          "در",
+          "dar",
+          "Door"
+        ],
+        [
+          "پنجره",
+          "panajarah",
+          "Window"
+        ],
+        [
+          "تخت",
+          "takahat",
+          "Bed"
+        ],
+        [
+          "بالش",
+          "balasah",
+          "Pillow"
+        ],
+        [
+          "پتو",
+          "patav",
+          "Blanket"
+        ],
+        [
+          "دیوار",
+          "divar",
+          "Wall"
+        ]
+      ]
+    },
+    {
+      "n": "Stationery",
+      "p": [
+        [
+          "خودکار",
+          "kahavadakar",
+          "Pen"
+        ],
+        [
+          "کاغذ",
+          "kagahaz",
+          "Paper"
+        ],
+        [
+          "کیف",
+          "kif",
+          "Bag"
+        ],
+        [
+          "مداد",
+          "madad",
+          "Pencil"
+        ],
+        [
+          "پاک‌کن",
+          "pak kan",
+          "Eraser"
+        ],
+        [
+          "خط‌کش",
+          "kahat kasah",
+          "Ruler"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Items",
+      "p": [
+        [
+          "تلفن",
+          "talafan",
+          "Phone"
+        ],
+        [
+          "کلید",
+          "kalid",
+          "Key"
+        ],
+        [
+          "ساعت",
+          "sat",
+          "Watch"
+        ],
+        [
+          "کیف پول",
+          "kif paval",
+          "Purse"
+        ],
+        [
+          "عینک",
+          "inak",
+          "Glasses"
+        ],
+        [
+          "انگشتر",
+          "anagasahatar",
+          "Ring"
+        ]
+      ]
+    },
+    {
+      "n": "Simple Adjectives",
+      "p": [
+        [
+          "بزرگ",
+          "bazarag",
+          "Big"
+        ],
+        [
+          "کوچک",
+          "kavacahak",
+          "Small"
+        ],
+        [
+          "جدید",
+          "jadid",
+          "New"
+        ],
+        [
+          "قدیمی",
+          "gahadimi",
+          "Old"
+        ],
+        [
+          "خوب",
+          "kahavab",
+          "Good"
+        ],
+        [
+          "بد",
+          "bad",
+          "Bad"
+        ]
+      ]
+    },
+    {
+      "n": "Around Town",
+      "p": [
+        [
+          "بازار",
+          "bazar",
+          "Market"
+        ],
+        [
+          "مغازه",
+          "magahazah",
+          "Shop"
+        ],
+        [
+          "جاده",
+          "jadah",
+          "Road"
+        ],
+        [
+          "پل",
+          "pal",
+          "Bridge"
+        ],
+        [
+          "پارک",
+          "parak",
+          "Park"
+        ],
+        [
+          "بیمارستان",
+          "bimarasatan",
+          "Hospital"
+        ]
+      ]
+    },
+    {
+      "n": "More Foods",
+      "p": [
+        [
+          "گوشت",
+          "gavasahat",
+          "Meat"
+        ],
+        [
+          "مرغ",
+          "maragah",
+          "Chicken"
+        ],
+        [
+          "عدس",
+          "das",
+          "Lentils"
+        ],
+        [
+          "سبزیجات",
+          "sabazijat",
+          "Vegetables"
+        ],
+        [
+          "شیرینی",
+          "sahirini",
+          "Sweets"
+        ],
+        [
+          "رشته",
+          "rasahatah",
+          "Noodles"
+        ]
+      ]
+    },
+    {
+      "n": "Beverages",
+      "p": [
+        [
+          "چای",
+          "cahai",
+          "Tea"
+        ],
+        [
+          "قهوه",
+          "gahahavah",
+          "Coffee"
+        ],
+        [
+          "آب‌میوه",
+          "ab mivah",
+          "Juice"
+        ],
+        [
+          "آب",
+          "ab",
+          "Water"
+        ],
+        [
+          "دوغ",
+          "davagah",
+          "Lassi"
+        ],
+        [
+          "نوشابه",
+          "navasahabah",
+          "Cold drink"
+        ]
+      ]
+    },
+    {
+      "n": "Daily Actions",
+      "p": [
+        [
+          "خوردن",
+          "kahavaradan",
+          "To eat"
+        ],
+        [
+          "نوشیدن",
+          "navasahidan",
+          "To drink"
+        ],
+        [
+          "خوابیدن",
+          "kahavabidan",
+          "To sleep"
+        ],
+        [
+          "راه رفتن",
+          "rah rafatan",
+          "To walk"
+        ],
+        [
+          "دویدن",
+          "davidan",
+          "To run"
+        ],
+        [
+          "نشستن",
+          "nasahasatan",
+          "To sit"
+        ]
+      ]
+    },
+    {
+      "n": "Time Words",
+      "p": [
+        [
+          "امروز",
+          "amaravaz",
+          "Today"
+        ],
+        [
+          "فردا",
+          "farada",
+          "Tomorrow"
+        ],
+        [
+          "دیروز",
+          "diravaz",
+          "Yesterday"
+        ],
+        [
+          "صبح",
+          "sabah",
+          "Morning"
+        ],
+        [
+          "ظهر",
+          "zahar",
+          "Noon"
+        ],
+        [
+          "شب",
+          "sahab",
+          "Night"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Basics",
+      "p": [
+        [
+          "باران",
+          "baran",
+          "Rain"
+        ],
+        [
+          "آفتاب",
+          "afatab",
+          "Sunshine"
+        ],
+        [
+          "ابر",
+          "abar",
+          "Cloud"
+        ],
+        [
+          "باد",
+          "bad",
+          "Wind"
+        ],
+        [
+          "گرم",
+          "garam",
+          "Hot"
+        ],
+        [
+          "سرد",
+          "sarad",
+          "Cold"
+        ]
+      ]
+    },
+    {
+      "n": "Transport",
+      "p": [
+        [
+          "ماشین",
+          "masahin",
+          "Car"
+        ],
+        [
+          "اتوبوس",
+          "atavabavas",
+          "Bus"
+        ],
+        [
+          "قطار",
+          "gahatar",
+          "Train"
+        ],
+        [
+          "هواپیما",
+          "havapima",
+          "Airplane"
+        ],
+        [
+          "قایق",
+          "gahaigah",
+          "Boat"
+        ],
+        [
+          "دوچرخه",
+          "davacaharakahah",
+          "Cycle"
+        ]
+      ]
+    },
+    {
+      "n": "Common Animals",
+      "p": [
+        [
+          "سگ",
+          "sag",
+          "Dog"
+        ],
+        [
+          "گربه",
+          "garabah",
+          "Cat"
+        ],
+        [
+          "گاو",
+          "gav",
+          "Cow"
+        ],
+        [
+          "بز",
+          "baz",
+          "Goat"
+        ],
+        [
+          "خروس",
+          "kaharavas",
+          "Rooster"
+        ],
+        [
+          "اردک",
+          "aradak",
+          "Duck"
+        ]
+      ]
+    },
+    {
+      "n": "Colors",
+      "p": [
+        [
+          "قرمز",
+          "gaharamaz",
+          "Red"
+        ],
+        [
+          "آبی",
+          "abi",
+          "Blue"
+        ],
+        [
+          "سبز",
+          "sabaz",
+          "Green"
+        ],
+        [
+          "زرد",
+          "zarad",
+          "Yellow"
+        ],
+        [
+          "سفید",
+          "safid",
+          "White"
+        ],
+        [
+          "سیاه",
+          "siah",
+          "Black"
+        ]
+      ]
+    },
+    {
+      "n": "Body Parts",
+      "p": [
+        [
+          "سر",
+          "sar",
+          "Head"
+        ],
+        [
+          "چشم",
+          "cahasaham",
+          "Eye"
+        ],
+        [
+          "بینی",
+          "bini",
+          "Nose"
+        ],
+        [
+          "گوش",
+          "gavasah",
+          "Ear"
+        ],
+        [
+          "دهان",
+          "dahan",
+          "Mouth"
+        ],
+        [
+          "دست",
+          "dasat",
+          "Hand"
+        ]
+      ]
+    },
+    {
+      "n": "Nuclear Family",
+      "p": [
+        [
+          "پدر",
+          "padar",
+          "Father"
+        ],
+        [
+          "مادر",
+          "madar",
+          "Mother"
+        ],
+        [
+          "برادر",
+          "baradar",
+          "Brother"
+        ],
+        [
+          "خواهر",
+          "kahavahar",
+          "Sister"
+        ],
+        [
+          "پسر",
+          "pasar",
+          "Son"
+        ],
+        [
+          "دختر",
+          "dakahatar",
+          "Daughter"
+        ]
+      ]
+    },
+    {
+      "n": "Vegetables",
+      "p": [
+        [
+          "سیب‌زمینی",
+          "sib zamini",
+          "Potato"
+        ],
+        [
+          "پیاز",
+          "piaz",
+          "Onion"
+        ],
+        [
+          "سیر",
+          "sir",
+          "Garlic"
+        ],
+        [
+          "کدو سبز",
+          "kadav sabaz",
+          "Bottle gourd"
+        ],
+        [
+          "موز سبز",
+          "mavaz sabaz",
+          "Raw banana"
+        ],
+        [
+          "تربچه",
+          "tarabacahah",
+          "Radish"
+        ]
+      ]
+    },
+    {
+      "n": "Spices",
+      "p": [
+        [
+          "زردچوبه",
+          "zaradacahavabah",
+          "Turmeric powder"
+        ],
+        [
+          "فلفل قرمز",
+          "falafal gaharamaz",
+          "Chili"
+        ],
+        [
+          "زیره",
+          "zirah",
+          "Cumin"
+        ],
+        [
+          "گشنیز",
+          "gasahaniz",
+          "Coriander"
+        ],
+        [
+          "روغن",
+          "ravagahan",
+          "Oil"
+        ],
+        [
+          "نمک",
+          "namak",
+          "Salt"
+        ]
+      ]
+    },
+    {
+      "n": "Cooking Methods",
+      "p": [
+        [
+          "سرخ‌شده",
+          "sarakah sahadah",
+          "Fried"
+        ],
+        [
+          "پخته",
+          "pakahatah",
+          "Cooked"
+        ],
+        [
+          "سوخته",
+          "savakahatah",
+          "Burnt"
+        ],
+        [
+          "خام",
+          "kaham",
+          "Raw"
+        ],
+        [
+          "تازه",
+          "tazah",
+          "Fresh"
+        ],
+        [
+          "رقیق",
+          "ragahigah",
+          "Thin / watery"
+        ]
+      ]
+    },
+    {
+      "n": "Furniture",
+      "p": [
+        [
+          "کمد لباس",
+          "kamad labas",
+          "Wardrobe"
+        ],
+        [
+          "چراغ رومیزی",
+          "caharagah ravamizi",
+          "Table lamp"
+        ],
+        [
+          "مبل",
+          "mabal",
+          "Sofa"
+        ],
+        [
+          "فرش",
+          "farasah",
+          "Carpet"
+        ],
+        [
+          "پرده",
+          "paradah",
+          "Curtain"
+        ],
+        [
+          "لوستر",
+          "lavasatar",
+          "Chandelier"
+        ]
+      ]
+    },
+    {
+      "n": "Rooms",
+      "p": [
+        [
+          "آشپزخانه",
+          "asahapazakahanah",
+          "Kitchen"
+        ],
+        [
+          "حمام",
+          "hamam",
+          "Bathroom"
+        ],
+        [
+          "اتاق نشیمن",
+          "atagah nasahiman",
+          "Drawing room"
+        ],
+        [
+          "ایوان",
+          "aivan",
+          "Veranda"
+        ],
+        [
+          "بام",
+          "bam",
+          "Rooftop"
+        ],
+        [
+          "گاراژ",
+          "garazah",
+          "Garage"
+        ]
+      ]
+    },
+    {
+      "n": "Garden",
+      "p": [
+        [
+          "گل",
+          "gal",
+          "Flower"
+        ],
+        [
+          "درخت",
+          "darakahat",
+          "Tree"
+        ],
+        [
+          "چمن",
+          "cahaman",
+          "Grass"
+        ],
+        [
+          "تاک",
+          "tak",
+          "Vine"
+        ],
+        [
+          "دانه",
+          "danah",
+          "Seed"
+        ],
+        [
+          "خاک",
+          "kahak",
+          "Soil"
+        ]
+      ]
+    },
+    {
+      "n": "Quantity Words",
+      "p": [
+        [
+          "یک عدد",
+          "ik dad",
+          "One item"
+        ],
+        [
+          "دو عدد",
+          "dav dad",
+          "Two items"
+        ],
+        [
+          "چند",
+          "cahanad",
+          "Several"
+        ],
+        [
+          "بسیار",
+          "basiar",
+          "Many"
+        ],
+        [
+          "اندک",
+          "anadak",
+          "Few"
+        ],
+        [
+          "همه",
+          "hamah",
+          "All"
+        ]
+      ]
+    },
+    {
+      "n": "Directions",
+      "p": [
+        [
+          "شمال",
+          "sahamal",
+          "North"
+        ],
+        [
+          "جنوب",
+          "janavab",
+          "South"
+        ],
+        [
+          "شرق",
+          "saharagah",
+          "East"
+        ],
+        [
+          "غرب",
+          "gaharab",
+          "West"
+        ],
+        [
+          "بالا",
+          "bala",
+          "Up"
+        ],
+        [
+          "پایین",
+          "paiin",
+          "Down"
+        ]
+      ]
+    },
+    {
+      "n": "More Animals",
+      "p": [
+        [
+          "فیل",
+          "fil",
+          "Elephant"
+        ],
+        [
+          "ببر",
+          "babar",
+          "Tiger"
+        ],
+        [
+          "شیر",
+          "sahir",
+          "Lion"
+        ],
+        [
+          "کلاغ",
+          "kalagah",
+          "Crow"
+        ],
+        [
+          "مار",
+          "mar",
+          "Snake"
+        ],
+        [
+          "لاک‌پشت",
+          "lak pasahat",
+          "Turtle"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Basics",
+      "p": [
+        [
+          "رودخانه",
+          "ravadakahanah",
+          "River"
+        ],
+        [
+          "دریا",
+          "daria",
+          "Sea"
+        ],
+        [
+          "آسمان",
+          "asaman",
+          "Sky"
+        ],
+        [
+          "خورشید",
+          "kahavarasahid",
+          "Sun"
+        ],
+        [
+          "ماه",
+          "mah",
+          "Moon"
+        ],
+        [
+          "ستاره",
+          "satarah",
+          "Star"
+        ]
+      ]
+    },
+    {
+      "n": "Generations",
+      "p": [
+        [
+          "پدربزرگ",
+          "padarabazarag",
+          "Grandfather"
+        ],
+        [
+          "مادربزرگ",
+          "madarabazarag",
+          "Grandmother"
+        ],
+        [
+          "نوه پسر",
+          "navah pasar",
+          "Grandson"
+        ],
+        [
+          "نوه دختر",
+          "navah dakahatar",
+          "Granddaughter"
+        ],
+        [
+          "پسر",
+          "pasar",
+          "Son"
+        ],
+        [
+          "فرزند",
+          "farazanad",
+          "Child / offspring"
+        ]
+      ]
+    },
+    {
+      "n": "Body Advanced",
+      "p": [
+        [
+          "پشت",
+          "pasahat",
+          "Back"
+        ],
+        [
+          "کمر",
+          "kamar",
+          "Waist"
+        ],
+        [
+          "شانه",
+          "sahanah",
+          "Shoulder"
+        ],
+        [
+          "زانو",
+          "zanav",
+          "Knee"
+        ],
+        [
+          "پا",
+          "pa",
+          "Leg"
+        ],
+        [
+          "انگشت",
+          "anagasahat",
+          "Finger"
+        ]
+      ]
+    },
+    {
+      "n": "Health",
+      "p": [
+        [
+          "دارو",
+          "darav",
+          "Medicine"
+        ],
+        [
+          "درد",
+          "darad",
+          "Pain"
+        ],
+        [
+          "تب",
+          "tab",
+          "Fever"
+        ],
+        [
+          "سرفه",
+          "sarafah",
+          "Cough"
+        ],
+        [
+          "سرماخوردگی",
+          "saramakahavaradagi",
+          "Cold"
+        ],
+        [
+          "دل‌درد",
+          "dal darad",
+          "Upset stomach"
+        ]
+      ]
+    },
+    {
+      "n": "Basic Emotions",
+      "p": [
+        [
+          "خوشحال",
+          "kahavasahahal",
+          "Happy"
+        ],
+        [
+          "غمگین",
+          "gahamagin",
+          "Sad"
+        ],
+        [
+          "ترس",
+          "taras",
+          "Fear"
+        ],
+        [
+          "خشم",
+          "kahasaham",
+          "Anger"
+        ],
+        [
+          "متعجب",
+          "matajab",
+          "Surprised"
+        ],
+        [
+          "کلافه",
+          "kalafah",
+          "Annoyed"
+        ]
+      ]
+    },
+    {
+      "n": "Personality",
+      "p": [
+        [
+          "باهوش",
+          "bahavasah",
+          "Intelligent"
+        ],
+        [
+          "مهربان",
+          "maharaban",
+          "Kind-hearted"
+        ],
+        [
+          "حریص",
+          "haris",
+          "Greedy"
+        ],
+        [
+          "شجاع",
+          "sahaja",
+          "Brave"
+        ],
+        [
+          "تنبل",
+          "tanabal",
+          "Lazy"
+        ],
+        [
+          "فروتن",
+          "faravatan",
+          "Humble"
+        ]
+      ]
+    },
+    {
+      "n": "Social Actions",
+      "p": [
+        [
+          "حرف زدن",
+          "haraf zadan",
+          "To talk"
+        ],
+        [
+          "گوش دادن",
+          "gavasah dadan",
+          "To listen"
+        ],
+        [
+          "دیدن",
+          "didan",
+          "To see"
+        ],
+        [
+          "فهمیدن",
+          "fahamidan",
+          "To understand"
+        ],
+        [
+          "فراموش کردن",
+          "faramavasah karadan",
+          "To forget"
+        ],
+        [
+          "به یاد آوردن",
+          "bah iad avaradan",
+          "To remember"
+        ]
+      ]
+    },
+    {
+      "n": "School Life",
+      "p": [
+        [
+          "درس خواندن",
+          "daras kahavanadan",
+          "To study"
+        ],
+        [
+          "نوشتن",
+          "navasahatan",
+          "To write"
+        ],
+        [
+          "کلاس",
+          "kalas",
+          "Class"
+        ],
+        [
+          "تعطیلات",
+          "tatilat",
+          "Holiday"
+        ],
+        [
+          "مشق",
+          "masahagah",
+          "Homework"
+        ],
+        [
+          "درس",
+          "daras",
+          "Lesson"
+        ]
+      ]
+    },
+    {
+      "n": "Office",
+      "p": [
+        [
+          "اداره",
+          "adarah",
+          "Office"
+        ],
+        [
+          "جلسه",
+          "jalasah",
+          "Meeting"
+        ],
+        [
+          "پروژه",
+          "paravazahah",
+          "Project"
+        ],
+        [
+          "مهلت نهایی",
+          "mahalat nahaii",
+          "Deadline"
+        ],
+        [
+          "رئیس",
+          "rayis",
+          "Boss"
+        ],
+        [
+          "همکار",
+          "hamakar",
+          "Colleague"
+        ]
+      ]
+    },
+    {
+      "n": "Technology",
+      "p": [
+        [
+          "رایانه",
+          "raianah",
+          "Computer"
+        ],
+        [
+          "اینترنت",
+          "ainataranat",
+          "Internet"
+        ],
+        [
+          "تارنما",
+          "taranama",
+          "Website"
+        ],
+        [
+          "ایمیل",
+          "aimil",
+          "Email"
+        ],
+        [
+          "گذرواژه",
+          "gazaravazahah",
+          "Password"
+        ],
+        [
+          "صفحه",
+          "safahah",
+          "Screen"
+        ]
+      ]
+    },
+    {
+      "n": "Communication",
+      "p": [
+        [
+          "نامه",
+          "namah",
+          "Letter"
+        ],
+        [
+          "خبر",
+          "kahabar",
+          "News"
+        ],
+        [
+          "پیام",
+          "piam",
+          "Message"
+        ],
+        [
+          "تماس تلفنی",
+          "tamas talafani",
+          "Phone call"
+        ],
+        [
+          "تماس تصویری",
+          "tamas tasaviri",
+          "Video call"
+        ],
+        [
+          "اطلاعیه",
+          "atalaih",
+          "Notice"
+        ]
+      ]
+    },
+    {
+      "n": "Skilled Professions",
+      "p": [
+        [
+          "پزشک",
+          "pazasahak",
+          "Doctor"
+        ],
+        [
+          "مهندس",
+          "mahanadas",
+          "Engineer"
+        ],
+        [
+          "وکیل",
+          "vakil",
+          "Lawyer"
+        ],
+        [
+          "پرستار",
+          "parasatar",
+          "Nurse"
+        ],
+        [
+          "هنرمند",
+          "hanaramanad",
+          "Artist"
+        ],
+        [
+          "نویسنده",
+          "navisanadah",
+          "Writer"
+        ]
+      ]
+    },
+    {
+      "n": "Government",
+      "p": [
+        [
+          "دولت",
+          "davalat",
+          "Government"
+        ],
+        [
+          "انتخابات",
+          "anatakahabat",
+          "Election"
+        ],
+        [
+          "رأی",
+          "rai",
+          "Vote"
+        ],
+        [
+          "رئیس‌جمهور",
+          "rayis jamahavar",
+          "President"
+        ],
+        [
+          "وزیر",
+          "vazir",
+          "Minister"
+        ],
+        [
+          "مجلس",
+          "majalas",
+          "Parliament"
+        ]
+      ]
+    },
+    {
+      "n": "Safety",
+      "p": [
+        [
+          "دزدی",
+          "dazadi",
+          "Theft"
+        ],
+        [
+          "تصادف",
+          "tasadaf",
+          "Accident"
+        ],
+        [
+          "وضعیت اضطراری",
+          "vazit azatarari",
+          "Emergency"
+        ],
+        [
+          "ایمنی",
+          "aimani",
+          "Safety"
+        ],
+        [
+          "نجات",
+          "najat",
+          "Rescue"
+        ],
+        [
+          "هوشیاری",
+          "havasahiari",
+          "Alertness"
+        ]
+      ]
+    },
+    {
+      "n": "Trade",
+      "p": [
+        [
+          "کسب‌وکار",
+          "kasab vakar",
+          "Business"
+        ],
+        [
+          "مغازه‌دار",
+          "magahazah dar",
+          "Shopkeeper"
+        ],
+        [
+          "خریدار",
+          "kaharidar",
+          "Buyer"
+        ],
+        [
+          "فروشنده",
+          "faravasahanadah",
+          "Seller"
+        ],
+        [
+          "قیمت",
+          "gahimat",
+          "Price"
+        ],
+        [
+          "توافق",
+          "tavafagah",
+          "Agreement"
+        ]
+      ]
+    },
+    {
+      "n": "Banking",
+      "p": [
+        [
+          "پول",
+          "paval",
+          "Money"
+        ],
+        [
+          "بانک",
+          "banak",
+          "Bank"
+        ],
+        [
+          "حساب",
+          "hasab",
+          "Account"
+        ],
+        [
+          "برداشت",
+          "baradasahat",
+          "Withdrawal"
+        ],
+        [
+          "سپرده",
+          "saparadah",
+          "Deposit"
+        ],
+        [
+          "حسابداری",
+          "hasabadari",
+          "Accounting"
+        ]
+      ]
+    },
+    {
+      "n": "Landforms",
+      "p": [
+        [
+          "جزیره",
+          "jazirah",
+          "Island"
+        ],
+        [
+          "آبشار",
+          "abasahar",
+          "Waterfall"
+        ],
+        [
+          "دریاچه",
+          "dariacahah",
+          "Lake"
+        ],
+        [
+          "فلات",
+          "falat",
+          "Plateau"
+        ],
+        [
+          "ساحل",
+          "sahal",
+          "Coast"
+        ],
+        [
+          "تنگه",
+          "tanagah",
+          "Strait"
+        ]
+      ]
+    },
+    {
+      "n": "Places",
+      "p": [
+        [
+          "هند",
+          "hanad",
+          "India"
+        ],
+        [
+          "بنگلادش",
+          "banagaladasah",
+          "Bangladesh"
+        ],
+        [
+          "دهلی",
+          "dahali",
+          "Dhaka"
+        ],
+        [
+          "کلکته",
+          "kalakatah",
+          "Kolkata"
+        ],
+        [
+          "لندن",
+          "lanadan",
+          "London"
+        ],
+        [
+          "نیویورک",
+          "nivivarak",
+          "New York"
+        ]
+      ]
+    },
+    {
+      "n": "Worship",
+      "p": [
+        [
+          "معبد",
+          "mabad",
+          "Temple"
+        ],
+        [
+          "مسجد",
+          "masajad",
+          "Mosque"
+        ],
+        [
+          "کلیسا",
+          "kalisa",
+          "Church"
+        ],
+        [
+          "نماز",
+          "namaz",
+          "Prayer"
+        ],
+        [
+          "دین",
+          "din",
+          "Religion"
+        ],
+        [
+          "عبادت",
+          "badat",
+          "Worship"
+        ]
+      ]
+    },
+    {
+      "n": "Festivals",
+      "p": [
+        [
+          "مراسم مذهبی",
+          "marasam mazahabi",
+          "Worship ceremony"
+        ],
+        [
+          "عید",
+          "id",
+          "Eid"
+        ],
+        [
+          "کریسمس",
+          "karisamas",
+          "Christmas"
+        ],
+        [
+          "سال نو",
+          "sal nav",
+          "New Year"
+        ],
+        [
+          "آتش‌بازی",
+          "atasah bazi",
+          "Fireworks"
+        ],
+        [
+          "مراسم",
+          "marasam",
+          "Ceremony"
+        ]
+      ]
+    },
+    {
+      "n": "Creativity",
+      "p": [
+        [
+          "تصویر",
+          "tasavir",
+          "Picture"
+        ],
+        [
+          "نقاشی کردن",
+          "nagahasahi karadan",
+          "To draw"
+        ],
+        [
+          "ترانه",
+          "taranah",
+          "Song"
+        ],
+        [
+          "نواختن ساز",
+          "navakahatan saz",
+          "To play instrument"
+        ],
+        [
+          "رقصیدن",
+          "ragahasidan",
+          "To dance"
+        ],
+        [
+          "خلق کردن",
+          "kahalagah karadan",
+          "To create"
+        ]
+      ]
+    },
+    {
+      "n": "Taste and Texture",
+      "p": [
+        [
+          "چسبناک",
+          "cahasabanak",
+          "Sticky"
+        ],
+        [
+          "ترش",
+          "tarasah",
+          "Sour"
+        ],
+        [
+          "شور",
+          "sahavar",
+          "Salty"
+        ],
+        [
+          "تند",
+          "tanad",
+          "Spicy"
+        ],
+        [
+          "نرم",
+          "naram",
+          "Soft"
+        ],
+        [
+          "سخت",
+          "sakahat",
+          "Hard"
+        ]
+      ]
+    },
+    {
+      "n": "Construction",
+      "p": [
+        [
+          "آجر",
+          "ajar",
+          "Brick"
+        ],
+        [
+          "سیمان",
+          "siman",
+          "Cement"
+        ],
+        [
+          "شن",
+          "sahan",
+          "Sand"
+        ],
+        [
+          "آهن",
+          "ahan",
+          "Iron"
+        ],
+        [
+          "چوب",
+          "cahavab",
+          "Wood"
+        ],
+        [
+          "رنگ",
+          "ranag",
+          "Paint"
+        ]
+      ]
+    },
+    {
+      "n": "Senses",
+      "p": [
+        [
+          "بو",
+          "bav",
+          "Smell"
+        ],
+        [
+          "مزه",
+          "mazah",
+          "Taste"
+        ],
+        [
+          "لمس",
+          "lamas",
+          "Touch"
+        ],
+        [
+          "صدا",
+          "sada",
+          "Sound"
+        ],
+        [
+          "بینایی",
+          "binaii",
+          "Sight"
+        ],
+        [
+          "شنوایی",
+          "sahanavaii",
+          "Hearing"
+        ]
+      ]
+    },
+    {
+      "n": "Travel",
+      "p": [
+        [
+          "بلیت",
+          "balit",
+          "Ticket"
+        ],
+        [
+          "گذرنامه",
+          "gazaranamah",
+          "Passport"
+        ],
+        [
+          "روادید",
+          "ravadid",
+          "Visa"
+        ],
+        [
+          "هتل",
+          "hatal",
+          "Hotel"
+        ],
+        [
+          "بار و بنه",
+          "bar v banah",
+          "Luggage"
+        ],
+        [
+          "سفر",
+          "safar",
+          "Journey"
+        ]
+      ]
+    },
+    {
+      "n": "Sports",
+      "p": [
+        [
+          "بازی",
+          "bazi",
+          "Game"
+        ],
+        [
+          "کریکت",
+          "karikat",
+          "Cricket"
+        ],
+        [
+          "فوتبال",
+          "favatabal",
+          "Football"
+        ],
+        [
+          "تیم",
+          "tim",
+          "Team"
+        ],
+        [
+          "رقابت",
+          "ragahabat",
+          "Competition"
+        ],
+        [
+          "قهرمان",
+          "gahaharaman",
+          "Champion"
+        ]
+      ]
+    },
+    {
+      "n": "Instruments",
+      "p": [
+        [
+          "تبلا",
+          "tabala",
+          "Tabla"
+        ],
+        [
+          "هارمونیه",
+          "haramavanih",
+          "Harmonium"
+        ],
+        [
+          "فلوت",
+          "falavat",
+          "Flute"
+        ],
+        [
+          "سیتار",
+          "sitar",
+          "Sitar"
+        ],
+        [
+          "طبل",
+          "tabal",
+          "Drum"
+        ],
+        [
+          "ویولن",
+          "vivalan",
+          "Violin"
+        ]
+      ]
+    },
+    {
+      "n": "Agriculture",
+      "p": [
+        [
+          "کشت",
+          "kasahat",
+          "Cultivation"
+        ],
+        [
+          "محصول",
+          "mahasaval",
+          "Crop"
+        ],
+        [
+          "زمین",
+          "zamin",
+          "Land"
+        ],
+        [
+          "آبیاری",
+          "abiari",
+          "Irrigation"
+        ],
+        [
+          "کشاورزی",
+          "kasahavarazi",
+          "Agriculture"
+        ],
+        [
+          "برداشت محصول",
+          "baradasahat mahasaval",
+          "Harvest"
+        ]
+      ]
+    },
+    {
+      "n": "Measurements",
+      "p": [
+        [
+          "طول",
+          "taval",
+          "Length"
+        ],
+        [
+          "عرض",
+          "raz",
+          "Width"
+        ],
+        [
+          "ارتفاع",
+          "aratafa",
+          "Height"
+        ],
+        [
+          "وزن",
+          "vazan",
+          "Weight"
+        ],
+        [
+          "حجم",
+          "hajam",
+          "Volume"
+        ],
+        [
+          "دما",
+          "dama",
+          "Temperature"
+        ]
+      ]
+    },
+    {
+      "n": "Food Prep",
+      "p": [
+        [
+          "مخلوط کردن",
+          "makahalavat karadan",
+          "To mix"
+        ],
+        [
+          "بریدن",
+          "baridan",
+          "To cut"
+        ],
+        [
+          "له کردن",
+          "lah karadan",
+          "To mash"
+        ],
+        [
+          "صاف کردن",
+          "saf karadan",
+          "To strain"
+        ],
+        [
+          "جا افتادن",
+          "ja afatadan",
+          "To set"
+        ],
+        [
+          "گرم کردن",
+          "garam karadan",
+          "To heat"
+        ]
+      ]
+    },
+    {
+      "n": "Social Issues",
+      "p": [
+        [
+          "فقر",
+          "fagahar",
+          "Poverty"
+        ],
+        [
+          "بیکاری",
+          "bikari",
+          "Unemployment"
+        ],
+        [
+          "آموزش",
+          "amavazasah",
+          "Education"
+        ],
+        [
+          "سلامت",
+          "salamat",
+          "Health"
+        ],
+        [
+          "محیط زیست",
+          "mahit zisat",
+          "Environment"
+        ],
+        [
+          "آلودگی",
+          "alavadagi",
+          "Pollution"
+        ]
+      ]
+    },
+    {
+      "n": "Fitness",
+      "p": [
+        [
+          "ورزش",
+          "varazasah",
+          "Exercise"
+        ],
+        [
+          "دویدن",
+          "davidan",
+          "Running"
+        ],
+        [
+          "شنا",
+          "sahana",
+          "Swimming"
+        ],
+        [
+          "باشگاه ورزشی",
+          "basahagah varazasahi",
+          "Gym"
+        ],
+        [
+          "یوگا",
+          "ivaga",
+          "Yoga"
+        ],
+        [
+          "پرورش اندام",
+          "paravarasah anadam",
+          "Bodybuilding"
+        ]
+      ]
+    },
+    {
+      "n": "Maritime",
+      "p": [
+        [
+          "کشتی",
+          "kasahati",
+          "Ship"
+        ],
+        [
+          "ملوان",
+          "malavan",
+          "Sailor"
+        ],
+        [
+          "بندر",
+          "banadar",
+          "Port"
+        ],
+        [
+          "لنگر",
+          "lanagar",
+          "Anchor"
+        ],
+        [
+          "جزر و مد",
+          "jazar v mad",
+          "Tide"
+        ],
+        [
+          "فانوس دریایی",
+          "fanavas dariaii",
+          "Lighthouse"
+        ]
+      ]
+    },
+    {
+      "n": "Cinema",
+      "p": [
+        [
+          "سینما",
+          "sinama",
+          "Cinema"
+        ],
+        [
+          "فیلم",
+          "filam",
+          "Film"
+        ],
+        [
+          "بازیگر مرد",
+          "bazigar marad",
+          "Actor"
+        ],
+        [
+          "بازیگر زن",
+          "bazigar zan",
+          "Actress"
+        ],
+        [
+          "کارگردان",
+          "karagaradan",
+          "Director"
+        ],
+        [
+          "فیلم‌نامه",
+          "filam namah",
+          "Screenplay"
+        ]
+      ]
+    },
+    {
+      "n": "Science",
+      "p": [
+        [
+          "آزمایشگاه",
+          "azamaisahagah",
+          "Laboratory"
+        ],
+        [
+          "اتم",
+          "atam",
+          "Atom"
+        ],
+        [
+          "مولکول",
+          "mavalakaval",
+          "Molecule"
+        ],
+        [
+          "انرژی",
+          "anarazahi",
+          "Energy"
+        ],
+        [
+          "تابش",
+          "tabasah",
+          "Radiation"
+        ],
+        [
+          "آزمایش",
+          "azamaisah",
+          "Experiment"
+        ]
+      ]
+    },
+    {
+      "n": "Politics",
+      "p": [
+        [
+          "دموکراسی",
+          "damavakarasi",
+          "Democracy"
+        ],
+        [
+          "دیکتاتوری",
+          "dikatatavari",
+          "Dictatorship"
+        ],
+        [
+          "انقلاب",
+          "anagahalab",
+          "Revolution"
+        ],
+        [
+          "اصلاح",
+          "asalah",
+          "Reform"
+        ],
+        [
+          "مقاومت",
+          "magahavamat",
+          "Resistance"
+        ],
+        [
+          "جنبش",
+          "janabasah",
+          "Movement"
+        ]
+      ]
+    },
+    {
+      "n": "Economics",
+      "p": [
+        [
+          "تولید",
+          "tavalid",
+          "Production"
+        ],
+        [
+          "مصرف",
+          "masaraf",
+          "Consumption"
+        ],
+        [
+          "بازاریابی",
+          "bazariabi",
+          "Marketing"
+        ],
+        [
+          "صادرات",
+          "sadarat",
+          "Export"
+        ],
+        [
+          "واردات",
+          "varadat",
+          "Import"
+        ],
+        [
+          "تورم",
+          "tavaram",
+          "Inflation"
+        ]
+      ]
+    },
+    {
+      "n": "Environment",
+      "p": [
+        [
+          "اقلیم",
+          "agahalim",
+          "Climate"
+        ],
+        [
+          "جنگل‌زدایی",
+          "janagal zadaii",
+          "Deforestation"
+        ],
+        [
+          "تنوع زیستی",
+          "tanav zisati",
+          "Biodiversity"
+        ],
+        [
+          "بوم‌سازگان",
+          "bavam sazagan",
+          "Ecosystem"
+        ],
+        [
+          "پایدار",
+          "paidar",
+          "Sustainable"
+        ],
+        [
+          "جنگل‌کاری",
+          "janagal kari",
+          "Afforestation"
+        ]
+      ]
+    },
+    {
+      "n": "History",
+      "p": [
+        [
+          "باستانی",
+          "basatani",
+          "Ancient"
+        ],
+        [
+          "باستان‌شناسی",
+          "basatan sahanasi",
+          "Archaeology"
+        ],
+        [
+          "تمدن",
+          "tamadan",
+          "Civilization"
+        ],
+        [
+          "سلسله",
+          "salasalah",
+          "Dynasty"
+        ],
+        [
+          "مبارزه استقلال",
+          "mabarazah asatagahalal",
+          "Independence struggle"
+        ],
+        [
+          "یادمان",
+          "iadaman",
+          "Monument"
+        ]
+      ]
+    },
+    {
+      "n": "Culture",
+      "p": [
+        [
+          "میراث",
+          "miras",
+          "Heritage"
+        ],
+        [
+          "رسم",
+          "rasam",
+          "Custom"
+        ],
+        [
+          "سنت",
+          "sanat",
+          "Tradition"
+        ],
+        [
+          "فرهنگ عامه",
+          "farahanag amah",
+          "Folk culture"
+        ],
+        [
+          "آیین",
+          "aiin",
+          "Ritual"
+        ],
+        [
+          "هماهنگی",
+          "hamahanagi",
+          "Harmony / unison"
+        ]
+      ]
+    },
+    {
+      "n": "Linguistics",
+      "p": [
+        [
+          "دستور زبان",
+          "dasatavar zaban",
+          "Grammar"
+        ],
+        [
+          "جمله",
+          "jamalah",
+          "Sentence"
+        ],
+        [
+          "حرف",
+          "haraf",
+          "Letter / character"
+        ],
+        [
+          "معنی",
+          "mani",
+          "Meaning"
+        ],
+        [
+          "تلفظ",
+          "talafaz",
+          "Pronunciation"
+        ],
+        [
+          "زبان",
+          "zaban",
+          "Language"
+        ]
+      ]
+    },
+    {
+      "n": "In-Laws",
+      "p": [
+        [
+          "پدرشوهر",
+          "padarasahavahar",
+          "Father-in-law"
+        ],
+        [
+          "مادرشوهر",
+          "madarasahavahar",
+          "Mother-in-law"
+        ],
+        [
+          "برادرشوهر کوچک‌تر",
+          "baradarasahavahar kavacahak tar",
+          "Husband's younger brother"
+        ],
+        [
+          "خواهرشوهر",
+          "kahavaharasahavahar",
+          "Husband's sister"
+        ],
+        [
+          "عمو",
+          "mav",
+          "Father's elder brother / paternal uncle"
+        ],
+        [
+          "عروس",
+          "ravas",
+          "Daughter-in-law"
+        ]
+      ]
+    },
+    {
+      "n": "Internal Organs",
+      "p": [
+        [
+          "کبد",
+          "kabad",
+          "Liver"
+        ],
+        [
+          "کلیه",
+          "kalih",
+          "Kidney"
+        ],
+        [
+          "ماهیچه",
+          "mahicahah",
+          "Muscle"
+        ],
+        [
+          "مفصل",
+          "mafasal",
+          "Joint"
+        ],
+        [
+          "بیماری",
+          "bimari",
+          "Disease"
+        ],
+        [
+          "درمان",
+          "daraman",
+          "Remedy"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Cooking",
+      "p": [
+        [
+          "ادویه مخلوط",
+          "adavih makahalavat",
+          "Spice mix"
+        ],
+        [
+          "خورش سبزیجات",
+          "kahavarasah sabazijat",
+          "Curry vegetables"
+        ],
+        [
+          "خورش آبکی",
+          "kahavarasah abaki",
+          "Watery curry"
+        ],
+        [
+          "برشته",
+          "barasahatah",
+          "Roasted / browned"
+        ],
+        [
+          "آب‌پز",
+          "ab paz",
+          "Boiled"
+        ],
+        [
+          "چاشنی",
+          "cahasahani",
+          "Chutney"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Dress",
+      "p": [
+        [
+          "ساری",
+          "sari",
+          "Sari"
+        ],
+        [
+          "دوتی سنتی",
+          "davati sanati",
+          "Traditional dhoti"
+        ],
+        [
+          "زیرپوش",
+          "zirapavasah",
+          "Undershirt / vest"
+        ],
+        [
+          "بالاپوش",
+          "balapavasah",
+          "Upper garment"
+        ],
+        [
+          "روسری",
+          "ravasari",
+          "Scarf / veil"
+        ],
+        [
+          "لنگی",
+          "lanagi",
+          "Lungi"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Crafts",
+      "p": [
+        [
+          "سفالگری",
+          "safalagari",
+          "Pottery"
+        ],
+        [
+          "بافندگی دستی",
+          "bafanadagi dasati",
+          "Handloom"
+        ],
+        [
+          "بافتن",
+          "bafatan",
+          "Weaving"
+        ],
+        [
+          "بافت جامدانی",
+          "bafat jamadani",
+          "Jamdani weaving"
+        ],
+        [
+          "گلدوزی ناکشی",
+          "galadavazi nakasahi",
+          "Nakshi embroidery"
+        ],
+        [
+          "موسلین",
+          "mavasalin",
+          "Muslin"
+        ]
+      ]
+    },
+    {
+      "n": "Severe Weather",
+      "p": [
+        [
+          "آذرخش",
+          "azarakahasah",
+          "Lightning"
+        ],
+        [
+          "توفند",
+          "tavafanad",
+          "Cyclone"
+        ],
+        [
+          "مه",
+          "mah",
+          "Fog / mist"
+        ],
+        [
+          "بارش برف",
+          "barasah baraf",
+          "Snowfall"
+        ],
+        [
+          "زمین‌لرزه",
+          "zamin larazah",
+          "Earthquake"
+        ],
+        [
+          "سیل",
+          "sil",
+          "Flood"
+        ]
+      ]
+    },
+    {
+      "n": "Wildlife",
+      "p": [
+        [
+          "شغال",
+          "sahagahal",
+          "Jackal"
+        ],
+        [
+          "تمساح",
+          "tamasah",
+          "Crocodile"
+        ],
+        [
+          "گوزن",
+          "gavazan",
+          "Deer"
+        ],
+        [
+          "میمون",
+          "mimavan",
+          "Monkey"
+        ],
+        [
+          "کبرا",
+          "kabara",
+          "Cobra"
+        ],
+        [
+          "راسوی هندی",
+          "rasavi hanadi",
+          "Mongoose"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Geography",
+      "p": [
+        [
+          "بیابان",
+          "biaban",
+          "Desert"
+        ],
+        [
+          "جزیره رودخانه‌ای",
+          "jazirah ravadakahanah ai",
+          "Riverine island"
+        ],
+        [
+          "کانال",
+          "kanal",
+          "Canal"
+        ],
+        [
+          "تالاب",
+          "talab",
+          "Wetland / lake"
+        ],
+        [
+          "مخزن آب",
+          "makahazan ab",
+          "Reservoir"
+        ],
+        [
+          "دره",
+          "darah",
+          "Valley"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Jobs",
+      "p": [
+        [
+          "صنعتگر",
+          "sanatagar",
+          "Artisan"
+        ],
+        [
+          "بنا",
+          "bana",
+          "Mason"
+        ],
+        [
+          "ماهیگیر",
+          "mahigir",
+          "Fisherman"
+        ],
+        [
+          "کشاورز",
+          "kasahavaraz",
+          "Farmer"
+        ],
+        [
+          "بازرگان",
+          "bazaragan",
+          "Merchant"
+        ],
+        [
+          "معمار",
+          "mamar",
+          "Architect"
+        ]
+      ]
+    },
+    {
+      "n": "Commerce",
+      "p": [
+        [
+          "سود",
+          "savad",
+          "Profit"
+        ],
+        [
+          "زیان",
+          "zian",
+          "Loss"
+        ],
+        [
+          "معامله",
+          "mamalah",
+          "Transaction"
+        ],
+        [
+          "سرمایه‌گذاری",
+          "saramaih gazari",
+          "Investment"
+        ],
+        [
+          "بدهی",
+          "badahi",
+          "Debt / loan"
+        ],
+        [
+          "پس‌انداز",
+          "pas anadaz",
+          "Savings"
+        ]
+      ]
+    },
+    {
+      "n": "Social Relations",
+      "p": [
+        [
+          "احترام",
+          "ahataram",
+          "Respect"
+        ],
+        [
+          "بی‌احترامی",
+          "bi ahatarami",
+          "Disrespect"
+        ],
+        [
+          "اعتماد",
+          "atamad",
+          "Trust"
+        ],
+        [
+          "همدلی",
+          "hamadali",
+          "Empathy"
+        ],
+        [
+          "حسادت",
+          "hasadat",
+          "Jealousy"
+        ],
+        [
+          "تکبر",
+          "takabar",
+          "Arrogance"
+        ]
+      ]
+    },
+    {
+      "n": "Justice",
+      "p": [
+        [
+          "حکم",
+          "hakam",
+          "Judgment"
+        ],
+        [
+          "دادگاه",
+          "dadagah",
+          "Court"
+        ],
+        [
+          "قانون",
+          "gahanavan",
+          "Law"
+        ],
+        [
+          "شاهد",
+          "sahahad",
+          "Witness"
+        ],
+        [
+          "زندانی",
+          "zanadani",
+          "Prisoner"
+        ],
+        [
+          "مجازات",
+          "majazat",
+          "Punishment"
+        ]
+      ]
+    },
+    {
+      "n": "Seasons",
+      "p": [
+        [
+          "بهار",
+          "bahar",
+          "Spring"
+        ],
+        [
+          "تابستان",
+          "tabasatan",
+          "Summer"
+        ],
+        [
+          "فصل باران‌های موسمی",
+          "fasal baran hai mavasami",
+          "Monsoon"
+        ],
+        [
+          "پاییز",
+          "paiiz",
+          "Autumn"
+        ],
+        [
+          "پیش‌زمستان",
+          "pisah zamasatan",
+          "Pre-winter"
+        ],
+        [
+          "زمستان",
+          "zamasatan",
+          "Winter"
+        ]
+      ]
+    },
+    {
+      "n": "Deep Emotions",
+      "p": [
+        [
+          "شادی",
+          "sahadi",
+          "Joy"
+        ],
+        [
+          "اندوه",
+          "anadavah",
+          "Melancholy"
+        ],
+        [
+          "اضطراب",
+          "azatarab",
+          "Anxiety"
+        ],
+        [
+          "وحشت",
+          "vahasahat",
+          "Terror / panic"
+        ],
+        [
+          "پشیمانی",
+          "pasahimani",
+          "Regret"
+        ],
+        [
+          "غرور جریحه‌دار",
+          "gaharavar jarihah dar",
+          "Offended pride"
+        ]
+      ]
+    },
+    {
+      "n": "Core Values",
+      "p": [
+        [
+          "آزادی",
+          "azadi",
+          "Freedom"
+        ],
+        [
+          "حقیقت",
+          "hagahigahat",
+          "Truth"
+        ],
+        [
+          "دروغ",
+          "daravagah",
+          "Falsehood"
+        ],
+        [
+          "عدالت",
+          "dalat",
+          "Justice"
+        ],
+        [
+          "بی‌عدالتی",
+          "bi dalati",
+          "Injustice"
+        ],
+        [
+          "وظیفه",
+          "vazifah",
+          "Duty"
+        ]
+      ]
+    },
+    {
+      "n": "Literary Nature",
+      "p": [
+        [
+          "طبیعت",
+          "tabit",
+          "Nature"
+        ],
+        [
+          "جنگل",
+          "janagal",
+          "Forest / woodland"
+        ],
+        [
+          "افق",
+          "afagah",
+          "Horizon"
+        ],
+        [
+          "شب",
+          "sahab",
+          "Night (literary)"
+        ],
+        [
+          "گرگ‌ومیش",
+          "garag vamisah",
+          "Dusk / evening"
+        ],
+        [
+          "سپیده‌دم",
+          "sapidah dam",
+          "Early morning"
+        ]
+      ]
+    },
+    {
+      "n": "Literature Forms",
+      "p": [
+        [
+          "شعر",
+          "sahar",
+          "Poetry"
+        ],
+        [
+          "رمان",
+          "raman",
+          "Novel"
+        ],
+        [
+          "نمایش",
+          "namaisah",
+          "Drama / play"
+        ],
+        [
+          "مقاله",
+          "magahalah",
+          "Essay"
+        ],
+        [
+          "نثر",
+          "nasar",
+          "Prose"
+        ],
+        [
+          "بیت",
+          "bit",
+          "Verse"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Register",
+      "p": [
+        [
+          "حضور",
+          "hazavar",
+          "Presence"
+        ],
+        [
+          "غیاب",
+          "gahiab",
+          "Absence"
+        ],
+        [
+          "موافقت",
+          "mavafagahat",
+          "Consent"
+        ],
+        [
+          "مخالفت",
+          "makahalafat",
+          "Dissent"
+        ],
+        [
+          "احضاریه",
+          "ahazarih",
+          "Summons / call"
+        ],
+        [
+          "رد",
+          "rad",
+          "Rejection"
+        ]
+      ]
+    },
+    {
+      "n": "Journalism",
+      "p": [
+        [
+          "خبر",
+          "kahabar",
+          "News"
+        ],
+        [
+          "سردبیر",
+          "saradabir",
+          "Editor"
+        ],
+        [
+          "گزارش",
+          "gazarasah",
+          "Report"
+        ],
+        [
+          "بیانیه",
+          "bianih",
+          "Statement"
+        ],
+        [
+          "تفسیر",
+          "tafasir",
+          "Commentary"
+        ],
+        [
+          "مصاحبه",
+          "masahabah",
+          "Interview"
+        ]
+      ]
+    },
+    {
+      "n": "Academic",
+      "p": [
+        [
+          "پژوهش",
+          "pazahavahasah",
+          "Research"
+        ],
+        [
+          "نظریه",
+          "nazarih",
+          "Theory"
+        ],
+        [
+          "مدرک",
+          "madarak",
+          "Evidence / proof"
+        ],
+        [
+          "مشاهده",
+          "masahahadah",
+          "Observation"
+        ],
+        [
+          "تحلیل",
+          "tahalil",
+          "Analysis"
+        ],
+        [
+          "ترکیب",
+          "tarakib",
+          "Synthesis"
+        ]
+      ]
+    },
+    {
+      "n": "Poetic Words",
+      "p": [
+        [
+          "آسمان",
+          "asaman",
+          "Sky (poetic)"
+        ],
+        [
+          "تاریکی",
+          "tariki",
+          "Darkness"
+        ],
+        [
+          "پرتو نور",
+          "paratav navar",
+          "Ray of light"
+        ],
+        [
+          "ماه",
+          "mah",
+          "Moon (poetic)"
+        ],
+        [
+          "سپیده",
+          "sapidah",
+          "Dawn / reddish"
+        ],
+        [
+          "روشنایی",
+          "ravasahanaii",
+          "Light"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Connectors",
+      "p": [
+        [
+          "بنابراین",
+          "banabarain",
+          "Therefore"
+        ],
+        [
+          "بر این اساس",
+          "bar ain asas",
+          "Accordingly"
+        ],
+        [
+          "نظام‌مند",
+          "nazam manad",
+          "Systematic"
+        ],
+        [
+          "ضروری",
+          "zaravari",
+          "Indispensable"
+        ],
+        [
+          "فعلاً",
+          "fala",
+          "For now / temporarily"
+        ],
+        [
+          "فوراً",
+          "favara",
+          "Immediately"
+        ]
+      ]
+    },
+    {
+      "n": "Sophisticated Adj.",
+      "p": [
+        [
+          "بی‌وقفه",
+          "bi vagahafah",
+          "Uninterrupted"
+        ],
+        [
+          "بی‌کران",
+          "bi karan",
+          "Limitless / boundless"
+        ],
+        [
+          "نامرئی",
+          "namarayi",
+          "Invisible"
+        ],
+        [
+          "بی‌نهایت",
+          "bi nahait",
+          "Infinite"
+        ],
+        [
+          "اصیل",
+          "asil",
+          "Natural / genuine"
+        ],
+        [
+          "بی‌مانع",
+          "bi man",
+          "Unhindered"
+        ]
+      ]
+    },
+    {
+      "n": "Philosophy",
+      "p": [
+        [
+          "وجود",
+          "vajavad",
+          "Existence"
+        ],
+        [
+          "آگاهی",
+          "agahi",
+          "Consciousness"
+        ],
+        [
+          "دانش",
+          "danasah",
+          "Knowledge"
+        ],
+        [
+          "نادانی",
+          "nadani",
+          "Ignorance"
+        ],
+        [
+          "رهایی",
+          "rahaii",
+          "Liberation"
+        ],
+        [
+          "اسارت",
+          "asarat",
+          "Bondage"
+        ]
+      ]
+    },
+    {
+      "n": "Time Concepts",
+      "p": [
+        [
+          "لحظه",
+          "lahazah",
+          "Moment"
+        ],
+        [
+          "یک چشم برهم‌زدن",
+          "ik cahasaham baraham zadan",
+          "Blink of an eye"
+        ],
+        [
+          "دوره",
+          "davarah",
+          "Era / epoch"
+        ],
+        [
+          "گذشته",
+          "gazasahatah",
+          "Past"
+        ],
+        [
+          "ابدیت",
+          "abadit",
+          "Eternity"
+        ],
+        [
+          "گذرا",
+          "gazara",
+          "Momentary / fleeting"
+        ]
+      ]
+    },
+    {
+      "n": "Mathematics",
+      "p": [
+        [
+          "جمع",
+          "jam",
+          "Addition"
+        ],
+        [
+          "تفریق",
+          "tafarigah",
+          "Subtraction"
+        ],
+        [
+          "ضرب",
+          "zarab",
+          "Multiplication"
+        ],
+        [
+          "تقسیم",
+          "tagahasim",
+          "Division"
+        ],
+        [
+          "معادله",
+          "madalah",
+          "Equation"
+        ],
+        [
+          "هندسه",
+          "hanadasah",
+          "Geometry"
+        ]
+      ]
+    },
+    {
+      "n": "Music and Arts",
+      "p": [
+        [
+          "نغمه",
+          "nagahamah",
+          "Melody / note"
+        ],
+        [
+          "ریتم",
+          "ritam",
+          "Rhythm / beat"
+        ],
+        [
+          "اجرای سازی",
+          "ajarai sazi",
+          "Instrumental performance"
+        ],
+        [
+          "موسیقی",
+          "mavasigahi",
+          "Music"
+        ],
+        [
+          "رقص",
+          "ragahas",
+          "Dance"
+        ],
+        [
+          "دکلمه",
+          "dakalamah",
+          "Recitation"
+        ]
+      ]
+    },
+    {
+      "n": "Descriptive Compounds",
+      "p": [
+        [
+          "چهره خندان",
+          "cahaharah kahanadan",
+          "Smiling face"
+        ],
+        [
+          "اشک‌آلود",
+          "asahak alavad",
+          "Tearful"
+        ],
+        [
+          "دلپذیر",
+          "dalapazir",
+          "Pleasant / scenic"
+        ],
+        [
+          "دست‌نیافتنی",
+          "dasat niafatani",
+          "Inaccessible"
+        ],
+        [
+          "در دسترس",
+          "dar dasataras",
+          "Easily available"
+        ],
+        [
+          "کمیاب",
+          "kamiab",
+          "Rare / scarce"
+        ]
+      ]
+    },
+    {
+      "n": "Negative Prefixes",
+      "p": [
+        [
+          "غیرمجاز",
+          "gahiramajaz",
+          "Unauthorized"
+        ],
+        [
+          "غیرضروری",
+          "gahirazaravari",
+          "Unnecessary"
+        ],
+        [
+          "نادرستکار",
+          "nadarasatakar",
+          "Dishonest"
+        ],
+        [
+          "ناسپاس",
+          "nasapas",
+          "Ungrateful"
+        ],
+        [
+          "غیرواقعی",
+          "gahiravagahi",
+          "Unreal"
+        ],
+        [
+          "تسلیم‌ناپذیر",
+          "tasalim napazir",
+          "Unyielding"
+        ]
+      ]
+    },
+    {
+      "n": "Rise and Fall",
+      "p": [
+        [
+          "شکست",
+          "sahakasat",
+          "Defeat / downfall"
+        ],
+        [
+          "اوج‌گیری",
+          "avaj giri",
+          "Ascension / rise"
+        ],
+        [
+          "افول",
+          "afaval",
+          "Fall / decline"
+        ],
+        [
+          "احیا",
+          "ahia",
+          "Revival"
+        ],
+        [
+          "تباهی",
+          "tabahi",
+          "Degeneration"
+        ],
+        [
+          "پیشرفت",
+          "pisaharafat",
+          "Progress / improvement"
+        ]
+      ]
+    },
+    {
+      "n": "Breakfast",
+      "p": [
+        [
+          "صبحانه",
+          "sabahanah",
+          "Breakfast"
+        ],
+        [
+          "نان تخت",
+          "nan takahat",
+          "Flatbread"
+        ],
+        [
+          "برنجک",
+          "baranajak",
+          "Puffed rice"
+        ],
+        [
+          "کره",
+          "karah",
+          "Butter"
+        ],
+        [
+          "عسل",
+          "sal",
+          "Honey"
+        ],
+        [
+          "مربا",
+          "maraba",
+          "Jam"
+        ]
+      ]
+    },
+    {
+      "n": "Desserts",
+      "p": [
+        [
+          "شیربرنج",
+          "sahirabaranaj",
+          "Rice pudding"
+        ],
+        [
+          "رَس‌گُلا",
+          "rs gla",
+          "Rasgulla"
+        ],
+        [
+          "سَندِش",
+          "snadsah",
+          "Sandesh"
+        ],
+        [
+          "کیک برنجی",
+          "kik baranaji",
+          "Rice cake"
+        ],
+        [
+          "فرنی",
+          "farani",
+          "Kheer"
+        ],
+        [
+          "بستنی",
+          "basatani",
+          "Ice cream"
+        ]
+      ]
+    },
+    {
+      "n": "Seafood",
+      "p": [
+        [
+          "ماهی هیلشا",
+          "mahi hilasaha",
+          "Hilsa"
+        ],
+        [
+          "میگو",
+          "migav",
+          "Prawn"
+        ],
+        [
+          "خرچنگ",
+          "kaharacahanag",
+          "Crab"
+        ],
+        [
+          "صدف خوراکی",
+          "sadaf kahavaraki",
+          "Oyster"
+        ],
+        [
+          "ماهی تن",
+          "mahi tan",
+          "Tuna"
+        ],
+        [
+          "ماهی خشک",
+          "mahi kahasahak",
+          "Dried fish"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Actions",
+      "p": [
+        [
+          "شستن",
+          "sahasatan",
+          "To wash"
+        ],
+        [
+          "خیساندن",
+          "kahisanadan",
+          "To soak"
+        ],
+        [
+          "جوشاندن",
+          "javasahanadan",
+          "To boil"
+        ],
+        [
+          "کباب کردن",
+          "kabab karadan",
+          "To roast"
+        ],
+        [
+          "سرو کردن",
+          "sarav karadan",
+          "Serving"
+        ],
+        [
+          "چشیدن",
+          "cahasahidan",
+          "To taste"
+        ]
+      ]
+    },
+    {
+      "n": "Bathroom",
+      "p": [
+        [
+          "صابون",
+          "sabavan",
+          "Soap"
+        ],
+        [
+          "حوله",
+          "havalah",
+          "Towel"
+        ],
+        [
+          "برس",
+          "baras",
+          "Brush"
+        ],
+        [
+          "مسواک زدن",
+          "masavak zadan",
+          "To brush teeth"
+        ],
+        [
+          "روشویی",
+          "ravasahavii",
+          "Washbasin"
+        ],
+        [
+          "دوش",
+          "davasah",
+          "Shower"
+        ]
+      ]
+    },
+    {
+      "n": "Bedroom",
+      "p": [
+        [
+          "ملحفه",
+          "malahafah",
+          "Bedsheet"
+        ],
+        [
+          "پشه‌بند",
+          "pasahah banad",
+          "Mosquito net"
+        ],
+        [
+          "رخت‌آویز",
+          "rakahat aviz",
+          "Clothes rack"
+        ],
+        [
+          "توالت فرنگی",
+          "tavalat faranagi",
+          "Commode / toilet"
+        ],
+        [
+          "خوابیدن",
+          "kahavabidan",
+          "Sleep"
+        ],
+        [
+          "رؤیا",
+          "ravia",
+          "Dream"
+        ]
+      ]
+    },
+    {
+      "n": "Tools",
+      "p": [
+        [
+          "چکش",
+          "cahakasah",
+          "Hammer"
+        ],
+        [
+          "پیچ",
+          "picah",
+          "Screw"
+        ],
+        [
+          "اره",
+          "arah",
+          "Saw"
+        ],
+        [
+          "میخ",
+          "mikah",
+          "Nail"
+        ],
+        [
+          "آچار",
+          "acahar",
+          "Wrench"
+        ],
+        [
+          "طناب",
+          "tanab",
+          "Rope"
+        ]
+      ]
+    },
+    {
+      "n": "Repairs",
+      "p": [
+        [
+          "تعمیر",
+          "tamir",
+          "Repair"
+        ],
+        [
+          "خراب",
+          "kaharab",
+          "Broken"
+        ],
+        [
+          "وصل کردن",
+          "vasal karadan",
+          "To join"
+        ],
+        [
+          "نشت",
+          "nasahat",
+          "Leak"
+        ],
+        [
+          "تمیز",
+          "tamiz",
+          "Clean"
+        ],
+        [
+          "جایگزین کردن",
+          "jaigazin karadan",
+          "Replace"
+        ]
+      ]
+    },
+    {
+      "n": "Road Travel",
+      "p": [
+        [
+          "ایستگاه اتوبوس",
+          "aisatagah atavabavas",
+          "Bus stop"
+        ],
+        [
+          "مقصد",
+          "magahasad",
+          "Destination"
+        ],
+        [
+          "راننده",
+          "rananadah",
+          "Driver"
+        ],
+        [
+          "مسافر",
+          "masafar",
+          "Passenger"
+        ],
+        [
+          "پل",
+          "pal",
+          "Bridge"
+        ],
+        [
+          "پیچ",
+          "picah",
+          "Turn"
+        ]
+      ]
+    },
+    {
+      "n": "Air Travel",
+      "p": [
+        [
+          "فرودگاه",
+          "faravadagah",
+          "Airport"
+        ],
+        [
+          "پرواز",
+          "paravaz",
+          "Flight"
+        ],
+        [
+          "خلبان",
+          "kahalaban",
+          "Pilot"
+        ],
+        [
+          "صندلی",
+          "sanadali",
+          "Seat"
+        ],
+        [
+          "سوار شدن",
+          "savar sahadan",
+          "Boarding"
+        ],
+        [
+          "چمدان",
+          "cahamadan",
+          "Suitcase"
+        ]
+      ]
+    },
+    {
+      "n": "Train Travel",
+      "p": [
+        [
+          "قطار",
+          "gahatar",
+          "Train"
+        ],
+        [
+          "ایستگاه",
+          "aisatagah",
+          "Station"
+        ],
+        [
+          "دفتر فروش بلیت",
+          "dafatar faravasah balit",
+          "Ticket office"
+        ],
+        [
+          "خط",
+          "kahat",
+          "Line"
+        ],
+        [
+          "واگن",
+          "vagan",
+          "Carriage"
+        ],
+        [
+          "علامت",
+          "lamat",
+          "Signal"
+        ]
+      ]
+    },
+    {
+      "n": "School Subjects",
+      "p": [
+        [
+          "بنگالی",
+          "banagali",
+          "Bengali"
+        ],
+        [
+          "انگلیسی",
+          "anagalisi",
+          "English"
+        ],
+        [
+          "تاریخ",
+          "tarikah",
+          "History"
+        ],
+        [
+          "جغرافیا",
+          "jagaharafia",
+          "Geography"
+        ],
+        [
+          "علوم",
+          "lavam",
+          "Science"
+        ],
+        [
+          "ریاضی",
+          "riazi",
+          "Mathematics"
+        ]
+      ]
+    },
+    {
+      "n": "Classroom",
+      "p": [
+        [
+          "معلم",
+          "malam",
+          "Teacher"
+        ],
+        [
+          "دانش‌آموز",
+          "danasah amavaz",
+          "Student"
+        ],
+        [
+          "تخته سیاه",
+          "takahatah siah",
+          "Blackboard"
+        ],
+        [
+          "دفتر",
+          "dafatar",
+          "Notebook"
+        ],
+        [
+          "قفسه کتاب",
+          "gahafasah katab",
+          "Bookshelf"
+        ],
+        [
+          "آزمون",
+          "azamavan",
+          "Exam"
+        ]
+      ]
+    },
+    {
+      "n": "University",
+      "p": [
+        [
+          "دانشگاه",
+          "danasahagah",
+          "University"
+        ],
+        [
+          "استاد",
+          "asatad",
+          "Professor"
+        ],
+        [
+          "مدرک",
+          "madarak",
+          "Degree"
+        ],
+        [
+          "گروه آموزشی",
+          "garavah amavazasahi",
+          "Department"
+        ],
+        [
+          "کتابخانه",
+          "katabakahanah",
+          "Library"
+        ],
+        [
+          "همایش",
+          "hamaisah",
+          "Seminar"
+        ]
+      ]
+    },
+    {
+      "n": "Workplace",
+      "p": [
+        [
+          "شغل",
+          "sahagahal",
+          "Job"
+        ],
+        [
+          "حقوق",
+          "hagahavagah",
+          "Salary"
+        ],
+        [
+          "استراحت",
+          "asatarahat",
+          "Break"
+        ],
+        [
+          "مهارت",
+          "maharat",
+          "Skill"
+        ],
+        [
+          "مسئولیت",
+          "masayavalit",
+          "Responsibility"
+        ],
+        [
+          "قرار ملاقات",
+          "gaharar malagahat",
+          "Appointment"
+        ]
+      ]
+    },
+    {
+      "n": "Business Terms",
+      "p": [
+        [
+          "سود",
+          "savad",
+          "Profit"
+        ],
+        [
+          "درآمد",
+          "daramad",
+          "Revenue"
+        ],
+        [
+          "کارآفرین",
+          "karafarin",
+          "Entrepreneur"
+        ],
+        [
+          "شرکت",
+          "saharakat",
+          "Company"
+        ],
+        [
+          "سهم",
+          "saham",
+          "Share"
+        ],
+        [
+          "مشارکت",
+          "masaharakat",
+          "Partnership"
+        ]
+      ]
+    },
+    {
+      "n": "Money Matters",
+      "p": [
+        [
+          "اسکناس",
+          "asakanas",
+          "Banknote"
+        ],
+        [
+          "سکه",
+          "sakah",
+          "Coin"
+        ],
+        [
+          "قسط",
+          "gahasat",
+          "Installment"
+        ],
+        [
+          "بهره",
+          "baharah",
+          "Interest"
+        ],
+        [
+          "بودجه",
+          "bavadajah",
+          "Budget"
+        ],
+        [
+          "هزینه",
+          "hazinah",
+          "Expense"
+        ]
+      ]
+    },
+    {
+      "n": "Health Care",
+      "p": [
+        [
+          "مرکز بهداشت",
+          "marakaz bahadasahat",
+          "Health center"
+        ],
+        [
+          "بیمار",
+          "bimar",
+          "Patient"
+        ],
+        [
+          "درمانگاه",
+          "daramanagah",
+          "Clinic"
+        ],
+        [
+          "ماما",
+          "mama",
+          "Midwife"
+        ],
+        [
+          "جراحی",
+          "jarahi",
+          "Operation"
+        ],
+        [
+          "درمان",
+          "daraman",
+          "Treatment"
+        ]
+      ]
+    },
+    {
+      "n": "At the Doctor",
+      "p": [
+        [
+          "بدن",
+          "badan",
+          "Body"
+        ],
+        [
+          "نبض",
+          "nabaz",
+          "Pulse"
+        ],
+        [
+          "خون",
+          "kahavan",
+          "Blood"
+        ],
+        [
+          "گلو",
+          "galav",
+          "Throat"
+        ],
+        [
+          "نفس",
+          "nafas",
+          "Breath"
+        ],
+        [
+          "استراحت",
+          "asatarahat",
+          "Rest"
+        ]
+      ]
+    },
+    {
+      "n": "Feelings",
+      "p": [
+        [
+          "امید",
+          "amid",
+          "Hope"
+        ],
+        [
+          "ناامیدی",
+          "naamidi",
+          "Disappointment"
+        ],
+        [
+          "شرم",
+          "saharam",
+          "Shame"
+        ],
+        [
+          "همدلی",
+          "hamadali",
+          "Empathy"
+        ],
+        [
+          "غرور",
+          "gaharavar",
+          "Pride"
+        ],
+        [
+          "آرامش",
+          "aramasah",
+          "Peace"
+        ]
+      ]
+    },
+    {
+      "n": "Character Traits",
+      "p": [
+        [
+          "درستکار",
+          "darasatakar",
+          "Honest"
+        ],
+        [
+          "سخت‌کوش",
+          "sakahat kavasah",
+          "Hardworking"
+        ],
+        [
+          "آرام",
+          "aram",
+          "Calm"
+        ],
+        [
+          "بی‌قرار",
+          "bi gaharar",
+          "Restless"
+        ],
+        [
+          "دلسوز",
+          "dalasavaz",
+          "Compassionate"
+        ],
+        [
+          "وفادار",
+          "vafadar",
+          "Loyal"
+        ]
+      ]
+    },
+    {
+      "n": "Conversation",
+      "p": [
+        [
+          "پرسش",
+          "parasasah",
+          "Question"
+        ],
+        [
+          "پاسخ",
+          "pasakah",
+          "Response"
+        ],
+        [
+          "دلیل",
+          "dalil",
+          "Reason"
+        ],
+        [
+          "نمونه",
+          "namavanah",
+          "Example"
+        ],
+        [
+          "مشکل",
+          "masahakal",
+          "Problem"
+        ],
+        [
+          "راه‌حل",
+          "rah hal",
+          "Solution"
+        ]
+      ]
+    },
+    {
+      "n": "Grammar Words",
+      "p": [
+        [
+          "پیشوند",
+          "pisahavanad",
+          "Prefix"
+        ],
+        [
+          "ادات",
+          "adat",
+          "Particle (grammar)"
+        ],
+        [
+          "اسم",
+          "asam",
+          "Noun"
+        ],
+        [
+          "فعل",
+          "fal",
+          "Verb"
+        ],
+        [
+          "صفت",
+          "safat",
+          "Adjective"
+        ],
+        [
+          "ضمیر",
+          "zamir",
+          "Pronoun"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Prepositions",
+      "p": [
+        [
+          "با",
+          "ba",
+          "With"
+        ],
+        [
+          "برای",
+          "barai",
+          "For"
+        ],
+        [
+          "از",
+          "az",
+          "From"
+        ],
+        [
+          "به سوی",
+          "bah savi",
+          "Toward"
+        ],
+        [
+          "میان",
+          "mian",
+          "Between"
+        ],
+        [
+          "زیر",
+          "zir",
+          "Below"
+        ]
+      ]
+    },
+    {
+      "n": "Shapes",
+      "p": [
+        [
+          "دایره",
+          "dairah",
+          "Circle"
+        ],
+        [
+          "مربع",
+          "marab",
+          "Square"
+        ],
+        [
+          "مثلث",
+          "masalas",
+          "Triangle"
+        ],
+        [
+          "مستطیل",
+          "masatatil",
+          "Rectangle"
+        ],
+        [
+          "خط",
+          "kahat",
+          "Line"
+        ],
+        [
+          "زاویه",
+          "zavih",
+          "Angle"
+        ]
+      ]
+    },
+    {
+      "n": "Numbers",
+      "p": [
+        [
+          "صفر",
+          "safar",
+          "Zero"
+        ],
+        [
+          "ده",
+          "dah",
+          "Ten"
+        ],
+        [
+          "صد",
+          "sad",
+          "Hundred"
+        ],
+        [
+          "هزار",
+          "hazar",
+          "Thousand"
+        ],
+        [
+          "اول",
+          "aval",
+          "First"
+        ],
+        [
+          "آخر",
+          "akahar",
+          "Last"
+        ]
+      ]
+    },
+    {
+      "n": "Calendar",
+      "p": [
+        [
+          "هفته",
+          "hafatah",
+          "Week"
+        ],
+        [
+          "ماه",
+          "mah",
+          "Month"
+        ],
+        [
+          "سال",
+          "sal",
+          "Year"
+        ],
+        [
+          "دوشنبه",
+          "davasahanabah",
+          "Monday"
+        ],
+        [
+          "جمعه",
+          "jamah",
+          "Friday"
+        ],
+        [
+          "یکشنبه",
+          "ikasahanabah",
+          "Sunday"
+        ]
+      ]
+    },
+    {
+      "n": "Seasonal Changes",
+      "p": [
+        [
+          "گرمای تابستان",
+          "garamai tabasatan",
+          "Summer heat"
+        ],
+        [
+          "باران موسمی",
+          "baran mavasami",
+          "Monsoon rain"
+        ],
+        [
+          "آسمان پاییزی",
+          "asaman paiizi",
+          "Autumn sky"
+        ],
+        [
+          "جشن برداشت محصول",
+          "jasahan baradasahat mahasaval",
+          "Harvest festival"
+        ],
+        [
+          "مه زمستانی",
+          "mah zamasatani",
+          "Winter mist"
+        ],
+        [
+          "شکوفه‌های بهاری",
+          "sahakavafah hai bahari",
+          "Spring blossoms"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Advanced",
+      "p": [
+        [
+          "طوفان",
+          "tavafan",
+          "Storm"
+        ],
+        [
+          "رعد",
+          "rad",
+          "Thunder"
+        ],
+        [
+          "غبار",
+          "gahabar",
+          "Haze"
+        ],
+        [
+          "شبنم",
+          "sahabanam",
+          "Dew"
+        ],
+        [
+          "برف",
+          "baraf",
+          "Snow"
+        ],
+        [
+          "رطوبت",
+          "ratavabat",
+          "Humidity"
+        ]
+      ]
+    },
+    {
+      "n": "Plants",
+      "p": [
+        [
+          "برگ",
+          "barag",
+          "Leaf"
+        ],
+        [
+          "شاخه",
+          "sahakahah",
+          "Branch"
+        ],
+        [
+          "ریشه",
+          "risahah",
+          "Root"
+        ],
+        [
+          "ساقه",
+          "sagahah",
+          "Stem"
+        ],
+        [
+          "میوه",
+          "mivah",
+          "Fruit"
+        ],
+        [
+          "جوانه",
+          "javanah",
+          "Bud"
+        ]
+      ]
+    },
+    {
+      "n": "Wild Animals",
+      "p": [
+        [
+          "گرگ",
+          "garag",
+          "Wolf"
+        ],
+        [
+          "کرگدن",
+          "karagadan",
+          "Rhinoceros"
+        ],
+        [
+          "روباه",
+          "ravabah",
+          "Fox"
+        ],
+        [
+          "خرس",
+          "kaharas",
+          "Bear"
+        ],
+        [
+          "زرافه",
+          "zarafah",
+          "Giraffe"
+        ],
+        [
+          "گورخر",
+          "gavarakahar",
+          "Zebra"
+        ]
+      ]
+    },
+    {
+      "n": "Birds",
+      "p": [
+        [
+          "پرنده",
+          "paranadah",
+          "Bird"
+        ],
+        [
+          "کبوتر",
+          "kabavatar",
+          "Pigeon"
+        ],
+        [
+          "گنجشک",
+          "ganajasahak",
+          "Sparrow"
+        ],
+        [
+          "طوطی",
+          "tavati",
+          "Parrot"
+        ],
+        [
+          "طاووس",
+          "tavavas",
+          "Peacock"
+        ],
+        [
+          "عقاب",
+          "gahab",
+          "Eagle"
+        ]
+      ]
+    },
+    {
+      "n": "Insects",
+      "p": [
+        [
+          "پشه",
+          "pasahah",
+          "Mosquito"
+        ],
+        [
+          "مگس",
+          "magas",
+          "Fly"
+        ],
+        [
+          "مورچه",
+          "mavaracahah",
+          "Ant"
+        ],
+        [
+          "زنبور",
+          "zanabavar",
+          "Bee"
+        ],
+        [
+          "پروانه",
+          "paravanah",
+          "Butterfly"
+        ],
+        [
+          "سنجاقک",
+          "sanajagahak",
+          "Dragonfly"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean Life",
+      "p": [
+        [
+          "نهنگ",
+          "nahanag",
+          "Whale"
+        ],
+        [
+          "دلفین",
+          "dalafin",
+          "Dolphin"
+        ],
+        [
+          "کوسه",
+          "kavasah",
+          "Shark"
+        ],
+        [
+          "هشت‌پا",
+          "hasahat pa",
+          "Octopus"
+        ],
+        [
+          "لاک‌پشت دریایی",
+          "lak pasahat dariaii",
+          "Sea turtle"
+        ],
+        [
+          "مرجان",
+          "marajan",
+          "Coral"
+        ]
+      ]
+    },
+    {
+      "n": "Arts",
+      "p": [
+        [
+          "قلم‌مو",
+          "gahalam mav",
+          "Paintbrush"
+        ],
+        [
+          "بوم نقاشی",
+          "bavam nagahasahi",
+          "Canvas"
+        ],
+        [
+          "برس",
+          "baras",
+          "Brush"
+        ],
+        [
+          "تندیس",
+          "tanadis",
+          "Sculpture"
+        ],
+        [
+          "نمایشگاه",
+          "namaisahagah",
+          "Exhibition"
+        ],
+        [
+          "طراحی",
+          "tarahi",
+          "Design"
+        ]
+      ]
+    },
+    {
+      "n": "Music",
+      "p": [
+        [
+          "خواننده",
+          "kahavananadah",
+          "Singer"
+        ],
+        [
+          "نوازنده",
+          "navazanadah",
+          "Musician"
+        ],
+        [
+          "ساز",
+          "saz",
+          "Instrument"
+        ],
+        [
+          "صحنه",
+          "sahanah",
+          "Stage"
+        ],
+        [
+          "شنونده",
+          "sahanavanadah",
+          "Listener"
+        ],
+        [
+          "تمرین",
+          "tamarin",
+          "Practice"
+        ]
+      ]
+    },
+    {
+      "n": "Reading",
+      "p": [
+        [
+          "صفحه",
+          "safahah",
+          "Page"
+        ],
+        [
+          "جلد",
+          "jalad",
+          "Cover"
+        ],
+        [
+          "عنوان کتاب",
+          "navan katab",
+          "Book title"
+        ],
+        [
+          "فصل",
+          "fasal",
+          "Chapter"
+        ],
+        [
+          "داستان",
+          "dasatan",
+          "Story"
+        ],
+        [
+          "شخصیت",
+          "sahakahasit",
+          "Character"
+        ]
+      ]
+    },
+    {
+      "n": "News",
+      "p": [
+        [
+          "تیتر",
+          "titar",
+          "Headline"
+        ],
+        [
+          "روزنامه",
+          "ravazanamah",
+          "Newspaper"
+        ],
+        [
+          "رادیو",
+          "radiv",
+          "Radio"
+        ],
+        [
+          "پخش",
+          "pakahasah",
+          "Broadcast"
+        ],
+        [
+          "رویداد",
+          "ravidad",
+          "Event"
+        ],
+        [
+          "تماشاگر",
+          "tamasahagar",
+          "Viewer"
+        ]
+      ]
+    },
+    {
+      "n": "Photography",
+      "p": [
+        [
+          "دوربین",
+          "davarabin",
+          "Camera"
+        ],
+        [
+          "عدسی",
+          "dasi",
+          "Lens"
+        ],
+        [
+          "نور",
+          "navar",
+          "Light"
+        ],
+        [
+          "سایه",
+          "saih",
+          "Shadow"
+        ],
+        [
+          "فوکوس",
+          "favakavas",
+          "Focus"
+        ],
+        [
+          "عکس",
+          "kas",
+          "Photograph"
+        ]
+      ]
+    },
+    {
+      "n": "Sports Gear",
+      "p": [
+        [
+          "توپ",
+          "tavap",
+          "Ball"
+        ],
+        [
+          "چوب کریکت",
+          "cahavab karikat",
+          "Bat"
+        ],
+        [
+          "تور",
+          "tavar",
+          "Net"
+        ],
+        [
+          "پیراهن ورزشی",
+          "pirahan varazasahi",
+          "Jersey"
+        ],
+        [
+          "کفش ورزشی",
+          "kafasah varazasahi",
+          "Sports shoe"
+        ],
+        [
+          "زمین",
+          "zamin",
+          "Field"
+        ]
+      ]
+    },
+    {
+      "n": "Home Appliances",
+      "p": [
+        [
+          "یخچال",
+          "ikahacahal",
+          "Refrigerator"
+        ],
+        [
+          "پنکه",
+          "panakah",
+          "Fan"
+        ],
+        [
+          "تلویزیون",
+          "talavizivan",
+          "Television"
+        ],
+        [
+          "ماشین لباسشویی",
+          "masahin labasasahavii",
+          "Washing machine"
+        ],
+        [
+          "جاروبرقی",
+          "jaravabaragahi",
+          "Vacuum cleaner"
+        ],
+        [
+          "اتو",
+          "atav",
+          "Iron"
+        ]
+      ]
+    },
+    {
+      "n": "Market Shopping",
+      "p": [
+        [
+          "خرید",
+          "kaharid",
+          "Goods"
+        ],
+        [
+          "کالا",
+          "kala",
+          "Product"
+        ],
+        [
+          "قیمت",
+          "gahimat",
+          "Price"
+        ],
+        [
+          "سبد",
+          "sabad",
+          "Basket"
+        ],
+        [
+          "کیسه",
+          "kisah",
+          "Bag"
+        ],
+        [
+          "خرید کردن",
+          "kaharid karadan",
+          "Shopping"
+        ]
+      ]
+    },
+    {
+      "n": "Village Life",
+      "p": [
+        [
+          "روستا",
+          "ravasata",
+          "Village"
+        ],
+        [
+          "برکه",
+          "barakah",
+          "Pond"
+        ],
+        [
+          "شالیزار",
+          "sahalizar",
+          "Paddy"
+        ],
+        [
+          "گاری گاوی",
+          "gari gavi",
+          "Bullock cart"
+        ],
+        [
+          "کلبه",
+          "kalabah",
+          "Hut"
+        ],
+        [
+          "بازار روستایی",
+          "bazar ravasataii",
+          "Rural market"
+        ]
+      ]
+    },
+    {
+      "n": "City Life",
+      "p": [
+        [
+          "شهر",
+          "sahahar",
+          "City"
+        ],
+        [
+          "ترافیک",
+          "tarafik",
+          "Traffic"
+        ],
+        [
+          "پیاده‌رو",
+          "piadah rav",
+          "Sidewalk"
+        ],
+        [
+          "آسمان‌خراش",
+          "asaman kaharasah",
+          "High-rise building"
+        ],
+        [
+          "چراغ خیابان",
+          "caharagah kahiaban",
+          "Streetlight"
+        ],
+        [
+          "راه‌بندان",
+          "rah banadan",
+          "Traffic jam"
+        ]
+      ]
+    },
+    {
+      "n": "Relationships",
+      "p": [
+        [
+          "دوست",
+          "davasat",
+          "Friend"
+        ],
+        [
+          "همسایه",
+          "hamasaih",
+          "Neighbor"
+        ],
+        [
+          "مهمان",
+          "mahaman",
+          "Guest"
+        ],
+        [
+          "خانواده",
+          "kahanavadah",
+          "Family"
+        ],
+        [
+          "ازدواج",
+          "azadavaj",
+          "Marriage"
+        ],
+        [
+          "عشق",
+          "sahagah",
+          "Love"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Adverbs",
+      "p": [
+        [
+          "اینجا",
+          "ainaja",
+          "Here"
+        ],
+        [
+          "آنجا",
+          "anaja",
+          "There"
+        ],
+        [
+          "اکنون",
+          "akanavan",
+          "Now"
+        ],
+        [
+          "بعداً",
+          "bada",
+          "Later"
+        ],
+        [
+          "سریع",
+          "sari",
+          "Quickly"
+        ],
+        [
+          "آهسته",
+          "ahasatah",
+          "Slowly"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Advanced",
+      "p": [
+        [
+          "جنگل",
+          "janagal",
+          "Forest"
+        ],
+        [
+          "کوه",
+          "kavah",
+          "Mountain"
+        ],
+        [
+          "آبشار",
+          "abasahar",
+          "Waterfall"
+        ],
+        [
+          "ماسه‌زار",
+          "masah zar",
+          "Sandbar"
+        ],
+        [
+          "آب‌گرفتگی",
+          "ab garafatagi",
+          "Waterlogging"
+        ],
+        [
+          "خشکسالی",
+          "kahasahakasali",
+          "Drought"
+        ]
+      ]
+    },
+    {
+      "n": "Celebrations",
+      "p": [
+        [
+          "هدیه",
+          "hadih",
+          "Gift"
+        ],
+        [
+          "کیک",
+          "kik",
+          "Cake"
+        ],
+        [
+          "شمع",
+          "saham",
+          "Candle"
+        ],
+        [
+          "دعوت‌نامه",
+          "davat namah",
+          "Invitation"
+        ],
+        [
+          "تزئینات",
+          "tazayinat",
+          "Decoration"
+        ],
+        [
+          "جشنواره",
+          "jasahanavarah",
+          "Festival"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Life",
+      "p": [
+        [
+          "برنامه کاربردی",
+          "baranamah karabaradi",
+          "App"
+        ],
+        [
+          "پرونده",
+          "paravanadah",
+          "File"
+        ],
+        [
+          "عکس گرفتن",
+          "kas garafatan",
+          "Taking a photo"
+        ],
+        [
+          "بارگیری",
+          "baragiri",
+          "Download"
+        ],
+        [
+          "بارگذاری",
+          "baragazari",
+          "Upload"
+        ],
+        [
+          "پیام فرستادن",
+          "piam farasatadan",
+          "Sending a message"
+        ]
+      ]
+    },
+    {
+      "n": "Everyday Phrases",
+      "p": [
+        [
+          "سلام",
+          "salam",
+          "Hello"
+        ],
+        [
+          "متشکرم",
+          "matasahakaram",
+          "Thank you"
+        ],
+        [
+          "لطفاً",
+          "latafa",
+          "Please"
+        ],
+        [
+          "ببخشید",
+          "babakahasahid",
+          "Excuse me"
+        ],
+        [
+          "خداحافظ",
+          "kahadahafaz",
+          "Goodbye"
+        ],
+        [
+          "تبریک",
+          "tabarik",
+          "Congratulations"
+        ]
+      ]
+    },
+    {
+      "n": "Baking",
+      "p": [
+        [
+          "آرد",
+          "arad",
+          "Flour"
+        ],
+        [
+          "مخمر",
+          "makahamar",
+          "Yeast"
+        ],
+        [
+          "فر",
+          "far",
+          "Oven"
+        ],
+        [
+          "بیسکویت",
+          "bisakavit",
+          "Biscuit"
+        ],
+        [
+          "شیرینی",
+          "sahirini",
+          "Pastry"
+        ],
+        [
+          "نانوایی",
+          "nanavaii",
+          "Bakery"
+        ]
+      ]
+    },
+    {
+      "n": "Dairy Products",
+      "p": [
+        [
+          "ماست",
+          "masat",
+          "Yogurt"
+        ],
+        [
+          "پنیر",
+          "panir",
+          "Paneer"
+        ],
+        [
+          "روغن حیوانی",
+          "ravagahan hivani",
+          "Ghee"
+        ],
+        [
+          "پنیر تازه",
+          "panir tazah",
+          "Fresh cheese"
+        ],
+        [
+          "خامه",
+          "kahamah",
+          "Cream"
+        ],
+        [
+          "دوغ",
+          "davagah",
+          "Buttermilk"
+        ]
+      ]
+    },
+    {
+      "n": "Herbs and Spices",
+      "p": [
+        [
+          "میخک",
+          "mikahak",
+          "Clove"
+        ],
+        [
+          "هل",
+          "hal",
+          "Cardamom"
+        ],
+        [
+          "دارچین",
+          "daracahin",
+          "Cinnamon"
+        ],
+        [
+          "فلفل سیاه",
+          "falafal siah",
+          "Black pepper"
+        ],
+        [
+          "جوز هندی",
+          "javaz hanadi",
+          "Nutmeg"
+        ],
+        [
+          "بسباسه",
+          "basabasah",
+          "Mace"
+        ]
+      ]
+    },
+    {
+      "n": "Street Snacks",
+      "p": [
+        [
+          "شیرینی سمبوسه",
+          "sahirini samabavasah",
+          "Singara pastry"
+        ],
+        [
+          "سمبوسه",
+          "samabavasah",
+          "Samosa"
+        ],
+        [
+          "پیراشکی سبزیجات",
+          "pirasahaki sabazijat",
+          "Fritter"
+        ],
+        [
+          "تنقلات تند",
+          "tanagahalat tanad",
+          "Spicy snack mix"
+        ],
+        [
+          "پانی پوری",
+          "pani pavari",
+          "Pani puri"
+        ],
+        [
+          "کوکوی شور",
+          "kavakavi sahavar",
+          "Savory fritter"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Accessories",
+      "p": [
+        [
+          "جوراب",
+          "javarab",
+          "Socks"
+        ],
+        [
+          "کمربند",
+          "kamarabanad",
+          "Belt"
+        ],
+        [
+          "شال",
+          "sahal",
+          "Scarf"
+        ],
+        [
+          "دستکش",
+          "dasatakasah",
+          "Gloves"
+        ],
+        [
+          "دکمه",
+          "dakamah",
+          "Button"
+        ],
+        [
+          "زنجیر",
+          "zanajir",
+          "Chain"
+        ]
+      ]
+    },
+    {
+      "n": "Fabrics",
+      "p": [
+        [
+          "پنبه",
+          "panabah",
+          "Cotton"
+        ],
+        [
+          "ابریشم",
+          "abarisaham",
+          "Silk"
+        ],
+        [
+          "پشم",
+          "pasaham",
+          "Wool"
+        ],
+        [
+          "مخمل",
+          "makahamal",
+          "Velvet"
+        ],
+        [
+          "کتان",
+          "katan",
+          "Linen"
+        ],
+        [
+          "پارچه",
+          "paracahah",
+          "Fabric"
+        ]
+      ]
+    },
+    {
+      "n": "Footwear",
+      "p": [
+        [
+          "صندل",
+          "sanadal",
+          "Sandals"
+        ],
+        [
+          "چکمه",
+          "cahakamah",
+          "Boots"
+        ],
+        [
+          "دمپایی",
+          "damapaii",
+          "Slippers"
+        ],
+        [
+          "بند کفش",
+          "banad kafasah",
+          "Shoelace"
+        ],
+        [
+          "زیره کفش",
+          "zirah kafasah",
+          "Shoe sole"
+        ],
+        [
+          "پاشنه",
+          "pasahanah",
+          "Heel"
+        ]
+      ]
+    },
+    {
+      "n": "Jewelry",
+      "p": [
+        [
+          "گردنبند",
+          "garadanabanad",
+          "Necklace"
+        ],
+        [
+          "گوشواره",
+          "gavasahavarah",
+          "Earrings"
+        ],
+        [
+          "النگو",
+          "alanagav",
+          "Bangle"
+        ],
+        [
+          "خلخال",
+          "kahalakahal",
+          "Anklet"
+        ],
+        [
+          "مدال",
+          "madal",
+          "Locket"
+        ],
+        [
+          "سنجاق سینه",
+          "sanajagah sinah",
+          "Brooch"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Grooming",
+      "p": [
+        [
+          "شانه",
+          "sahanah",
+          "Comb"
+        ],
+        [
+          "شامپو",
+          "sahamapav",
+          "Shampoo"
+        ],
+        [
+          "ناخن",
+          "nakahan",
+          "Nail"
+        ],
+        [
+          "ناخن‌گیر",
+          "nakahan gir",
+          "Nail clipper"
+        ],
+        [
+          "تیغ",
+          "tigah",
+          "Razor"
+        ],
+        [
+          "عطر",
+          "tar",
+          "Perfume"
+        ]
+      ]
+    },
+    {
+      "n": "Laundry",
+      "p": [
+        [
+          "لباس شستن",
+          "labas sahasatan",
+          "Washing clothes"
+        ],
+        [
+          "شوینده",
+          "sahavinadah",
+          "Detergent"
+        ],
+        [
+          "خشک کردن",
+          "kahasahak karadan",
+          "Drying"
+        ],
+        [
+          "تا کردن",
+          "ta karadan",
+          "Folding"
+        ],
+        [
+          "لکه",
+          "lakah",
+          "Stain"
+        ],
+        [
+          "سبد رخت",
+          "sabad rakahat",
+          "Laundry basket"
+        ]
+      ]
+    },
+    {
+      "n": "Cleaning Tools",
+      "p": [
+        [
+          "جارو",
+          "jarav",
+          "Broom"
+        ],
+        [
+          "تی",
+          "ti",
+          "Mop"
+        ],
+        [
+          "اسفنج",
+          "asafanaj",
+          "Sponge"
+        ],
+        [
+          "گردگیر",
+          "garadagir",
+          "Duster"
+        ],
+        [
+          "سطل زباله",
+          "satal zabalah",
+          "Wastebasket"
+        ],
+        [
+          "ضدعفونی‌کننده",
+          "zadafavani kananadah",
+          "Disinfectant"
+        ]
+      ]
+    },
+    {
+      "n": "Household Chores",
+      "p": [
+        [
+          "تی کشیدن",
+          "ti kasahidan",
+          "Mopping the floor"
+        ],
+        [
+          "جارو کردن",
+          "jarav karadan",
+          "Sweeping"
+        ],
+        [
+          "ظرف شستن",
+          "zaraf sahasatan",
+          "Washing dishes"
+        ],
+        [
+          "تخت را مرتب کردن",
+          "takahat ra maratab karadan",
+          "Making the bed"
+        ],
+        [
+          "آشپزی کردن",
+          "asahapazi karadan",
+          "Cooking"
+        ],
+        [
+          "گیاهان را آب دادن",
+          "giahan ra ab dadan",
+          "Watering plants"
+        ]
+      ]
+    },
+    {
+      "n": "Office Supplies",
+      "p": [
+        [
+          "منگنه",
+          "managanah",
+          "Stapler"
+        ],
+        [
+          "گیره کاغذ",
+          "girah kagahaz",
+          "Paper clip"
+        ],
+        [
+          "پوشه",
+          "pavasahah",
+          "Folder"
+        ],
+        [
+          "ماژیک",
+          "mazahik",
+          "Marker"
+        ],
+        [
+          "پاکت نامه",
+          "pakat namah",
+          "Envelope"
+        ],
+        [
+          "ماشین‌حساب",
+          "masahin hasab",
+          "Calculator"
+        ]
+      ]
+    },
+    {
+      "n": "Computer Hardware",
+      "p": [
+        [
+          "صفحه‌کلید",
+          "safahah kalid",
+          "Keyboard"
+        ],
+        [
+          "ماوس",
+          "mavas",
+          "Mouse"
+        ],
+        [
+          "چاپگر",
+          "cahapagar",
+          "Printer"
+        ],
+        [
+          "نمایشگر",
+          "namaisahagar",
+          "Monitor"
+        ],
+        [
+          "هارد دیسک",
+          "harad disak",
+          "Hard drive"
+        ],
+        [
+          "شارژر",
+          "saharazahar",
+          "Charger"
+        ]
+      ]
+    },
+    {
+      "n": "Internet Basics",
+      "p": [
+        [
+          "مرورگر",
+          "maravaragar",
+          "Browser"
+        ],
+        [
+          "پیوند",
+          "pivanad",
+          "Link"
+        ],
+        [
+          "مسیریاب",
+          "masiriab",
+          "Router"
+        ],
+        [
+          "شبکه",
+          "sahabakah",
+          "Network"
+        ],
+        [
+          "وای‌فای",
+          "vai fai",
+          "Wi-Fi"
+        ],
+        [
+          "موتور جست‌وجو",
+          "mavatavar jasat vajav",
+          "Search engine"
+        ]
+      ]
+    },
+    {
+      "n": "Mobile Phone",
+      "p": [
+        [
+          "صفحه لمسی",
+          "safahah lamasi",
+          "Touchscreen"
+        ],
+        [
+          "باتری",
+          "batari",
+          "Battery"
+        ],
+        [
+          "تماس",
+          "tamas",
+          "Call"
+        ],
+        [
+          "مخاطب",
+          "makahatab",
+          "Contact"
+        ],
+        [
+          "آهنگ زنگ",
+          "ahanag zanag",
+          "Ringtone"
+        ],
+        [
+          "شارژ",
+          "saharazah",
+          "Charge"
+        ]
+      ]
+    },
+    {
+      "n": "Email Terms",
+      "p": [
+        [
+          "صندوق ورودی",
+          "sanadavagah varavadi",
+          "Inbox"
+        ],
+        [
+          "پیوست",
+          "pivasat",
+          "Attachment"
+        ],
+        [
+          "موضوع",
+          "mavazav",
+          "Subject"
+        ],
+        [
+          "فرستنده",
+          "farasatanadah",
+          "Sender"
+        ],
+        [
+          "گیرنده",
+          "giranadah",
+          "Recipient"
+        ],
+        [
+          "پاسخ",
+          "pasakah",
+          "Reply"
+        ]
+      ]
+    },
+    {
+      "n": "Social Media",
+      "p": [
+        [
+          "پست",
+          "pasat",
+          "Post"
+        ],
+        [
+          "واکنش",
+          "vakanasah",
+          "Reaction"
+        ],
+        [
+          "پسندیدن",
+          "pasanadidan",
+          "Like"
+        ],
+        [
+          "دنبال‌کننده",
+          "danabal kananadah",
+          "Follower"
+        ],
+        [
+          "نمایه",
+          "namaih",
+          "Profile"
+        ],
+        [
+          "هشتگ",
+          "hasahatag",
+          "Hashtag"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Safety",
+      "p": [
+        [
+          "حریم خصوصی",
+          "harim kahasavasi",
+          "Privacy"
+        ],
+        [
+          "تأیید هویت",
+          "taiid havit",
+          "Verification"
+        ],
+        [
+          "کلاهبرداری",
+          "kalahabaradari",
+          "Fraud"
+        ],
+        [
+          "مشکوک",
+          "masahakavak",
+          "Suspicious"
+        ],
+        [
+          "اتصال امن",
+          "atasal aman",
+          "Secure connection"
+        ],
+        [
+          "نسخه پشتیبان",
+          "nasakahah pasahatiban",
+          "Backup"
+        ]
+      ]
+    },
+    {
+      "n": "Photography Gear",
+      "p": [
+        [
+          "شاتر",
+          "sahatar",
+          "Shutter"
+        ],
+        [
+          "سه‌پایه",
+          "sah paih",
+          "Tripod"
+        ],
+        [
+          "فلاش",
+          "falasah",
+          "Flash"
+        ],
+        [
+          "درپوش لنز",
+          "darapavasah lanaz",
+          "Lens cap"
+        ],
+        [
+          "چهره‌نگاری",
+          "cahaharah nagari",
+          "Portrait"
+        ],
+        [
+          "چشم‌انداز",
+          "cahasaham anadaz",
+          "Landscape"
+        ]
+      ]
+    },
+    {
+      "n": "Film Making",
+      "p": [
+        [
+          "صحنه",
+          "sahanah",
+          "Scene"
+        ],
+        [
+          "لباس",
+          "labas",
+          "Costume"
+        ],
+        [
+          "تدوین",
+          "tadavin",
+          "Editing"
+        ],
+        [
+          "زیرنویس",
+          "ziranavis",
+          "Subtitle"
+        ],
+        [
+          "فیلم‌برداری",
+          "filam baradari",
+          "Filming"
+        ],
+        [
+          "جلوه صوتی",
+          "jalavah savati",
+          "Sound effect"
+        ]
+      ]
+    },
+    {
+      "n": "Theater",
+      "p": [
+        [
+          "نمایش صحنه‌ای",
+          "namaisah sahanah ai",
+          "Stage play"
+        ],
+        [
+          "لوازم صحنه",
+          "lavazam sahanah",
+          "Stage props"
+        ],
+        [
+          "تماشاگر تئاتر",
+          "tamasahagar tayatar",
+          "Theatergoer"
+        ],
+        [
+          "گفت‌وگو",
+          "gafat vagav",
+          "Dialogue"
+        ],
+        [
+          "تمرین",
+          "tamarin",
+          "Rehearsal"
+        ],
+        [
+          "بازیگری",
+          "bazigari",
+          "Acting"
+        ]
+      ]
+    },
+    {
+      "n": "Dance",
+      "p": [
+        [
+          "رقصنده",
+          "ragahasanadah",
+          "Dancer"
+        ],
+        [
+          "اشاره دست",
+          "asaharah dasat",
+          "Hand gesture"
+        ],
+        [
+          "گام",
+          "gam",
+          "Step"
+        ],
+        [
+          "چرخش",
+          "caharakahasah",
+          "Spin"
+        ],
+        [
+          "رقص‌پردازی",
+          "ragahas paradazi",
+          "Choreography"
+        ],
+        [
+          "رقص گروهی",
+          "ragahas garavahi",
+          "Group dance"
+        ]
+      ]
+    },
+    {
+      "n": "Book Genres",
+      "p": [
+        [
+          "زندگی‌نامه",
+          "zanadagi namah",
+          "Biography"
+        ],
+        [
+          "خودزندگی‌نامه",
+          "kahavadazanadagi namah",
+          "Autobiography"
+        ],
+        [
+          "داستان معمایی",
+          "dasatan mamaii",
+          "Mystery story"
+        ],
+        [
+          "علمی‌تخیلی",
+          "lami takahili",
+          "Science fiction"
+        ],
+        [
+          "قصه پریان",
+          "gahasah parian",
+          "Fairy tale"
+        ],
+        [
+          "سفرنامه",
+          "safaranamah",
+          "Travelogue"
+        ]
+      ]
+    },
+    {
+      "n": "Library Terms",
+      "p": [
+        [
+          "خواننده",
+          "kahavananadah",
+          "Reader"
+        ],
+        [
+          "وام",
+          "vam",
+          "Loan"
+        ],
+        [
+          "بازگرداندن",
+          "bazagaradanadan",
+          "Return"
+        ],
+        [
+          "قفسه",
+          "gahafasah",
+          "Shelf"
+        ],
+        [
+          "فهرست مطالب",
+          "faharasat matalab",
+          "Table of contents"
+        ],
+        [
+          "عضویت",
+          "zavit",
+          "Membership"
+        ]
+      ]
+    },
+    {
+      "n": "River Geography",
+      "p": [
+        [
+          "شاخه فرعی رودخانه",
+          "sahakahah fari ravadakahanah",
+          "Tributary"
+        ],
+        [
+          "کناره رود",
+          "kanarah ravad",
+          "Riverbank"
+        ],
+        [
+          "سرچشمه",
+          "saracahasahamah",
+          "Source"
+        ],
+        [
+          "مصب",
+          "masab",
+          "Estuary"
+        ],
+        [
+          "دلتا",
+          "dalata",
+          "Delta"
+        ],
+        [
+          "جریان",
+          "jarian",
+          "Current"
+        ]
+      ]
+    },
+    {
+      "n": "Mountain Terms",
+      "p": [
+        [
+          "قله",
+          "gahalah",
+          "Peak"
+        ],
+        [
+          "شیب",
+          "sahib",
+          "Slope"
+        ],
+        [
+          "تنگه",
+          "tanagah",
+          "Gorge"
+        ],
+        [
+          "گذرگاه کوهستانی",
+          "gazaragah kavahasatani",
+          "Mountain pass"
+        ],
+        [
+          "کوهپایه",
+          "kavahapaih",
+          "Foothill"
+        ],
+        [
+          "یخچال طبیعی",
+          "ikahacahal tabii",
+          "Glacier"
+        ]
+      ]
+    },
+    {
+      "n": "Environmental Care",
+      "p": [
+        [
+          "بازیافت",
+          "baziafat",
+          "Recycling"
+        ],
+        [
+          "زباله",
+          "zabalah",
+          "Waste"
+        ],
+        [
+          "عاری از آلودگی",
+          "ari az alavadagi",
+          "Pollution-free"
+        ],
+        [
+          "حفاظت",
+          "hafazat",
+          "Conservation"
+        ],
+        [
+          "جنگل‌کاری",
+          "janagal kari",
+          "Afforestation"
+        ],
+        [
+          "سازگار با محیط زیست",
+          "sazagar ba mahit zisat",
+          "Eco-friendly"
+        ]
+      ]
+    },
+    {
+      "n": "Energy Sources",
+      "p": [
+        [
+          "برق",
+          "baragah",
+          "Electricity"
+        ],
+        [
+          "انرژی خورشیدی",
+          "anarazahi kahavarasahidi",
+          "Solar energy"
+        ],
+        [
+          "انرژی باد",
+          "anarazahi bad",
+          "Wind power"
+        ],
+        [
+          "سوخت",
+          "savakahat",
+          "Fuel"
+        ],
+        [
+          "زغال‌سنگ",
+          "zagahal sanag",
+          "Coal"
+        ],
+        [
+          "گاز طبیعی",
+          "gaz tabii",
+          "Natural gas"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Animals",
+      "p": [
+        [
+          "گوسفند",
+          "gavasafanad",
+          "Sheep"
+        ],
+        [
+          "اسب",
+          "asab",
+          "Horse"
+        ],
+        [
+          "خوک",
+          "kahavak",
+          "Pig"
+        ],
+        [
+          "گاومیش",
+          "gavamisah",
+          "Buffalo"
+        ],
+        [
+          "خرگوش",
+          "kaharagavasah",
+          "Rabbit"
+        ],
+        [
+          "شتر",
+          "sahatar",
+          "Camel"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Work",
+      "p": [
+        [
+          "گاوآهن",
+          "gavahan",
+          "Plough"
+        ],
+        [
+          "داس",
+          "das",
+          "Sickle"
+        ],
+        [
+          "بذرپاشی",
+          "bazarapasahi",
+          "Sowing seeds"
+        ],
+        [
+          "علف هرز",
+          "laf haraz",
+          "Weeds"
+        ],
+        [
+          "کود",
+          "kavad",
+          "Fertilizer"
+        ],
+        [
+          "خرمن‌کوبی",
+          "kaharaman kavabi",
+          "Threshing"
+        ]
+      ]
+    },
+    {
+      "n": "Fruit Trees",
+      "p": [
+        [
+          "جک‌فروت",
+          "jak faravat",
+          "Jackfruit"
+        ],
+        [
+          "گواوا",
+          "gavava",
+          "Guava"
+        ],
+        [
+          "آلو جنگلی",
+          "alav janagali",
+          "Java plum"
+        ],
+        [
+          "تمر هندی",
+          "tamar hanadi",
+          "Tamarind"
+        ],
+        [
+          "نارگیل",
+          "naragil",
+          "Coconut"
+        ],
+        [
+          "پاپایا",
+          "papaia",
+          "Papaya"
+        ]
+      ]
+    },
+    {
+      "n": "Flowers",
+      "p": [
+        [
+          "گل سرخ",
+          "gal sarakah",
+          "Rose"
+        ],
+        [
+          "یاس",
+          "ias",
+          "Jasmine"
+        ],
+        [
+          "نیلوفر آبی",
+          "nilavafar abi",
+          "Water lily"
+        ],
+        [
+          "گل همیشه‌بهار",
+          "gal hamisahah bahar",
+          "Marigold"
+        ],
+        [
+          "آفتابگردان",
+          "afatabagaradan",
+          "Sunflower"
+        ],
+        [
+          "مریم",
+          "marim",
+          "Tuberose"
+        ]
+      ]
+    },
+    {
+      "n": "Reptiles and Amphibians",
+      "p": [
+        [
+          "قورباغه",
+          "gahavarabagahah",
+          "Frog"
+        ],
+        [
+          "مارمولک",
+          "maramavalak",
+          "Lizard"
+        ],
+        [
+          "آفتاب‌پرست",
+          "afatab parasat",
+          "Chameleon"
+        ],
+        [
+          "سمندر",
+          "samanadar",
+          "Salamander"
+        ],
+        [
+          "پایتون",
+          "paitavan",
+          "Python"
+        ],
+        [
+          "بزمجه",
+          "bazamajah",
+          "Monitor lizard"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Birds",
+      "p": [
+        [
+          "مرغ",
+          "maragah",
+          "Hen"
+        ],
+        [
+          "جوجه",
+          "javajah",
+          "Chick"
+        ],
+        [
+          "بوقلمون",
+          "bavagahalamavan",
+          "Turkey"
+        ],
+        [
+          "بلدرچین",
+          "baladaracahin",
+          "Quail"
+        ],
+        [
+          "قو",
+          "gahav",
+          "Swan"
+        ],
+        [
+          "جغد",
+          "jagahad",
+          "Owl"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean and Coast",
+      "p": [
+        [
+          "موج",
+          "mavaj",
+          "Wave"
+        ],
+        [
+          "ساحل دریا",
+          "sahal daria",
+          "Seashore"
+        ],
+        [
+          "تپه شنی",
+          "tapah sahani",
+          "Sand dune"
+        ],
+        [
+          "جزر و مد",
+          "jazar v mad",
+          "Tide"
+        ],
+        [
+          "شور",
+          "sahavar",
+          "Salty"
+        ],
+        [
+          "دریایی",
+          "dariaii",
+          "Marine"
+        ]
+      ]
+    },
+    {
+      "n": "Digestive System",
+      "p": [
+        [
+          "معده",
+          "madah",
+          "Stomach"
+        ],
+        [
+          "روده",
+          "ravadah",
+          "Intestine"
+        ],
+        [
+          "کبد",
+          "kabad",
+          "Liver"
+        ],
+        [
+          "صفرا",
+          "safara",
+          "Bile"
+        ],
+        [
+          "هضم",
+          "hazam",
+          "Digestion"
+        ],
+        [
+          "گرسنگی",
+          "garasanagi",
+          "Hunger"
+        ]
+      ]
+    },
+    {
+      "n": "Common Symptoms",
+      "p": [
+        [
+          "سردرد",
+          "saradarad",
+          "Headache"
+        ],
+        [
+          "استفراغ",
+          "asatafaragah",
+          "Vomiting"
+        ],
+        [
+          "سرگیجه",
+          "saragijah",
+          "Dizziness"
+        ],
+        [
+          "حساسیت",
+          "hasasit",
+          "Allergy"
+        ],
+        [
+          "تورم",
+          "tavaram",
+          "Swelling"
+        ],
+        [
+          "ضعف",
+          "zaf",
+          "Weakness"
+        ]
+      ]
+    },
+    {
+      "n": "At the Pharmacy",
+      "p": [
+        [
+          "قرص",
+          "gaharas",
+          "Pill"
+        ],
+        [
+          "پماد",
+          "pamad",
+          "Ointment"
+        ],
+        [
+          "شربت",
+          "saharabat",
+          "Syrup"
+        ],
+        [
+          "دوز",
+          "davaz",
+          "Dose"
+        ],
+        [
+          "نسخه پزشکی",
+          "nasakahah pazasahaki",
+          "Prescription"
+        ],
+        [
+          "عارضه جانبی",
+          "arazah janabi",
+          "Side effect"
+        ]
+      ]
+    },
+    {
+      "n": "Dental Care",
+      "p": [
+        [
+          "دندان",
+          "danadan",
+          "Tooth"
+        ],
+        [
+          "لثه",
+          "lasah",
+          "Gum"
+        ],
+        [
+          "دندان‌پزشک",
+          "danadan pazasahak",
+          "Dentist"
+        ],
+        [
+          "خمیردندان",
+          "kahamiradanadan",
+          "Toothpaste"
+        ],
+        [
+          "نخ دندان",
+          "nakah danadan",
+          "Dental floss"
+        ],
+        [
+          "دندان‌درد",
+          "danadan darad",
+          "Toothache"
+        ]
+      ]
+    },
+    {
+      "n": "Hospital Departments",
+      "p": [
+        [
+          "اورژانس",
+          "avarazahanas",
+          "Emergency department"
+        ],
+        [
+          "بخش زایمان",
+          "bakahasah zaiman",
+          "Maternity ward"
+        ],
+        [
+          "جراحی",
+          "jarahi",
+          "Surgery"
+        ],
+        [
+          "تشخیص",
+          "tasahakahis",
+          "Diagnosis"
+        ],
+        [
+          "عکس‌برداری با اشعه ایکس",
+          "kas baradari ba asahah aikas",
+          "X-ray"
+        ],
+        [
+          "آمبولانس",
+          "amabavalanas",
+          "Ambulance"
+        ]
+      ]
+    },
+    {
+      "n": "Emergency Response",
+      "p": [
+        [
+          "کمک‌های اولیه",
+          "kamak hai avalih",
+          "First aid"
+        ],
+        [
+          "باند",
+          "banad",
+          "Bandage"
+        ],
+        [
+          "برانکارد",
+          "baranakarad",
+          "Stretcher"
+        ],
+        [
+          "آتش‌نشانی",
+          "atasah nasahani",
+          "Firefighting"
+        ],
+        [
+          "امدادگر",
+          "amadadagar",
+          "Rescuer"
+        ],
+        [
+          "سازمان آتش‌نشانی",
+          "sazaman atasah nasahani",
+          "Fire service"
+        ]
+      ]
+    },
+    {
+      "n": "Athletics",
+      "p": [
+        [
+          "دونده",
+          "davanadah",
+          "Runner"
+        ],
+        [
+          "مسابقه",
+          "masabagahah",
+          "Race"
+        ],
+        [
+          "مسافت",
+          "masafat",
+          "Distance"
+        ],
+        [
+          "مانع",
+          "man",
+          "Hurdle"
+        ],
+        [
+          "مدال",
+          "madal",
+          "Medal"
+        ],
+        [
+          "رکورد",
+          "rakavarad",
+          "Record"
+        ]
+      ]
+    },
+    {
+      "n": "Cricket Terms",
+      "p": [
+        [
+          "ویکت",
+          "vikat",
+          "Wicket"
+        ],
+        [
+          "بت‌زن",
+          "bat zan",
+          "Batter"
+        ],
+        [
+          "توپ‌انداز",
+          "tavap anadaz",
+          "Bowler"
+        ],
+        [
+          "داور",
+          "davar",
+          "Umpire"
+        ],
+        [
+          "ران",
+          "ran",
+          "Run"
+        ],
+        [
+          "اور",
+          "avar",
+          "Over"
+        ]
+      ]
+    },
+    {
+      "n": "Football Terms",
+      "p": [
+        [
+          "دروازه‌بان",
+          "daravazah ban",
+          "Goalkeeper"
+        ],
+        [
+          "دروازه",
+          "daravazah",
+          "Goalpost"
+        ],
+        [
+          "ضربه پنالتی",
+          "zarabah panalati",
+          "Penalty"
+        ],
+        [
+          "پاس",
+          "pas",
+          "Pass"
+        ],
+        [
+          "داور",
+          "davar",
+          "Referee"
+        ],
+        [
+          "نیمه",
+          "nimah",
+          "Half"
+        ]
+      ]
+    },
+    {
+      "n": "Board Games",
+      "p": [
+        [
+          "شطرنج",
+          "sahataranaj",
+          "Chess"
+        ],
+        [
+          "مهره بازی",
+          "maharah bazi",
+          "Game piece"
+        ],
+        [
+          "تاس",
+          "tas",
+          "Dice"
+        ],
+        [
+          "صفحه بازی",
+          "safahah bazi",
+          "Board"
+        ],
+        [
+          "حرکت",
+          "harakat",
+          "Move"
+        ],
+        [
+          "برنده",
+          "baranadah",
+          "Winner"
+        ]
+      ]
+    },
+    {
+      "n": "Vehicle Parts",
+      "p": [
+        [
+          "چرخ",
+          "caharakah",
+          "Wheel"
+        ],
+        [
+          "موتور",
+          "mavatavar",
+          "Engine"
+        ],
+        [
+          "ترمز",
+          "taramaz",
+          "Brake"
+        ],
+        [
+          "فرمان",
+          "faraman",
+          "Steering wheel"
+        ],
+        [
+          "شیشه جلو",
+          "sahisahah jalav",
+          "Windshield"
+        ],
+        [
+          "چراغ جلو",
+          "caharagah jalav",
+          "Headlight"
+        ]
+      ]
+    },
+    {
+      "n": "Public Transport",
+      "p": [
+        [
+          "ریکشا",
+          "rikasaha",
+          "Rickshaw"
+        ],
+        [
+          "سه‌چرخه موتوری",
+          "sah caharakahah mavatavari",
+          "Auto-rickshaw"
+        ],
+        [
+          "مترو",
+          "matarav",
+          "Metro rail"
+        ],
+        [
+          "کرایه",
+          "karaih",
+          "Fare"
+        ],
+        [
+          "ایستگاه مسافران",
+          "aisatagah masafaran",
+          "Passenger shelter"
+        ],
+        [
+          "مسیر",
+          "masir",
+          "Route"
+        ]
+      ]
+    },
+    {
+      "n": "Road Signs",
+      "p": [
+        [
+          "ورود ممنوع",
+          "varavad mamanav",
+          "No entry"
+        ],
+        [
+          "یک‌طرفه",
+          "ik tarafah",
+          "One way"
+        ],
+        [
+          "محدودیت سرعت",
+          "mahadavadit sarat",
+          "Speed limit"
+        ],
+        [
+          "تابلوی هشدار",
+          "tabalavi hasahadar",
+          "Warning sign"
+        ],
+        [
+          "گذرگاه",
+          "gazaragah",
+          "Crossing"
+        ],
+        [
+          "چراغ راهنمایی",
+          "caharagah rahanamaii",
+          "Traffic light"
+        ]
+      ]
+    },
+    {
+      "n": "At the Airport",
+      "p": [
+        [
+          "پذیرش",
+          "pazirasah",
+          "Check-in"
+        ],
+        [
+          "کنترل گذرنامه",
+          "kanataral gazaranamah",
+          "Passport control"
+        ],
+        [
+          "عزیمت",
+          "zimat",
+          "Departure"
+        ],
+        [
+          "ورود",
+          "varavad",
+          "Arrival"
+        ],
+        [
+          "تحویل بار",
+          "tahavil bar",
+          "Baggage claim"
+        ],
+        [
+          "بازرسی امنیتی",
+          "bazarasi amaniti",
+          "Security check"
+        ]
+      ]
+    }
+  ]
+}

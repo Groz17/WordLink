@@ -1,0 +1,7012 @@
+{
+  "language": {
+    "code": "es",
+    "name": "Spanish",
+    "nativeName": "Español",
+    "title": "Spanish Link",
+    "fontFamily": "Outfit",
+    "description": "Match Spanish words with their English meanings"
+  },
+  "rounds": [
+    {
+      "n": "Common Objects",
+      "p": [
+        [
+          "libro",
+          "el",
+          "Book"
+        ],
+        [
+          "mesa",
+          "la",
+          "Table"
+        ],
+        [
+          "silla",
+          "la",
+          "Chair"
+        ],
+        [
+          "espejo",
+          "el",
+          "Mirror"
+        ],
+        [
+          "paraguas",
+          "el",
+          "Umbrella"
+        ],
+        [
+          "cubo",
+          "el",
+          "Bucket"
+        ]
+      ]
+    },
+    {
+      "n": "Food Staples",
+      "p": [
+        [
+          "arroz",
+          "el",
+          "Rice"
+        ],
+        [
+          "pescado",
+          "el",
+          "Fish"
+        ],
+        [
+          "pan",
+          "el",
+          "Bread"
+        ],
+        [
+          "huevo",
+          "el",
+          "Egg"
+        ],
+        [
+          "leche",
+          "la",
+          "Milk"
+        ],
+        [
+          "azúcar",
+          "el",
+          "Sugar"
+        ]
+      ]
+    },
+    {
+      "n": "Fruits",
+      "p": [
+        [
+          "mango",
+          "el",
+          "Mango"
+        ],
+        [
+          "naranja",
+          "la",
+          "Orange"
+        ],
+        [
+          "plátano",
+          "el",
+          "Banana"
+        ],
+        [
+          "manzana",
+          "la",
+          "Apple"
+        ],
+        [
+          "limón",
+          "el",
+          "Lemon"
+        ],
+        [
+          "uva",
+          "la",
+          "Grape"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Utensils",
+      "p": [
+        [
+          "cuchara",
+          "la",
+          "Spoon"
+        ],
+        [
+          "cuchillo",
+          "el",
+          "Knife"
+        ],
+        [
+          "plato",
+          "el",
+          "Plate"
+        ],
+        [
+          "vaso",
+          "el",
+          "Glass"
+        ],
+        [
+          "olla",
+          "la",
+          "Pot"
+        ],
+        [
+          "estufa",
+          "la",
+          "Stove"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Basics",
+      "p": [
+        [
+          "camisa",
+          "la",
+          "Shirt"
+        ],
+        [
+          "pantalones",
+          "los",
+          "Pants"
+        ],
+        [
+          "zapato",
+          "el",
+          "Shoe"
+        ],
+        [
+          "gorra",
+          "la",
+          "Cap"
+        ],
+        [
+          "chaqueta",
+          "la",
+          "Jacket"
+        ],
+        [
+          "falda",
+          "la",
+          "Skirt"
+        ]
+      ]
+    },
+    {
+      "n": "Household Items",
+      "p": [
+        [
+          "puerta",
+          "la",
+          "Door"
+        ],
+        [
+          "ventana",
+          "la",
+          "Window"
+        ],
+        [
+          "cama",
+          "la",
+          "Bed"
+        ],
+        [
+          "almohada",
+          "la",
+          "Pillow"
+        ],
+        [
+          "manta",
+          "la",
+          "Blanket"
+        ],
+        [
+          "pared",
+          "la",
+          "Wall"
+        ]
+      ]
+    },
+    {
+      "n": "Stationery",
+      "p": [
+        [
+          "bolígrafo",
+          "el",
+          "Pen"
+        ],
+        [
+          "papel",
+          "el",
+          "Paper"
+        ],
+        [
+          "bolsa",
+          "la",
+          "Bag"
+        ],
+        [
+          "lápiz",
+          "el",
+          "Pencil"
+        ],
+        [
+          "goma",
+          "la",
+          "Eraser"
+        ],
+        [
+          "regla",
+          "la",
+          "Ruler"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Items",
+      "p": [
+        [
+          "teléfono",
+          "el",
+          "Phone"
+        ],
+        [
+          "llave",
+          "la",
+          "Key"
+        ],
+        [
+          "reloj",
+          "el",
+          "Watch"
+        ],
+        [
+          "bolso",
+          "el",
+          "Purse"
+        ],
+        [
+          "gafas",
+          "las",
+          "Glasses"
+        ],
+        [
+          "anillo",
+          "el",
+          "Ring"
+        ]
+      ]
+    },
+    {
+      "n": "Simple Adjectives",
+      "p": [
+        [
+          "grande",
+          "adjetivo",
+          "Big"
+        ],
+        [
+          "pequeño",
+          "adjetivo",
+          "Small"
+        ],
+        [
+          "nuevo",
+          "adjetivo",
+          "New"
+        ],
+        [
+          "viejo",
+          "adjetivo",
+          "Old"
+        ],
+        [
+          "bueno",
+          "adjetivo",
+          "Good"
+        ],
+        [
+          "malo",
+          "adjetivo",
+          "Bad"
+        ]
+      ]
+    },
+    {
+      "n": "Around Town",
+      "p": [
+        [
+          "mercado",
+          "el",
+          "Market"
+        ],
+        [
+          "tienda",
+          "la",
+          "Shop"
+        ],
+        [
+          "carretera",
+          "la",
+          "Road"
+        ],
+        [
+          "puente",
+          "el",
+          "Bridge"
+        ],
+        [
+          "parque",
+          "el",
+          "Park"
+        ],
+        [
+          "hospital",
+          "el",
+          "Hospital"
+        ]
+      ]
+    },
+    {
+      "n": "More Foods",
+      "p": [
+        [
+          "carne",
+          "la",
+          "Meat"
+        ],
+        [
+          "pollo",
+          "el",
+          "Chicken"
+        ],
+        [
+          "lentejas",
+          "las",
+          "Lentils"
+        ],
+        [
+          "verduras",
+          "las",
+          "Vegetables"
+        ],
+        [
+          "dulces",
+          "los",
+          "Sweets"
+        ],
+        [
+          "fideos",
+          "los",
+          "Noodles"
+        ]
+      ]
+    },
+    {
+      "n": "Beverages",
+      "p": [
+        [
+          "té",
+          "el",
+          "Tea"
+        ],
+        [
+          "café",
+          "el",
+          "Coffee"
+        ],
+        [
+          "jugo",
+          "el",
+          "Juice"
+        ],
+        [
+          "agua",
+          "el",
+          "Water"
+        ],
+        [
+          "lassi",
+          "el",
+          "Lassi"
+        ],
+        [
+          "refresco",
+          "el",
+          "Cold drink"
+        ]
+      ]
+    },
+    {
+      "n": "Daily Actions",
+      "p": [
+        [
+          "comer",
+          "verbo",
+          "To eat"
+        ],
+        [
+          "beber",
+          "verbo",
+          "To drink"
+        ],
+        [
+          "dormir",
+          "verbo",
+          "To sleep"
+        ],
+        [
+          "caminar",
+          "verbo",
+          "To walk"
+        ],
+        [
+          "correr",
+          "verbo",
+          "To run"
+        ],
+        [
+          "sentarse",
+          "verbo",
+          "To sit"
+        ]
+      ]
+    },
+    {
+      "n": "Time Words",
+      "p": [
+        [
+          "hoy",
+          "adverbio",
+          "Today"
+        ],
+        [
+          "mañana",
+          "adverbio",
+          "Tomorrow"
+        ],
+        [
+          "ayer",
+          "adverbio",
+          "Yesterday"
+        ],
+        [
+          "mañana",
+          "la",
+          "Morning"
+        ],
+        [
+          "mediodía",
+          "el",
+          "Noon"
+        ],
+        [
+          "noche",
+          "la",
+          "Night"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Basics",
+      "p": [
+        [
+          "lluvia",
+          "la",
+          "Rain"
+        ],
+        [
+          "sol",
+          "el",
+          "Sunshine"
+        ],
+        [
+          "nube",
+          "la",
+          "Cloud"
+        ],
+        [
+          "viento",
+          "el",
+          "Wind"
+        ],
+        [
+          "caliente",
+          "adjetivo",
+          "Hot"
+        ],
+        [
+          "frío",
+          "adjetivo",
+          "Cold"
+        ]
+      ]
+    },
+    {
+      "n": "Transport",
+      "p": [
+        [
+          "coche",
+          "el",
+          "Car"
+        ],
+        [
+          "autobús",
+          "el",
+          "Bus"
+        ],
+        [
+          "tren",
+          "el",
+          "Train"
+        ],
+        [
+          "avión",
+          "el",
+          "Airplane"
+        ],
+        [
+          "barco",
+          "el",
+          "Boat"
+        ],
+        [
+          "bicicleta",
+          "la",
+          "Cycle"
+        ]
+      ]
+    },
+    {
+      "n": "Common Animals",
+      "p": [
+        [
+          "perro",
+          "el",
+          "Dog"
+        ],
+        [
+          "gato",
+          "el",
+          "Cat"
+        ],
+        [
+          "vaca",
+          "la",
+          "Cow"
+        ],
+        [
+          "cabra",
+          "la",
+          "Goat"
+        ],
+        [
+          "gallo",
+          "el",
+          "Rooster"
+        ],
+        [
+          "pato",
+          "el",
+          "Duck"
+        ]
+      ]
+    },
+    {
+      "n": "Colors",
+      "p": [
+        [
+          "rojo",
+          "adjetivo",
+          "Red"
+        ],
+        [
+          "azul",
+          "adjetivo",
+          "Blue"
+        ],
+        [
+          "verde",
+          "adjetivo",
+          "Green"
+        ],
+        [
+          "amarillo",
+          "adjetivo",
+          "Yellow"
+        ],
+        [
+          "blanco",
+          "adjetivo",
+          "White"
+        ],
+        [
+          "negro",
+          "adjetivo",
+          "Black"
+        ]
+      ]
+    },
+    {
+      "n": "Body Parts",
+      "p": [
+        [
+          "cabeza",
+          "la",
+          "Head"
+        ],
+        [
+          "ojo",
+          "el",
+          "Eye"
+        ],
+        [
+          "nariz",
+          "la",
+          "Nose"
+        ],
+        [
+          "oreja",
+          "la",
+          "Ear"
+        ],
+        [
+          "boca",
+          "la",
+          "Mouth"
+        ],
+        [
+          "mano",
+          "la",
+          "Hand"
+        ]
+      ]
+    },
+    {
+      "n": "Nuclear Family",
+      "p": [
+        [
+          "padre",
+          "el",
+          "Father"
+        ],
+        [
+          "madre",
+          "la",
+          "Mother"
+        ],
+        [
+          "hermano",
+          "el",
+          "Brother"
+        ],
+        [
+          "hermana",
+          "la",
+          "Sister"
+        ],
+        [
+          "hijo",
+          "el",
+          "Son"
+        ],
+        [
+          "hija",
+          "la",
+          "Daughter"
+        ]
+      ]
+    },
+    {
+      "n": "Vegetables",
+      "p": [
+        [
+          "patata",
+          "la",
+          "Potato"
+        ],
+        [
+          "cebolla",
+          "la",
+          "Onion"
+        ],
+        [
+          "ajo",
+          "el",
+          "Garlic"
+        ],
+        [
+          "calabaza vinatera",
+          "la",
+          "Bottle gourd"
+        ],
+        [
+          "plátano verde",
+          "el",
+          "Raw banana"
+        ],
+        [
+          "rábano",
+          "el",
+          "Radish"
+        ]
+      ]
+    },
+    {
+      "n": "Spices",
+      "p": [
+        [
+          "cúrcuma en polvo",
+          "la",
+          "Turmeric powder"
+        ],
+        [
+          "chile",
+          "el",
+          "Chili"
+        ],
+        [
+          "comino",
+          "el",
+          "Cumin"
+        ],
+        [
+          "cilantro",
+          "el",
+          "Coriander"
+        ],
+        [
+          "aceite",
+          "el",
+          "Oil"
+        ],
+        [
+          "sal",
+          "la",
+          "Salt"
+        ]
+      ]
+    },
+    {
+      "n": "Cooking Methods",
+      "p": [
+        [
+          "frito",
+          "adjetivo",
+          "Fried"
+        ],
+        [
+          "cocido",
+          "adjetivo",
+          "Cooked"
+        ],
+        [
+          "quemado",
+          "adjetivo",
+          "Burnt"
+        ],
+        [
+          "crudo",
+          "adjetivo",
+          "Raw"
+        ],
+        [
+          "fresco",
+          "adjetivo",
+          "Fresh"
+        ],
+        [
+          "aguado",
+          "adjetivo",
+          "Thin / watery"
+        ]
+      ]
+    },
+    {
+      "n": "Furniture",
+      "p": [
+        [
+          "armario",
+          "el",
+          "Wardrobe"
+        ],
+        [
+          "lámpara de mesa",
+          "la",
+          "Table lamp"
+        ],
+        [
+          "sofá",
+          "el",
+          "Sofa"
+        ],
+        [
+          "alfombra",
+          "la",
+          "Carpet"
+        ],
+        [
+          "cortina",
+          "la",
+          "Curtain"
+        ],
+        [
+          "lámpara de araña",
+          "la",
+          "Chandelier"
+        ]
+      ]
+    },
+    {
+      "n": "Rooms",
+      "p": [
+        [
+          "cocina",
+          "la",
+          "Kitchen"
+        ],
+        [
+          "baño",
+          "el",
+          "Bathroom"
+        ],
+        [
+          "sala de estar",
+          "la",
+          "Drawing room"
+        ],
+        [
+          "porche",
+          "el",
+          "Veranda"
+        ],
+        [
+          "azotea",
+          "la",
+          "Rooftop"
+        ],
+        [
+          "garaje",
+          "el",
+          "Garage"
+        ]
+      ]
+    },
+    {
+      "n": "Garden",
+      "p": [
+        [
+          "flor",
+          "la",
+          "Flower"
+        ],
+        [
+          "árbol",
+          "el",
+          "Tree"
+        ],
+        [
+          "césped",
+          "el",
+          "Grass"
+        ],
+        [
+          "enredadera",
+          "la",
+          "Vine"
+        ],
+        [
+          "semilla",
+          "la",
+          "Seed"
+        ],
+        [
+          "suelo",
+          "el",
+          "Soil"
+        ]
+      ]
+    },
+    {
+      "n": "Quantity Words",
+      "p": [
+        [
+          "una unidad",
+          "cantidad",
+          "One item"
+        ],
+        [
+          "dos unidades",
+          "cantidad",
+          "Two items"
+        ],
+        [
+          "varios",
+          "cantidad",
+          "Several"
+        ],
+        [
+          "muchos",
+          "cantidad",
+          "Many"
+        ],
+        [
+          "pocos",
+          "cantidad",
+          "Few"
+        ],
+        [
+          "todos",
+          "cantidad",
+          "All"
+        ]
+      ]
+    },
+    {
+      "n": "Directions",
+      "p": [
+        [
+          "norte",
+          "dirección",
+          "North"
+        ],
+        [
+          "sur",
+          "dirección",
+          "South"
+        ],
+        [
+          "este",
+          "dirección",
+          "East"
+        ],
+        [
+          "oeste",
+          "dirección",
+          "West"
+        ],
+        [
+          "arriba",
+          "dirección",
+          "Up"
+        ],
+        [
+          "abajo",
+          "dirección",
+          "Down"
+        ]
+      ]
+    },
+    {
+      "n": "More Animals",
+      "p": [
+        [
+          "elefante",
+          "el",
+          "Elephant"
+        ],
+        [
+          "tigre",
+          "el",
+          "Tiger"
+        ],
+        [
+          "león",
+          "el",
+          "Lion"
+        ],
+        [
+          "cuervo",
+          "el",
+          "Crow"
+        ],
+        [
+          "serpiente",
+          "la",
+          "Snake"
+        ],
+        [
+          "tortuga",
+          "la",
+          "Turtle"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Basics",
+      "p": [
+        [
+          "río",
+          "el",
+          "River"
+        ],
+        [
+          "mar",
+          "el",
+          "Sea"
+        ],
+        [
+          "cielo",
+          "el",
+          "Sky"
+        ],
+        [
+          "sol",
+          "el",
+          "Sun"
+        ],
+        [
+          "luna",
+          "la",
+          "Moon"
+        ],
+        [
+          "estrella",
+          "la",
+          "Star"
+        ]
+      ]
+    },
+    {
+      "n": "Generations",
+      "p": [
+        [
+          "abuelo",
+          "el",
+          "Grandfather"
+        ],
+        [
+          "abuela",
+          "la",
+          "Grandmother"
+        ],
+        [
+          "nieto",
+          "el",
+          "Grandson"
+        ],
+        [
+          "nieta",
+          "la",
+          "Granddaughter"
+        ],
+        [
+          "hijo",
+          "el",
+          "Son"
+        ],
+        [
+          "descendiente",
+          "el/la",
+          "Child / offspring"
+        ]
+      ]
+    },
+    {
+      "n": "Body Advanced",
+      "p": [
+        [
+          "espalda",
+          "la",
+          "Back"
+        ],
+        [
+          "cintura",
+          "la",
+          "Waist"
+        ],
+        [
+          "hombro",
+          "el",
+          "Shoulder"
+        ],
+        [
+          "rodilla",
+          "la",
+          "Knee"
+        ],
+        [
+          "pierna",
+          "la",
+          "Leg"
+        ],
+        [
+          "dedo",
+          "el",
+          "Finger"
+        ]
+      ]
+    },
+    {
+      "n": "Health",
+      "p": [
+        [
+          "medicamento",
+          "el",
+          "Medicine"
+        ],
+        [
+          "dolor",
+          "el",
+          "Pain"
+        ],
+        [
+          "fiebre",
+          "la",
+          "Fever"
+        ],
+        [
+          "tos",
+          "la",
+          "Cough"
+        ],
+        [
+          "resfriado",
+          "el",
+          "Cold"
+        ],
+        [
+          "malestar estomacal",
+          "el",
+          "Upset stomach"
+        ]
+      ]
+    },
+    {
+      "n": "Basic Emotions",
+      "p": [
+        [
+          "feliz",
+          "adjetivo",
+          "Happy"
+        ],
+        [
+          "triste",
+          "adjetivo",
+          "Sad"
+        ],
+        [
+          "miedo",
+          "el",
+          "Fear"
+        ],
+        [
+          "ira",
+          "la",
+          "Anger"
+        ],
+        [
+          "sorprendido",
+          "adjetivo",
+          "Surprised"
+        ],
+        [
+          "molesto",
+          "adjetivo",
+          "Annoyed"
+        ]
+      ]
+    },
+    {
+      "n": "Personality",
+      "p": [
+        [
+          "inteligente",
+          "adjetivo",
+          "Intelligent"
+        ],
+        [
+          "bondadoso",
+          "adjetivo",
+          "Kind-hearted"
+        ],
+        [
+          "codicioso",
+          "adjetivo",
+          "Greedy"
+        ],
+        [
+          "valiente",
+          "adjetivo",
+          "Brave"
+        ],
+        [
+          "perezoso",
+          "adjetivo",
+          "Lazy"
+        ],
+        [
+          "humilde",
+          "adjetivo",
+          "Humble"
+        ]
+      ]
+    },
+    {
+      "n": "Social Actions",
+      "p": [
+        [
+          "hablar",
+          "verbo",
+          "To talk"
+        ],
+        [
+          "escuchar",
+          "verbo",
+          "To listen"
+        ],
+        [
+          "ver",
+          "verbo",
+          "To see"
+        ],
+        [
+          "entender",
+          "verbo",
+          "To understand"
+        ],
+        [
+          "olvidar",
+          "verbo",
+          "To forget"
+        ],
+        [
+          "recordar",
+          "verbo",
+          "To remember"
+        ]
+      ]
+    },
+    {
+      "n": "School Life",
+      "p": [
+        [
+          "estudiar",
+          "verbo",
+          "To study"
+        ],
+        [
+          "escribir",
+          "verbo",
+          "To write"
+        ],
+        [
+          "clase",
+          "la",
+          "Class"
+        ],
+        [
+          "vacaciones",
+          "las",
+          "Holiday"
+        ],
+        [
+          "tarea",
+          "la",
+          "Homework"
+        ],
+        [
+          "lección",
+          "la",
+          "Lesson"
+        ]
+      ]
+    },
+    {
+      "n": "Office",
+      "p": [
+        [
+          "oficina",
+          "la",
+          "Office"
+        ],
+        [
+          "reunión",
+          "la",
+          "Meeting"
+        ],
+        [
+          "proyecto",
+          "el",
+          "Project"
+        ],
+        [
+          "fecha límite",
+          "la",
+          "Deadline"
+        ],
+        [
+          "jefe",
+          "el",
+          "Boss"
+        ],
+        [
+          "colega",
+          "el/la",
+          "Colleague"
+        ]
+      ]
+    },
+    {
+      "n": "Technology",
+      "p": [
+        [
+          "computadora",
+          "la",
+          "Computer"
+        ],
+        [
+          "internet",
+          "el",
+          "Internet"
+        ],
+        [
+          "sitio web",
+          "el",
+          "Website"
+        ],
+        [
+          "correo electrónico",
+          "el",
+          "Email"
+        ],
+        [
+          "contraseña",
+          "la",
+          "Password"
+        ],
+        [
+          "pantalla",
+          "la",
+          "Screen"
+        ]
+      ]
+    },
+    {
+      "n": "Communication",
+      "p": [
+        [
+          "carta",
+          "la",
+          "Letter"
+        ],
+        [
+          "noticias",
+          "las",
+          "News"
+        ],
+        [
+          "mensaje",
+          "el",
+          "Message"
+        ],
+        [
+          "llamada telefónica",
+          "la",
+          "Phone call"
+        ],
+        [
+          "videollamada",
+          "la",
+          "Video call"
+        ],
+        [
+          "aviso",
+          "el",
+          "Notice"
+        ]
+      ]
+    },
+    {
+      "n": "Skilled Professions",
+      "p": [
+        [
+          "médico",
+          "el",
+          "Doctor"
+        ],
+        [
+          "ingeniero",
+          "el",
+          "Engineer"
+        ],
+        [
+          "abogado",
+          "el",
+          "Lawyer"
+        ],
+        [
+          "enfermero",
+          "el",
+          "Nurse"
+        ],
+        [
+          "artista",
+          "el/la",
+          "Artist"
+        ],
+        [
+          "escritor",
+          "el",
+          "Writer"
+        ]
+      ]
+    },
+    {
+      "n": "Government",
+      "p": [
+        [
+          "gobierno",
+          "el",
+          "Government"
+        ],
+        [
+          "elección",
+          "la",
+          "Election"
+        ],
+        [
+          "voto",
+          "el",
+          "Vote"
+        ],
+        [
+          "presidente",
+          "el",
+          "President"
+        ],
+        [
+          "ministro",
+          "el",
+          "Minister"
+        ],
+        [
+          "parlamento",
+          "el",
+          "Parliament"
+        ]
+      ]
+    },
+    {
+      "n": "Safety",
+      "p": [
+        [
+          "robo",
+          "el",
+          "Theft"
+        ],
+        [
+          "accidente",
+          "el",
+          "Accident"
+        ],
+        [
+          "emergencia",
+          "la",
+          "Emergency"
+        ],
+        [
+          "seguridad",
+          "la",
+          "Safety"
+        ],
+        [
+          "rescate",
+          "el",
+          "Rescue"
+        ],
+        [
+          "estado de alerta",
+          "el",
+          "Alertness"
+        ]
+      ]
+    },
+    {
+      "n": "Trade",
+      "p": [
+        [
+          "negocio",
+          "el",
+          "Business"
+        ],
+        [
+          "tendero",
+          "el",
+          "Shopkeeper"
+        ],
+        [
+          "comprador",
+          "el",
+          "Buyer"
+        ],
+        [
+          "vendedor",
+          "el",
+          "Seller"
+        ],
+        [
+          "precio",
+          "el",
+          "Price"
+        ],
+        [
+          "acuerdo",
+          "el",
+          "Agreement"
+        ]
+      ]
+    },
+    {
+      "n": "Banking",
+      "p": [
+        [
+          "dinero",
+          "el",
+          "Money"
+        ],
+        [
+          "banco",
+          "el",
+          "Bank"
+        ],
+        [
+          "cuenta",
+          "la",
+          "Account"
+        ],
+        [
+          "retiro",
+          "el",
+          "Withdrawal"
+        ],
+        [
+          "depósito",
+          "el",
+          "Deposit"
+        ],
+        [
+          "contabilidad",
+          "la",
+          "Accounting"
+        ]
+      ]
+    },
+    {
+      "n": "Landforms",
+      "p": [
+        [
+          "isla",
+          "la",
+          "Island"
+        ],
+        [
+          "cascada",
+          "la",
+          "Waterfall"
+        ],
+        [
+          "lago",
+          "el",
+          "Lake"
+        ],
+        [
+          "meseta",
+          "la",
+          "Plateau"
+        ],
+        [
+          "costa",
+          "la",
+          "Coast"
+        ],
+        [
+          "estrecho",
+          "el",
+          "Strait"
+        ]
+      ]
+    },
+    {
+      "n": "Places",
+      "p": [
+        [
+          "India",
+          "nombre propio",
+          "India"
+        ],
+        [
+          "Bangladés",
+          "nombre propio",
+          "Bangladesh"
+        ],
+        [
+          "Daca",
+          "nombre propio",
+          "Dhaka"
+        ],
+        [
+          "Calcuta",
+          "nombre propio",
+          "Kolkata"
+        ],
+        [
+          "Londres",
+          "nombre propio",
+          "London"
+        ],
+        [
+          "Nueva York",
+          "nombre propio",
+          "New York"
+        ]
+      ]
+    },
+    {
+      "n": "Worship",
+      "p": [
+        [
+          "templo",
+          "el",
+          "Temple"
+        ],
+        [
+          "mezquita",
+          "la",
+          "Mosque"
+        ],
+        [
+          "iglesia",
+          "la",
+          "Church"
+        ],
+        [
+          "oración",
+          "la",
+          "Prayer"
+        ],
+        [
+          "religión",
+          "la",
+          "Religion"
+        ],
+        [
+          "adoración",
+          "la",
+          "Worship"
+        ]
+      ]
+    },
+    {
+      "n": "Festivals",
+      "p": [
+        [
+          "ceremonia religiosa",
+          "la",
+          "Worship ceremony"
+        ],
+        [
+          "Eid",
+          "el",
+          "Eid"
+        ],
+        [
+          "Navidad",
+          "la",
+          "Christmas"
+        ],
+        [
+          "Año Nuevo",
+          "el",
+          "New Year"
+        ],
+        [
+          "fuegos artificiales",
+          "los",
+          "Fireworks"
+        ],
+        [
+          "ceremonia",
+          "la",
+          "Ceremony"
+        ]
+      ]
+    },
+    {
+      "n": "Creativity",
+      "p": [
+        [
+          "imagen",
+          "la",
+          "Picture"
+        ],
+        [
+          "dibujar",
+          "verbo",
+          "To draw"
+        ],
+        [
+          "canción",
+          "la",
+          "Song"
+        ],
+        [
+          "tocar un instrumento",
+          "verbo",
+          "To play instrument"
+        ],
+        [
+          "bailar",
+          "verbo",
+          "To dance"
+        ],
+        [
+          "crear",
+          "verbo",
+          "To create"
+        ]
+      ]
+    },
+    {
+      "n": "Taste and Texture",
+      "p": [
+        [
+          "pegajoso",
+          "adjetivo",
+          "Sticky"
+        ],
+        [
+          "agrio",
+          "adjetivo",
+          "Sour"
+        ],
+        [
+          "salado",
+          "adjetivo",
+          "Salty"
+        ],
+        [
+          "picante",
+          "adjetivo",
+          "Spicy"
+        ],
+        [
+          "suave",
+          "adjetivo",
+          "Soft"
+        ],
+        [
+          "duro",
+          "adjetivo",
+          "Hard"
+        ]
+      ]
+    },
+    {
+      "n": "Construction",
+      "p": [
+        [
+          "ladrillo",
+          "el",
+          "Brick"
+        ],
+        [
+          "cemento",
+          "el",
+          "Cement"
+        ],
+        [
+          "arena",
+          "la",
+          "Sand"
+        ],
+        [
+          "hierro",
+          "el",
+          "Iron"
+        ],
+        [
+          "madera",
+          "la",
+          "Wood"
+        ],
+        [
+          "pintura",
+          "la",
+          "Paint"
+        ]
+      ]
+    },
+    {
+      "n": "Senses",
+      "p": [
+        [
+          "olfato",
+          "el",
+          "Smell"
+        ],
+        [
+          "gusto",
+          "el",
+          "Taste"
+        ],
+        [
+          "tacto",
+          "el",
+          "Touch"
+        ],
+        [
+          "sonido",
+          "el",
+          "Sound"
+        ],
+        [
+          "vista",
+          "la",
+          "Sight"
+        ],
+        [
+          "oído",
+          "el",
+          "Hearing"
+        ]
+      ]
+    },
+    {
+      "n": "Travel",
+      "p": [
+        [
+          "boleto",
+          "el",
+          "Ticket"
+        ],
+        [
+          "pasaporte",
+          "el",
+          "Passport"
+        ],
+        [
+          "visa",
+          "la",
+          "Visa"
+        ],
+        [
+          "hotel",
+          "el",
+          "Hotel"
+        ],
+        [
+          "equipaje",
+          "el",
+          "Luggage"
+        ],
+        [
+          "viaje",
+          "el",
+          "Journey"
+        ]
+      ]
+    },
+    {
+      "n": "Sports",
+      "p": [
+        [
+          "juego",
+          "el",
+          "Game"
+        ],
+        [
+          "críquet",
+          "el",
+          "Cricket"
+        ],
+        [
+          "fútbol",
+          "el",
+          "Football"
+        ],
+        [
+          "equipo",
+          "el",
+          "Team"
+        ],
+        [
+          "competencia",
+          "la",
+          "Competition"
+        ],
+        [
+          "campeón",
+          "el",
+          "Champion"
+        ]
+      ]
+    },
+    {
+      "n": "Instruments",
+      "p": [
+        [
+          "tabla",
+          "la",
+          "Tabla"
+        ],
+        [
+          "armonio",
+          "el",
+          "Harmonium"
+        ],
+        [
+          "flauta",
+          "la",
+          "Flute"
+        ],
+        [
+          "sitar",
+          "el",
+          "Sitar"
+        ],
+        [
+          "tambor",
+          "el",
+          "Drum"
+        ],
+        [
+          "violín",
+          "el",
+          "Violin"
+        ]
+      ]
+    },
+    {
+      "n": "Agriculture",
+      "p": [
+        [
+          "cultivo",
+          "el",
+          "Cultivation"
+        ],
+        [
+          "cosecha",
+          "la",
+          "Crop"
+        ],
+        [
+          "tierra",
+          "la",
+          "Land"
+        ],
+        [
+          "riego",
+          "el",
+          "Irrigation"
+        ],
+        [
+          "agricultura",
+          "la",
+          "Agriculture"
+        ],
+        [
+          "recolección",
+          "la",
+          "Harvest"
+        ]
+      ]
+    },
+    {
+      "n": "Measurements",
+      "p": [
+        [
+          "longitud",
+          "la",
+          "Length"
+        ],
+        [
+          "anchura",
+          "la",
+          "Width"
+        ],
+        [
+          "altura",
+          "la",
+          "Height"
+        ],
+        [
+          "peso",
+          "el",
+          "Weight"
+        ],
+        [
+          "volumen",
+          "el",
+          "Volume"
+        ],
+        [
+          "temperatura",
+          "la",
+          "Temperature"
+        ]
+      ]
+    },
+    {
+      "n": "Food Prep",
+      "p": [
+        [
+          "mezclar",
+          "verbo",
+          "To mix"
+        ],
+        [
+          "cortar",
+          "verbo",
+          "To cut"
+        ],
+        [
+          "triturar",
+          "verbo",
+          "To mash"
+        ],
+        [
+          "colar",
+          "verbo",
+          "To strain"
+        ],
+        [
+          "cuajar",
+          "verbo",
+          "To set"
+        ],
+        [
+          "calentar",
+          "verbo",
+          "To heat"
+        ]
+      ]
+    },
+    {
+      "n": "Social Issues",
+      "p": [
+        [
+          "pobreza",
+          "la",
+          "Poverty"
+        ],
+        [
+          "desempleo",
+          "el",
+          "Unemployment"
+        ],
+        [
+          "educación",
+          "la",
+          "Education"
+        ],
+        [
+          "salud",
+          "la",
+          "Health"
+        ],
+        [
+          "medio ambiente",
+          "el",
+          "Environment"
+        ],
+        [
+          "contaminación",
+          "la",
+          "Pollution"
+        ]
+      ]
+    },
+    {
+      "n": "Fitness",
+      "p": [
+        [
+          "ejercicio",
+          "el",
+          "Exercise"
+        ],
+        [
+          "carrera",
+          "la",
+          "Running"
+        ],
+        [
+          "natación",
+          "la",
+          "Swimming"
+        ],
+        [
+          "gimnasio",
+          "el",
+          "Gym"
+        ],
+        [
+          "yoga",
+          "el",
+          "Yoga"
+        ],
+        [
+          "culturismo",
+          "el",
+          "Bodybuilding"
+        ]
+      ]
+    },
+    {
+      "n": "Maritime",
+      "p": [
+        [
+          "barco",
+          "el",
+          "Ship"
+        ],
+        [
+          "marinero",
+          "el",
+          "Sailor"
+        ],
+        [
+          "puerto",
+          "el",
+          "Port"
+        ],
+        [
+          "ancla",
+          "el",
+          "Anchor"
+        ],
+        [
+          "marea",
+          "la",
+          "Tide"
+        ],
+        [
+          "faro",
+          "el",
+          "Lighthouse"
+        ]
+      ]
+    },
+    {
+      "n": "Cinema",
+      "p": [
+        [
+          "cine",
+          "el",
+          "Cinema"
+        ],
+        [
+          "película",
+          "la",
+          "Film"
+        ],
+        [
+          "actor",
+          "el",
+          "Actor"
+        ],
+        [
+          "actriz",
+          "la",
+          "Actress"
+        ],
+        [
+          "director",
+          "el",
+          "Director"
+        ],
+        [
+          "guion",
+          "el",
+          "Screenplay"
+        ]
+      ]
+    },
+    {
+      "n": "Science",
+      "p": [
+        [
+          "laboratorio",
+          "el",
+          "Laboratory"
+        ],
+        [
+          "átomo",
+          "el",
+          "Atom"
+        ],
+        [
+          "molécula",
+          "la",
+          "Molecule"
+        ],
+        [
+          "energía",
+          "la",
+          "Energy"
+        ],
+        [
+          "radiación",
+          "la",
+          "Radiation"
+        ],
+        [
+          "experimento",
+          "el",
+          "Experiment"
+        ]
+      ]
+    },
+    {
+      "n": "Politics",
+      "p": [
+        [
+          "democracia",
+          "la",
+          "Democracy"
+        ],
+        [
+          "dictadura",
+          "la",
+          "Dictatorship"
+        ],
+        [
+          "revolución",
+          "la",
+          "Revolution"
+        ],
+        [
+          "reforma",
+          "la",
+          "Reform"
+        ],
+        [
+          "resistencia",
+          "la",
+          "Resistance"
+        ],
+        [
+          "movimiento",
+          "el",
+          "Movement"
+        ]
+      ]
+    },
+    {
+      "n": "Economics",
+      "p": [
+        [
+          "producción",
+          "la",
+          "Production"
+        ],
+        [
+          "consumo",
+          "el",
+          "Consumption"
+        ],
+        [
+          "comercialización",
+          "la",
+          "Marketing"
+        ],
+        [
+          "exportación",
+          "la",
+          "Export"
+        ],
+        [
+          "importación",
+          "la",
+          "Import"
+        ],
+        [
+          "inflación",
+          "la",
+          "Inflation"
+        ]
+      ]
+    },
+    {
+      "n": "Environment",
+      "p": [
+        [
+          "clima",
+          "el",
+          "Climate"
+        ],
+        [
+          "deforestación",
+          "la",
+          "Deforestation"
+        ],
+        [
+          "biodiversidad",
+          "la",
+          "Biodiversity"
+        ],
+        [
+          "ecosistema",
+          "el",
+          "Ecosystem"
+        ],
+        [
+          "sostenible",
+          "adjetivo",
+          "Sustainable"
+        ],
+        [
+          "reforestación",
+          "la",
+          "Afforestation"
+        ]
+      ]
+    },
+    {
+      "n": "History",
+      "p": [
+        [
+          "antiguo",
+          "adjetivo",
+          "Ancient"
+        ],
+        [
+          "arqueología",
+          "la",
+          "Archaeology"
+        ],
+        [
+          "civilización",
+          "la",
+          "Civilization"
+        ],
+        [
+          "dinastía",
+          "la",
+          "Dynasty"
+        ],
+        [
+          "lucha por la independencia",
+          "la",
+          "Independence struggle"
+        ],
+        [
+          "monumento",
+          "el",
+          "Monument"
+        ]
+      ]
+    },
+    {
+      "n": "Culture",
+      "p": [
+        [
+          "patrimonio",
+          "el",
+          "Heritage"
+        ],
+        [
+          "costumbre",
+          "la",
+          "Custom"
+        ],
+        [
+          "tradición",
+          "la",
+          "Tradition"
+        ],
+        [
+          "cultura popular",
+          "la",
+          "Folk culture"
+        ],
+        [
+          "ritual",
+          "el",
+          "Ritual"
+        ],
+        [
+          "armonía",
+          "la",
+          "Harmony / unison"
+        ]
+      ]
+    },
+    {
+      "n": "Linguistics",
+      "p": [
+        [
+          "gramática",
+          "la",
+          "Grammar"
+        ],
+        [
+          "oración",
+          "la",
+          "Sentence"
+        ],
+        [
+          "letra o carácter",
+          "la/el",
+          "Letter / character"
+        ],
+        [
+          "significado",
+          "el",
+          "Meaning"
+        ],
+        [
+          "pronunciación",
+          "la",
+          "Pronunciation"
+        ],
+        [
+          "idioma",
+          "el",
+          "Language"
+        ]
+      ]
+    },
+    {
+      "n": "In-Laws",
+      "p": [
+        [
+          "suegro",
+          "el",
+          "Father-in-law"
+        ],
+        [
+          "suegra",
+          "la",
+          "Mother-in-law"
+        ],
+        [
+          "cuñado",
+          "el",
+          "Husband's younger brother"
+        ],
+        [
+          "cuñada",
+          "la",
+          "Husband's sister"
+        ],
+        [
+          "tío paterno",
+          "el",
+          "Father's elder brother / paternal uncle"
+        ],
+        [
+          "nuera",
+          "la",
+          "Daughter-in-law"
+        ]
+      ]
+    },
+    {
+      "n": "Internal Organs",
+      "p": [
+        [
+          "hígado",
+          "el",
+          "Liver"
+        ],
+        [
+          "riñón",
+          "el",
+          "Kidney"
+        ],
+        [
+          "músculo",
+          "el",
+          "Muscle"
+        ],
+        [
+          "articulación",
+          "la",
+          "Joint"
+        ],
+        [
+          "enfermedad",
+          "la",
+          "Disease"
+        ],
+        [
+          "remedio",
+          "el",
+          "Remedy"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Cooking",
+      "p": [
+        [
+          "mezcla de especias",
+          "la",
+          "Spice mix"
+        ],
+        [
+          "verduras al curry",
+          "las",
+          "Curry vegetables"
+        ],
+        [
+          "guiso caldoso",
+          "el",
+          "Watery curry"
+        ],
+        [
+          "asado",
+          "adjetivo",
+          "Roasted / browned"
+        ],
+        [
+          "hervido",
+          "adjetivo",
+          "Boiled"
+        ],
+        [
+          "chutney",
+          "el",
+          "Chutney"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Dress",
+      "p": [
+        [
+          "sari",
+          "el",
+          "Sari"
+        ],
+        [
+          "dhoti",
+          "el",
+          "Traditional dhoti"
+        ],
+        [
+          "camiseta interior",
+          "la",
+          "Undershirt / vest"
+        ],
+        [
+          "prenda superior",
+          "la",
+          "Upper garment"
+        ],
+        [
+          "pañuelo o velo",
+          "el",
+          "Scarf / veil"
+        ],
+        [
+          "lungui",
+          "el",
+          "Lungi"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Crafts",
+      "p": [
+        [
+          "alfarería",
+          "la",
+          "Pottery"
+        ],
+        [
+          "telar manual",
+          "el",
+          "Handloom"
+        ],
+        [
+          "tejido",
+          "el",
+          "Weaving"
+        ],
+        [
+          "tejido jamdani",
+          "el",
+          "Jamdani weaving"
+        ],
+        [
+          "bordado nakshi",
+          "el",
+          "Nakshi embroidery"
+        ],
+        [
+          "muselina",
+          "la",
+          "Muslin"
+        ]
+      ]
+    },
+    {
+      "n": "Severe Weather",
+      "p": [
+        [
+          "rayo",
+          "el",
+          "Lightning"
+        ],
+        [
+          "ciclón",
+          "el",
+          "Cyclone"
+        ],
+        [
+          "niebla",
+          "la",
+          "Fog / mist"
+        ],
+        [
+          "nevada",
+          "la",
+          "Snowfall"
+        ],
+        [
+          "terremoto",
+          "el",
+          "Earthquake"
+        ],
+        [
+          "inundación",
+          "la",
+          "Flood"
+        ]
+      ]
+    },
+    {
+      "n": "Wildlife",
+      "p": [
+        [
+          "chacal",
+          "el",
+          "Jackal"
+        ],
+        [
+          "cocodrilo",
+          "el",
+          "Crocodile"
+        ],
+        [
+          "ciervo",
+          "el",
+          "Deer"
+        ],
+        [
+          "mono",
+          "el",
+          "Monkey"
+        ],
+        [
+          "cobra",
+          "la",
+          "Cobra"
+        ],
+        [
+          "mangosta",
+          "la",
+          "Mongoose"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Geography",
+      "p": [
+        [
+          "desierto",
+          "el",
+          "Desert"
+        ],
+        [
+          "isla fluvial",
+          "la",
+          "Riverine island"
+        ],
+        [
+          "canal",
+          "el",
+          "Canal"
+        ],
+        [
+          "humedal",
+          "el",
+          "Wetland / lake"
+        ],
+        [
+          "embalse",
+          "el",
+          "Reservoir"
+        ],
+        [
+          "valle",
+          "el",
+          "Valley"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Jobs",
+      "p": [
+        [
+          "artesano",
+          "el",
+          "Artisan"
+        ],
+        [
+          "albañil",
+          "el",
+          "Mason"
+        ],
+        [
+          "pescador",
+          "el",
+          "Fisherman"
+        ],
+        [
+          "agricultor",
+          "el",
+          "Farmer"
+        ],
+        [
+          "comerciante",
+          "el",
+          "Merchant"
+        ],
+        [
+          "arquitecto",
+          "el",
+          "Architect"
+        ]
+      ]
+    },
+    {
+      "n": "Commerce",
+      "p": [
+        [
+          "ganancia",
+          "la",
+          "Profit"
+        ],
+        [
+          "pérdida",
+          "la",
+          "Loss"
+        ],
+        [
+          "transacción",
+          "la",
+          "Transaction"
+        ],
+        [
+          "inversión",
+          "la",
+          "Investment"
+        ],
+        [
+          "deuda o el préstamo",
+          "la",
+          "Debt / loan"
+        ],
+        [
+          "ahorros",
+          "los",
+          "Savings"
+        ]
+      ]
+    },
+    {
+      "n": "Social Relations",
+      "p": [
+        [
+          "respeto",
+          "el",
+          "Respect"
+        ],
+        [
+          "falta de respeto",
+          "la",
+          "Disrespect"
+        ],
+        [
+          "confianza",
+          "la",
+          "Trust"
+        ],
+        [
+          "empatía",
+          "la",
+          "Empathy"
+        ],
+        [
+          "celos",
+          "los",
+          "Jealousy"
+        ],
+        [
+          "arrogancia",
+          "la",
+          "Arrogance"
+        ]
+      ]
+    },
+    {
+      "n": "Justice",
+      "p": [
+        [
+          "sentencia",
+          "la",
+          "Judgment"
+        ],
+        [
+          "tribunal",
+          "el",
+          "Court"
+        ],
+        [
+          "ley",
+          "la",
+          "Law"
+        ],
+        [
+          "testigo",
+          "el/la",
+          "Witness"
+        ],
+        [
+          "prisionero",
+          "el",
+          "Prisoner"
+        ],
+        [
+          "castigo",
+          "el",
+          "Punishment"
+        ]
+      ]
+    },
+    {
+      "n": "Seasons",
+      "p": [
+        [
+          "primavera",
+          "la",
+          "Spring"
+        ],
+        [
+          "verano",
+          "el",
+          "Summer"
+        ],
+        [
+          "monzón",
+          "el",
+          "Monsoon"
+        ],
+        [
+          "otoño",
+          "el",
+          "Autumn"
+        ],
+        [
+          "otoño tardío",
+          "el",
+          "Pre-winter"
+        ],
+        [
+          "invierno",
+          "el",
+          "Winter"
+        ]
+      ]
+    },
+    {
+      "n": "Deep Emotions",
+      "p": [
+        [
+          "alegría",
+          "la",
+          "Joy"
+        ],
+        [
+          "melancolía",
+          "la",
+          "Melancholy"
+        ],
+        [
+          "ansiedad",
+          "la",
+          "Anxiety"
+        ],
+        [
+          "terror o pánico",
+          "el",
+          "Terror / panic"
+        ],
+        [
+          "arrepentimiento",
+          "el",
+          "Regret"
+        ],
+        [
+          "orgullo herido",
+          "el",
+          "Offended pride"
+        ]
+      ]
+    },
+    {
+      "n": "Core Values",
+      "p": [
+        [
+          "libertad",
+          "la",
+          "Freedom"
+        ],
+        [
+          "verdad",
+          "la",
+          "Truth"
+        ],
+        [
+          "falsedad",
+          "la",
+          "Falsehood"
+        ],
+        [
+          "justicia",
+          "la",
+          "Justice"
+        ],
+        [
+          "injusticia",
+          "la",
+          "Injustice"
+        ],
+        [
+          "deber",
+          "el",
+          "Duty"
+        ]
+      ]
+    },
+    {
+      "n": "Literary Nature",
+      "p": [
+        [
+          "naturaleza",
+          "la",
+          "Nature"
+        ],
+        [
+          "bosque",
+          "el",
+          "Forest / woodland"
+        ],
+        [
+          "horizonte",
+          "el",
+          "Horizon"
+        ],
+        [
+          "noche",
+          "la",
+          "Night (literary)"
+        ],
+        [
+          "atardecer",
+          "el",
+          "Dusk / evening"
+        ],
+        [
+          "madrugada",
+          "la",
+          "Early morning"
+        ]
+      ]
+    },
+    {
+      "n": "Literature Forms",
+      "p": [
+        [
+          "poesía",
+          "la",
+          "Poetry"
+        ],
+        [
+          "novela",
+          "la",
+          "Novel"
+        ],
+        [
+          "obra de teatro",
+          "la",
+          "Drama / play"
+        ],
+        [
+          "ensayo",
+          "el",
+          "Essay"
+        ],
+        [
+          "prosa",
+          "la",
+          "Prose"
+        ],
+        [
+          "verso",
+          "el",
+          "Verse"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Register",
+      "p": [
+        [
+          "presencia",
+          "la",
+          "Presence"
+        ],
+        [
+          "ausencia",
+          "la",
+          "Absence"
+        ],
+        [
+          "consentimiento",
+          "el",
+          "Consent"
+        ],
+        [
+          "disenso",
+          "el",
+          "Dissent"
+        ],
+        [
+          "convocatoria",
+          "la",
+          "Summons / call"
+        ],
+        [
+          "rechazo",
+          "el",
+          "Rejection"
+        ]
+      ]
+    },
+    {
+      "n": "Journalism",
+      "p": [
+        [
+          "noticias",
+          "las",
+          "News"
+        ],
+        [
+          "editor",
+          "el",
+          "Editor"
+        ],
+        [
+          "informe",
+          "el",
+          "Report"
+        ],
+        [
+          "declaración",
+          "la",
+          "Statement"
+        ],
+        [
+          "comentario",
+          "el",
+          "Commentary"
+        ],
+        [
+          "entrevista",
+          "la",
+          "Interview"
+        ]
+      ]
+    },
+    {
+      "n": "Academic",
+      "p": [
+        [
+          "investigación",
+          "la",
+          "Research"
+        ],
+        [
+          "teoría",
+          "la",
+          "Theory"
+        ],
+        [
+          "prueba",
+          "la",
+          "Evidence / proof"
+        ],
+        [
+          "observación",
+          "la",
+          "Observation"
+        ],
+        [
+          "análisis",
+          "el",
+          "Analysis"
+        ],
+        [
+          "síntesis",
+          "la",
+          "Synthesis"
+        ]
+      ]
+    },
+    {
+      "n": "Poetic Words",
+      "p": [
+        [
+          "firmamento",
+          "el",
+          "Sky (poetic)"
+        ],
+        [
+          "oscuridad",
+          "la",
+          "Darkness"
+        ],
+        [
+          "rayo de luz",
+          "el",
+          "Ray of light"
+        ],
+        [
+          "luna",
+          "la",
+          "Moon (poetic)"
+        ],
+        [
+          "alba rojiza",
+          "el",
+          "Dawn / reddish"
+        ],
+        [
+          "luz",
+          "la",
+          "Light"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Connectors",
+      "p": [
+        [
+          "por lo tanto",
+          "conector",
+          "Therefore"
+        ],
+        [
+          "en consecuencia",
+          "conector",
+          "Accordingly"
+        ],
+        [
+          "sistemático",
+          "adjetivo",
+          "Systematic"
+        ],
+        [
+          "indispensable",
+          "adjetivo",
+          "Indispensable"
+        ],
+        [
+          "por ahora",
+          "adverbio",
+          "For now / temporarily"
+        ],
+        [
+          "inmediatamente",
+          "adverbio",
+          "Immediately"
+        ]
+      ]
+    },
+    {
+      "n": "Sophisticated Adj.",
+      "p": [
+        [
+          "ininterrumpido",
+          "adjetivo",
+          "Uninterrupted"
+        ],
+        [
+          "ilimitado",
+          "adjetivo",
+          "Limitless / boundless"
+        ],
+        [
+          "invisible",
+          "adjetivo",
+          "Invisible"
+        ],
+        [
+          "infinito",
+          "adjetivo",
+          "Infinite"
+        ],
+        [
+          "auténtico",
+          "adjetivo",
+          "Natural / genuine"
+        ],
+        [
+          "sin obstáculos",
+          "frase",
+          "Unhindered"
+        ]
+      ]
+    },
+    {
+      "n": "Philosophy",
+      "p": [
+        [
+          "existencia",
+          "la",
+          "Existence"
+        ],
+        [
+          "conciencia",
+          "la",
+          "Consciousness"
+        ],
+        [
+          "conocimiento",
+          "el",
+          "Knowledge"
+        ],
+        [
+          "ignorancia",
+          "la",
+          "Ignorance"
+        ],
+        [
+          "liberación",
+          "la",
+          "Liberation"
+        ],
+        [
+          "servidumbre",
+          "la",
+          "Bondage"
+        ]
+      ]
+    },
+    {
+      "n": "Time Concepts",
+      "p": [
+        [
+          "momento",
+          "el",
+          "Moment"
+        ],
+        [
+          "en un abrir y cerrar de ojos",
+          "expresión",
+          "Blink of an eye"
+        ],
+        [
+          "época",
+          "la",
+          "Era / epoch"
+        ],
+        [
+          "pasado",
+          "el",
+          "Past"
+        ],
+        [
+          "eternidad",
+          "la",
+          "Eternity"
+        ],
+        [
+          "fugaz",
+          "adjetivo",
+          "Momentary / fleeting"
+        ]
+      ]
+    },
+    {
+      "n": "Mathematics",
+      "p": [
+        [
+          "suma",
+          "la",
+          "Addition"
+        ],
+        [
+          "resta",
+          "la",
+          "Subtraction"
+        ],
+        [
+          "multiplicación",
+          "la",
+          "Multiplication"
+        ],
+        [
+          "división",
+          "la",
+          "Division"
+        ],
+        [
+          "ecuación",
+          "la",
+          "Equation"
+        ],
+        [
+          "geometría",
+          "la",
+          "Geometry"
+        ]
+      ]
+    },
+    {
+      "n": "Music and Arts",
+      "p": [
+        [
+          "melodía o nota",
+          "la",
+          "Melody / note"
+        ],
+        [
+          "ritmo",
+          "el",
+          "Rhythm / beat"
+        ],
+        [
+          "interpretación instrumental",
+          "la",
+          "Instrumental performance"
+        ],
+        [
+          "música",
+          "la",
+          "Music"
+        ],
+        [
+          "danza",
+          "la",
+          "Dance"
+        ],
+        [
+          "recitación",
+          "la",
+          "Recitation"
+        ]
+      ]
+    },
+    {
+      "n": "Descriptive Compounds",
+      "p": [
+        [
+          "rostro sonriente",
+          "el",
+          "Smiling face"
+        ],
+        [
+          "lloroso",
+          "adjetivo",
+          "Tearful"
+        ],
+        [
+          "agradable o pintoresco",
+          "adjetivo",
+          "Pleasant / scenic"
+        ],
+        [
+          "inaccesible",
+          "adjetivo",
+          "Inaccessible"
+        ],
+        [
+          "fácilmente disponible",
+          "expresión",
+          "Easily available"
+        ],
+        [
+          "escaso",
+          "adjetivo",
+          "Rare / scarce"
+        ]
+      ]
+    },
+    {
+      "n": "Negative Prefixes",
+      "p": [
+        [
+          "no autorizado",
+          "adjetivo",
+          "Unauthorized"
+        ],
+        [
+          "innecesario",
+          "adjetivo",
+          "Unnecessary"
+        ],
+        [
+          "deshonesto",
+          "adjetivo",
+          "Dishonest"
+        ],
+        [
+          "desagradecido",
+          "adjetivo",
+          "Ungrateful"
+        ],
+        [
+          "irreal",
+          "adjetivo",
+          "Unreal"
+        ],
+        [
+          "inflexible",
+          "adjetivo",
+          "Unyielding"
+        ]
+      ]
+    },
+    {
+      "n": "Rise and Fall",
+      "p": [
+        [
+          "derrota",
+          "la",
+          "Defeat / downfall"
+        ],
+        [
+          "ascenso",
+          "el",
+          "Ascension / rise"
+        ],
+        [
+          "declive",
+          "el",
+          "Fall / decline"
+        ],
+        [
+          "resurgimiento",
+          "el",
+          "Revival"
+        ],
+        [
+          "degeneración",
+          "la",
+          "Degeneration"
+        ],
+        [
+          "progreso",
+          "el",
+          "Progress / improvement"
+        ]
+      ]
+    },
+    {
+      "n": "Breakfast",
+      "p": [
+        [
+          "desayuno",
+          "el",
+          "Breakfast"
+        ],
+        [
+          "pan plano",
+          "el",
+          "Flatbread"
+        ],
+        [
+          "arroz inflado",
+          "el",
+          "Puffed rice"
+        ],
+        [
+          "mantequilla",
+          "la",
+          "Butter"
+        ],
+        [
+          "miel",
+          "la",
+          "Honey"
+        ],
+        [
+          "mermelada",
+          "la",
+          "Jam"
+        ]
+      ]
+    },
+    {
+      "n": "Desserts",
+      "p": [
+        [
+          "arroz con leche",
+          "el",
+          "Rice pudding"
+        ],
+        [
+          "rasgula",
+          "la",
+          "Rasgulla"
+        ],
+        [
+          "sandesh",
+          "el",
+          "Sandesh"
+        ],
+        [
+          "pastel de arroz",
+          "el",
+          "Rice cake"
+        ],
+        [
+          "kheer",
+          "el",
+          "Kheer"
+        ],
+        [
+          "helado",
+          "el",
+          "Ice cream"
+        ]
+      ]
+    },
+    {
+      "n": "Seafood",
+      "p": [
+        [
+          "hilsa",
+          "la",
+          "Hilsa"
+        ],
+        [
+          "langostino",
+          "el",
+          "Prawn"
+        ],
+        [
+          "cangrejo",
+          "el",
+          "Crab"
+        ],
+        [
+          "ostra",
+          "la",
+          "Oyster"
+        ],
+        [
+          "atún",
+          "el",
+          "Tuna"
+        ],
+        [
+          "pescado seco",
+          "el",
+          "Dried fish"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Actions",
+      "p": [
+        [
+          "lavar",
+          "verbo",
+          "To wash"
+        ],
+        [
+          "remojar",
+          "verbo",
+          "To soak"
+        ],
+        [
+          "hervir",
+          "verbo",
+          "To boil"
+        ],
+        [
+          "asar",
+          "verbo",
+          "To roast"
+        ],
+        [
+          "servir",
+          "verbo",
+          "Serving"
+        ],
+        [
+          "probar",
+          "verbo",
+          "To taste"
+        ]
+      ]
+    },
+    {
+      "n": "Bathroom",
+      "p": [
+        [
+          "jabón",
+          "el",
+          "Soap"
+        ],
+        [
+          "toalla",
+          "la",
+          "Towel"
+        ],
+        [
+          "cepillo",
+          "el",
+          "Brush"
+        ],
+        [
+          "cepillarse los dientes",
+          "verbo",
+          "To brush teeth"
+        ],
+        [
+          "lavabo",
+          "el",
+          "Washbasin"
+        ],
+        [
+          "ducha",
+          "la",
+          "Shower"
+        ]
+      ]
+    },
+    {
+      "n": "Bedroom",
+      "p": [
+        [
+          "sábana",
+          "la",
+          "Bedsheet"
+        ],
+        [
+          "mosquitero",
+          "el",
+          "Mosquito net"
+        ],
+        [
+          "perchero",
+          "el",
+          "Clothes rack"
+        ],
+        [
+          "retrete",
+          "el",
+          "Commode / toilet"
+        ],
+        [
+          "sueño",
+          "el",
+          "Sleep"
+        ],
+        [
+          "sueño",
+          "el",
+          "Dream"
+        ]
+      ]
+    },
+    {
+      "n": "Tools",
+      "p": [
+        [
+          "martillo",
+          "el",
+          "Hammer"
+        ],
+        [
+          "tornillo",
+          "el",
+          "Screw"
+        ],
+        [
+          "sierra",
+          "la",
+          "Saw"
+        ],
+        [
+          "clavo",
+          "el",
+          "Nail"
+        ],
+        [
+          "llave inglesa",
+          "la",
+          "Wrench"
+        ],
+        [
+          "cuerda",
+          "la",
+          "Rope"
+        ]
+      ]
+    },
+    {
+      "n": "Repairs",
+      "p": [
+        [
+          "reparación",
+          "la",
+          "Repair"
+        ],
+        [
+          "roto",
+          "adjetivo",
+          "Broken"
+        ],
+        [
+          "unir",
+          "verbo",
+          "To join"
+        ],
+        [
+          "fuga",
+          "la",
+          "Leak"
+        ],
+        [
+          "limpiar",
+          "verbo",
+          "Clean"
+        ],
+        [
+          "reemplazar",
+          "verbo",
+          "Replace"
+        ]
+      ]
+    },
+    {
+      "n": "Road Travel",
+      "p": [
+        [
+          "parada de autobús",
+          "la",
+          "Bus stop"
+        ],
+        [
+          "destino",
+          "el",
+          "Destination"
+        ],
+        [
+          "conductor",
+          "el",
+          "Driver"
+        ],
+        [
+          "pasajero",
+          "el",
+          "Passenger"
+        ],
+        [
+          "puente",
+          "el",
+          "Bridge"
+        ],
+        [
+          "giro",
+          "el",
+          "Turn"
+        ]
+      ]
+    },
+    {
+      "n": "Air Travel",
+      "p": [
+        [
+          "aeropuerto",
+          "el",
+          "Airport"
+        ],
+        [
+          "vuelo",
+          "el",
+          "Flight"
+        ],
+        [
+          "piloto",
+          "el/la",
+          "Pilot"
+        ],
+        [
+          "asiento",
+          "el",
+          "Seat"
+        ],
+        [
+          "embarque",
+          "el",
+          "Boarding"
+        ],
+        [
+          "maleta",
+          "la",
+          "Suitcase"
+        ]
+      ]
+    },
+    {
+      "n": "Train Travel",
+      "p": [
+        [
+          "tren",
+          "el",
+          "Train"
+        ],
+        [
+          "estación",
+          "la",
+          "Station"
+        ],
+        [
+          "taquilla",
+          "la",
+          "Ticket office"
+        ],
+        [
+          "vía",
+          "la",
+          "Line"
+        ],
+        [
+          "vagón",
+          "el",
+          "Carriage"
+        ],
+        [
+          "señal",
+          "la",
+          "Signal"
+        ]
+      ]
+    },
+    {
+      "n": "School Subjects",
+      "p": [
+        [
+          "bengalí",
+          "el",
+          "Bengali"
+        ],
+        [
+          "inglés",
+          "el",
+          "English"
+        ],
+        [
+          "historia",
+          "la",
+          "History"
+        ],
+        [
+          "geografía",
+          "la",
+          "Geography"
+        ],
+        [
+          "ciencias",
+          "las",
+          "Science"
+        ],
+        [
+          "matemáticas",
+          "las",
+          "Mathematics"
+        ]
+      ]
+    },
+    {
+      "n": "Classroom",
+      "p": [
+        [
+          "profesor",
+          "el",
+          "Teacher"
+        ],
+        [
+          "estudiante",
+          "el/la",
+          "Student"
+        ],
+        [
+          "pizarra",
+          "la",
+          "Blackboard"
+        ],
+        [
+          "cuaderno",
+          "el",
+          "Notebook"
+        ],
+        [
+          "estantería",
+          "la",
+          "Bookshelf"
+        ],
+        [
+          "examen",
+          "el",
+          "Exam"
+        ]
+      ]
+    },
+    {
+      "n": "University",
+      "p": [
+        [
+          "universidad",
+          "la",
+          "University"
+        ],
+        [
+          "profesor",
+          "el",
+          "Professor"
+        ],
+        [
+          "título",
+          "el",
+          "Degree"
+        ],
+        [
+          "departamento",
+          "el",
+          "Department"
+        ],
+        [
+          "biblioteca",
+          "la",
+          "Library"
+        ],
+        [
+          "seminario",
+          "el",
+          "Seminar"
+        ]
+      ]
+    },
+    {
+      "n": "Workplace",
+      "p": [
+        [
+          "empleo",
+          "el",
+          "Job"
+        ],
+        [
+          "salario",
+          "el",
+          "Salary"
+        ],
+        [
+          "descanso",
+          "el",
+          "Break"
+        ],
+        [
+          "habilidad",
+          "la",
+          "Skill"
+        ],
+        [
+          "responsabilidad",
+          "la",
+          "Responsibility"
+        ],
+        [
+          "cita",
+          "la",
+          "Appointment"
+        ]
+      ]
+    },
+    {
+      "n": "Business Terms",
+      "p": [
+        [
+          "ganancia",
+          "la",
+          "Profit"
+        ],
+        [
+          "ingresos",
+          "los",
+          "Revenue"
+        ],
+        [
+          "empresario",
+          "el",
+          "Entrepreneur"
+        ],
+        [
+          "empresa",
+          "la",
+          "Company"
+        ],
+        [
+          "acción",
+          "la",
+          "Share"
+        ],
+        [
+          "sociedad",
+          "la",
+          "Partnership"
+        ]
+      ]
+    },
+    {
+      "n": "Money Matters",
+      "p": [
+        [
+          "billete",
+          "el",
+          "Banknote"
+        ],
+        [
+          "moneda",
+          "la",
+          "Coin"
+        ],
+        [
+          "cuota",
+          "la",
+          "Installment"
+        ],
+        [
+          "interés",
+          "el",
+          "Interest"
+        ],
+        [
+          "presupuesto",
+          "el",
+          "Budget"
+        ],
+        [
+          "gasto",
+          "el",
+          "Expense"
+        ]
+      ]
+    },
+    {
+      "n": "Health Care",
+      "p": [
+        [
+          "centro de salud",
+          "el",
+          "Health center"
+        ],
+        [
+          "paciente",
+          "el/la",
+          "Patient"
+        ],
+        [
+          "clínica",
+          "la",
+          "Clinic"
+        ],
+        [
+          "partera",
+          "la",
+          "Midwife"
+        ],
+        [
+          "operación",
+          "la",
+          "Operation"
+        ],
+        [
+          "tratamiento",
+          "el",
+          "Treatment"
+        ]
+      ]
+    },
+    {
+      "n": "At the Doctor",
+      "p": [
+        [
+          "cuerpo",
+          "el",
+          "Body"
+        ],
+        [
+          "pulso",
+          "el",
+          "Pulse"
+        ],
+        [
+          "sangre",
+          "la",
+          "Blood"
+        ],
+        [
+          "garganta",
+          "la",
+          "Throat"
+        ],
+        [
+          "respiración",
+          "la",
+          "Breath"
+        ],
+        [
+          "descanso",
+          "el",
+          "Rest"
+        ]
+      ]
+    },
+    {
+      "n": "Feelings",
+      "p": [
+        [
+          "esperanza",
+          "la",
+          "Hope"
+        ],
+        [
+          "decepción",
+          "la",
+          "Disappointment"
+        ],
+        [
+          "vergüenza",
+          "la",
+          "Shame"
+        ],
+        [
+          "empatía",
+          "la",
+          "Empathy"
+        ],
+        [
+          "orgullo",
+          "el",
+          "Pride"
+        ],
+        [
+          "paz",
+          "la",
+          "Peace"
+        ]
+      ]
+    },
+    {
+      "n": "Character Traits",
+      "p": [
+        [
+          "honesto",
+          "adjetivo",
+          "Honest"
+        ],
+        [
+          "trabajador",
+          "adjetivo",
+          "Hardworking"
+        ],
+        [
+          "tranquilo",
+          "adjetivo",
+          "Calm"
+        ],
+        [
+          "inquieto",
+          "adjetivo",
+          "Restless"
+        ],
+        [
+          "compasivo",
+          "adjetivo",
+          "Compassionate"
+        ],
+        [
+          "leal",
+          "adjetivo",
+          "Loyal"
+        ]
+      ]
+    },
+    {
+      "n": "Conversation",
+      "p": [
+        [
+          "pregunta",
+          "la",
+          "Question"
+        ],
+        [
+          "respuesta",
+          "la",
+          "Response"
+        ],
+        [
+          "razón",
+          "la",
+          "Reason"
+        ],
+        [
+          "ejemplo",
+          "el",
+          "Example"
+        ],
+        [
+          "problema",
+          "el",
+          "Problem"
+        ],
+        [
+          "solución",
+          "la",
+          "Solution"
+        ]
+      ]
+    },
+    {
+      "n": "Grammar Words",
+      "p": [
+        [
+          "prefijo",
+          "el",
+          "Prefix"
+        ],
+        [
+          "partícula",
+          "la",
+          "Particle (grammar)"
+        ],
+        [
+          "sustantivo",
+          "el",
+          "Noun"
+        ],
+        [
+          "verbo",
+          "el",
+          "Verb"
+        ],
+        [
+          "adjetivo",
+          "el",
+          "Adjective"
+        ],
+        [
+          "pronombre",
+          "el",
+          "Pronoun"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Prepositions",
+      "p": [
+        [
+          "con",
+          "preposición",
+          "With"
+        ],
+        [
+          "para",
+          "preposición",
+          "For"
+        ],
+        [
+          "de",
+          "preposición",
+          "From"
+        ],
+        [
+          "hacia",
+          "preposición",
+          "Toward"
+        ],
+        [
+          "entre",
+          "preposición",
+          "Between"
+        ],
+        [
+          "debajo de",
+          "preposición",
+          "Below"
+        ]
+      ]
+    },
+    {
+      "n": "Shapes",
+      "p": [
+        [
+          "círculo",
+          "el",
+          "Circle"
+        ],
+        [
+          "cuadrado",
+          "el",
+          "Square"
+        ],
+        [
+          "triángulo",
+          "el",
+          "Triangle"
+        ],
+        [
+          "rectángulo",
+          "el",
+          "Rectangle"
+        ],
+        [
+          "línea",
+          "la",
+          "Line"
+        ],
+        [
+          "ángulo",
+          "el",
+          "Angle"
+        ]
+      ]
+    },
+    {
+      "n": "Numbers",
+      "p": [
+        [
+          "cero",
+          "numeral",
+          "Zero"
+        ],
+        [
+          "diez",
+          "numeral",
+          "Ten"
+        ],
+        [
+          "cien",
+          "numeral",
+          "Hundred"
+        ],
+        [
+          "mil",
+          "numeral",
+          "Thousand"
+        ],
+        [
+          "primero",
+          "ordinal",
+          "First"
+        ],
+        [
+          "último",
+          "ordinal",
+          "Last"
+        ]
+      ]
+    },
+    {
+      "n": "Calendar",
+      "p": [
+        [
+          "semana",
+          "la",
+          "Week"
+        ],
+        [
+          "mes",
+          "el",
+          "Month"
+        ],
+        [
+          "año",
+          "el",
+          "Year"
+        ],
+        [
+          "lunes",
+          "el",
+          "Monday"
+        ],
+        [
+          "viernes",
+          "el",
+          "Friday"
+        ],
+        [
+          "domingo",
+          "el",
+          "Sunday"
+        ]
+      ]
+    },
+    {
+      "n": "Seasonal Changes",
+      "p": [
+        [
+          "calor del verano",
+          "el",
+          "Summer heat"
+        ],
+        [
+          "lluvia monzónica",
+          "la",
+          "Monsoon rain"
+        ],
+        [
+          "cielo otoñal",
+          "el",
+          "Autumn sky"
+        ],
+        [
+          "fiesta de la cosecha",
+          "la",
+          "Harvest festival"
+        ],
+        [
+          "niebla invernal",
+          "la",
+          "Winter mist"
+        ],
+        [
+          "flores primaverales",
+          "las",
+          "Spring blossoms"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Advanced",
+      "p": [
+        [
+          "tormenta",
+          "la",
+          "Storm"
+        ],
+        [
+          "trueno",
+          "el",
+          "Thunder"
+        ],
+        [
+          "bruma",
+          "la",
+          "Haze"
+        ],
+        [
+          "rocío",
+          "el",
+          "Dew"
+        ],
+        [
+          "nieve",
+          "la",
+          "Snow"
+        ],
+        [
+          "humedad",
+          "la",
+          "Humidity"
+        ]
+      ]
+    },
+    {
+      "n": "Plants",
+      "p": [
+        [
+          "hoja",
+          "la",
+          "Leaf"
+        ],
+        [
+          "rama",
+          "la",
+          "Branch"
+        ],
+        [
+          "raíz",
+          "la",
+          "Root"
+        ],
+        [
+          "tallo",
+          "el",
+          "Stem"
+        ],
+        [
+          "fruto",
+          "el",
+          "Fruit"
+        ],
+        [
+          "brote",
+          "el",
+          "Bud"
+        ]
+      ]
+    },
+    {
+      "n": "Wild Animals",
+      "p": [
+        [
+          "lobo",
+          "el",
+          "Wolf"
+        ],
+        [
+          "rinoceronte",
+          "el",
+          "Rhinoceros"
+        ],
+        [
+          "zorro",
+          "el",
+          "Fox"
+        ],
+        [
+          "oso",
+          "el",
+          "Bear"
+        ],
+        [
+          "jirafa",
+          "la",
+          "Giraffe"
+        ],
+        [
+          "cebra",
+          "la",
+          "Zebra"
+        ]
+      ]
+    },
+    {
+      "n": "Birds",
+      "p": [
+        [
+          "ave",
+          "el",
+          "Bird"
+        ],
+        [
+          "paloma",
+          "la",
+          "Pigeon"
+        ],
+        [
+          "gorrión",
+          "el",
+          "Sparrow"
+        ],
+        [
+          "loro",
+          "el",
+          "Parrot"
+        ],
+        [
+          "pavo real",
+          "el",
+          "Peacock"
+        ],
+        [
+          "águila",
+          "el",
+          "Eagle"
+        ]
+      ]
+    },
+    {
+      "n": "Insects",
+      "p": [
+        [
+          "mosquito",
+          "el",
+          "Mosquito"
+        ],
+        [
+          "mosca",
+          "la",
+          "Fly"
+        ],
+        [
+          "hormiga",
+          "la",
+          "Ant"
+        ],
+        [
+          "abeja",
+          "la",
+          "Bee"
+        ],
+        [
+          "mariposa",
+          "la",
+          "Butterfly"
+        ],
+        [
+          "libélula",
+          "la",
+          "Dragonfly"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean Life",
+      "p": [
+        [
+          "ballena",
+          "la",
+          "Whale"
+        ],
+        [
+          "delfín",
+          "el",
+          "Dolphin"
+        ],
+        [
+          "tiburón",
+          "el",
+          "Shark"
+        ],
+        [
+          "pulpo",
+          "el",
+          "Octopus"
+        ],
+        [
+          "tortuga marina",
+          "la",
+          "Sea turtle"
+        ],
+        [
+          "coral",
+          "el",
+          "Coral"
+        ]
+      ]
+    },
+    {
+      "n": "Arts",
+      "p": [
+        [
+          "pincel",
+          "el",
+          "Paintbrush"
+        ],
+        [
+          "lienzo",
+          "el",
+          "Canvas"
+        ],
+        [
+          "brocha",
+          "la",
+          "Brush"
+        ],
+        [
+          "escultura",
+          "la",
+          "Sculpture"
+        ],
+        [
+          "exposición",
+          "la",
+          "Exhibition"
+        ],
+        [
+          "diseño",
+          "el",
+          "Design"
+        ]
+      ]
+    },
+    {
+      "n": "Music",
+      "p": [
+        [
+          "cantante",
+          "el/la",
+          "Singer"
+        ],
+        [
+          "músico",
+          "el",
+          "Musician"
+        ],
+        [
+          "instrumento",
+          "el",
+          "Instrument"
+        ],
+        [
+          "escenario",
+          "el",
+          "Stage"
+        ],
+        [
+          "oyente",
+          "el/la",
+          "Listener"
+        ],
+        [
+          "práctica",
+          "la",
+          "Practice"
+        ]
+      ]
+    },
+    {
+      "n": "Reading",
+      "p": [
+        [
+          "página",
+          "la",
+          "Page"
+        ],
+        [
+          "portada",
+          "la",
+          "Cover"
+        ],
+        [
+          "título del libro",
+          "el",
+          "Book title"
+        ],
+        [
+          "capítulo",
+          "el",
+          "Chapter"
+        ],
+        [
+          "historia",
+          "la",
+          "Story"
+        ],
+        [
+          "personaje",
+          "el",
+          "Character"
+        ]
+      ]
+    },
+    {
+      "n": "News",
+      "p": [
+        [
+          "titular",
+          "el",
+          "Headline"
+        ],
+        [
+          "periódico",
+          "el",
+          "Newspaper"
+        ],
+        [
+          "radio",
+          "la",
+          "Radio"
+        ],
+        [
+          "emisión",
+          "la",
+          "Broadcast"
+        ],
+        [
+          "acontecimiento",
+          "el",
+          "Event"
+        ],
+        [
+          "espectador",
+          "el",
+          "Viewer"
+        ]
+      ]
+    },
+    {
+      "n": "Photography",
+      "p": [
+        [
+          "cámara",
+          "la",
+          "Camera"
+        ],
+        [
+          "objetivo",
+          "el",
+          "Lens"
+        ],
+        [
+          "luz",
+          "la",
+          "Light"
+        ],
+        [
+          "sombra",
+          "la",
+          "Shadow"
+        ],
+        [
+          "enfoque",
+          "el",
+          "Focus"
+        ],
+        [
+          "fotografía",
+          "la",
+          "Photograph"
+        ]
+      ]
+    },
+    {
+      "n": "Sports Gear",
+      "p": [
+        [
+          "balón",
+          "el",
+          "Ball"
+        ],
+        [
+          "bate",
+          "el",
+          "Bat"
+        ],
+        [
+          "red",
+          "la",
+          "Net"
+        ],
+        [
+          "camiseta",
+          "la",
+          "Jersey"
+        ],
+        [
+          "zapatilla deportiva",
+          "la",
+          "Sports shoe"
+        ],
+        [
+          "campo",
+          "el",
+          "Field"
+        ]
+      ]
+    },
+    {
+      "n": "Home Appliances",
+      "p": [
+        [
+          "refrigerador",
+          "el",
+          "Refrigerator"
+        ],
+        [
+          "ventilador",
+          "el",
+          "Fan"
+        ],
+        [
+          "televisor",
+          "el",
+          "Television"
+        ],
+        [
+          "lavadora",
+          "la",
+          "Washing machine"
+        ],
+        [
+          "aspiradora",
+          "la",
+          "Vacuum cleaner"
+        ],
+        [
+          "plancha",
+          "la",
+          "Iron"
+        ]
+      ]
+    },
+    {
+      "n": "Market Shopping",
+      "p": [
+        [
+          "mercancía",
+          "la",
+          "Goods"
+        ],
+        [
+          "producto",
+          "el",
+          "Product"
+        ],
+        [
+          "precio",
+          "el",
+          "Price"
+        ],
+        [
+          "cesta",
+          "la",
+          "Basket"
+        ],
+        [
+          "bolsa",
+          "la",
+          "Bag"
+        ],
+        [
+          "compras",
+          "las",
+          "Shopping"
+        ]
+      ]
+    },
+    {
+      "n": "Village Life",
+      "p": [
+        [
+          "pueblo",
+          "el",
+          "Village"
+        ],
+        [
+          "estanque",
+          "el",
+          "Pond"
+        ],
+        [
+          "arrozal",
+          "el",
+          "Paddy"
+        ],
+        [
+          "carro de bueyes",
+          "el",
+          "Bullock cart"
+        ],
+        [
+          "choza",
+          "la",
+          "Hut"
+        ],
+        [
+          "mercado rural",
+          "el",
+          "Rural market"
+        ]
+      ]
+    },
+    {
+      "n": "City Life",
+      "p": [
+        [
+          "ciudad",
+          "la",
+          "City"
+        ],
+        [
+          "tráfico",
+          "el",
+          "Traffic"
+        ],
+        [
+          "acera",
+          "la",
+          "Sidewalk"
+        ],
+        [
+          "rascacielos",
+          "el",
+          "High-rise building"
+        ],
+        [
+          "farola",
+          "la",
+          "Streetlight"
+        ],
+        [
+          "atasco",
+          "el",
+          "Traffic jam"
+        ]
+      ]
+    },
+    {
+      "n": "Relationships",
+      "p": [
+        [
+          "amigo/a",
+          "el/la",
+          "Friend"
+        ],
+        [
+          "vecino/a",
+          "el/la",
+          "Neighbor"
+        ],
+        [
+          "invitado",
+          "el",
+          "Guest"
+        ],
+        [
+          "familia",
+          "la",
+          "Family"
+        ],
+        [
+          "matrimonio",
+          "el",
+          "Marriage"
+        ],
+        [
+          "amor",
+          "el",
+          "Love"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Adverbs",
+      "p": [
+        [
+          "aquí",
+          "adverbio",
+          "Here"
+        ],
+        [
+          "allí",
+          "adverbio",
+          "There"
+        ],
+        [
+          "ahora",
+          "adverbio",
+          "Now"
+        ],
+        [
+          "más tarde",
+          "adverbio",
+          "Later"
+        ],
+        [
+          "rápidamente",
+          "adverbio",
+          "Quickly"
+        ],
+        [
+          "lentamente",
+          "adverbio",
+          "Slowly"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Advanced",
+      "p": [
+        [
+          "bosque",
+          "el",
+          "Forest"
+        ],
+        [
+          "montaña",
+          "la",
+          "Mountain"
+        ],
+        [
+          "cascada",
+          "la",
+          "Waterfall"
+        ],
+        [
+          "banco de arena",
+          "el",
+          "Sandbar"
+        ],
+        [
+          "encharcamiento",
+          "el",
+          "Waterlogging"
+        ],
+        [
+          "sequía",
+          "la",
+          "Drought"
+        ]
+      ]
+    },
+    {
+      "n": "Celebrations",
+      "p": [
+        [
+          "regalo",
+          "el",
+          "Gift"
+        ],
+        [
+          "pastel",
+          "el",
+          "Cake"
+        ],
+        [
+          "vela",
+          "la",
+          "Candle"
+        ],
+        [
+          "invitación",
+          "la",
+          "Invitation"
+        ],
+        [
+          "decoración",
+          "la",
+          "Decoration"
+        ],
+        [
+          "fiesta",
+          "la",
+          "Festival"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Life",
+      "p": [
+        [
+          "aplicación",
+          "la",
+          "App"
+        ],
+        [
+          "archivo",
+          "el",
+          "File"
+        ],
+        [
+          "tomar una foto",
+          "expresión",
+          "Taking a photo"
+        ],
+        [
+          "descargar",
+          "verbo",
+          "Download"
+        ],
+        [
+          "subir",
+          "verbo",
+          "Upload"
+        ],
+        [
+          "enviar un mensaje",
+          "expresión",
+          "Sending a message"
+        ]
+      ]
+    },
+    {
+      "n": "Everyday Phrases",
+      "p": [
+        [
+          "hola",
+          "interjección",
+          "Hello"
+        ],
+        [
+          "gracias",
+          "expresión",
+          "Thank you"
+        ],
+        [
+          "por favor",
+          "expresión",
+          "Please"
+        ],
+        [
+          "perdón",
+          "expresión",
+          "Excuse me"
+        ],
+        [
+          "adiós",
+          "expresión",
+          "Goodbye"
+        ],
+        [
+          "felicidades",
+          "expresión",
+          "Congratulations"
+        ]
+      ]
+    },
+    {
+      "n": "Baking",
+      "p": [
+        [
+          "harina",
+          "la",
+          "Flour"
+        ],
+        [
+          "levadura",
+          "la",
+          "Yeast"
+        ],
+        [
+          "horno",
+          "el",
+          "Oven"
+        ],
+        [
+          "galleta",
+          "la",
+          "Biscuit"
+        ],
+        [
+          "pastelito",
+          "el",
+          "Pastry"
+        ],
+        [
+          "panadería",
+          "la",
+          "Bakery"
+        ]
+      ]
+    },
+    {
+      "n": "Dairy Products",
+      "p": [
+        [
+          "yogur",
+          "el",
+          "Yogurt"
+        ],
+        [
+          "paneer",
+          "el",
+          "Paneer"
+        ],
+        [
+          "ghee",
+          "el",
+          "Ghee"
+        ],
+        [
+          "queso fresco",
+          "el",
+          "Fresh cheese"
+        ],
+        [
+          "crema",
+          "la",
+          "Cream"
+        ],
+        [
+          "suero de leche",
+          "el",
+          "Buttermilk"
+        ]
+      ]
+    },
+    {
+      "n": "Herbs and Spices",
+      "p": [
+        [
+          "clavo de olor",
+          "el",
+          "Clove"
+        ],
+        [
+          "cardamomo",
+          "el",
+          "Cardamom"
+        ],
+        [
+          "canela",
+          "la",
+          "Cinnamon"
+        ],
+        [
+          "pimienta negra",
+          "la",
+          "Black pepper"
+        ],
+        [
+          "nuez moscada",
+          "la",
+          "Nutmeg"
+        ],
+        [
+          "macis",
+          "el",
+          "Mace"
+        ]
+      ]
+    },
+    {
+      "n": "Street Snacks",
+      "p": [
+        [
+          "empanadilla bengalí",
+          "la",
+          "Singara pastry"
+        ],
+        [
+          "samosa",
+          "la",
+          "Samosa"
+        ],
+        [
+          "buñuelo",
+          "el",
+          "Fritter"
+        ],
+        [
+          "mezcla picante de aperitivos",
+          "la",
+          "Spicy snack mix"
+        ],
+        [
+          "pani puri",
+          "los",
+          "Pani puri"
+        ],
+        [
+          "buñuelo salado",
+          "el",
+          "Savory fritter"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Accessories",
+      "p": [
+        [
+          "calcetines",
+          "los",
+          "Socks"
+        ],
+        [
+          "cinturón",
+          "el",
+          "Belt"
+        ],
+        [
+          "bufanda",
+          "la",
+          "Scarf"
+        ],
+        [
+          "guantes",
+          "los",
+          "Gloves"
+        ],
+        [
+          "botón",
+          "el",
+          "Button"
+        ],
+        [
+          "cadena",
+          "la",
+          "Chain"
+        ]
+      ]
+    },
+    {
+      "n": "Fabrics",
+      "p": [
+        [
+          "algodón",
+          "el",
+          "Cotton"
+        ],
+        [
+          "seda",
+          "la",
+          "Silk"
+        ],
+        [
+          "lana",
+          "la",
+          "Wool"
+        ],
+        [
+          "terciopelo",
+          "el",
+          "Velvet"
+        ],
+        [
+          "lino",
+          "el",
+          "Linen"
+        ],
+        [
+          "tela",
+          "la",
+          "Fabric"
+        ]
+      ]
+    },
+    {
+      "n": "Footwear",
+      "p": [
+        [
+          "sandalias",
+          "las",
+          "Sandals"
+        ],
+        [
+          "botas",
+          "las",
+          "Boots"
+        ],
+        [
+          "pantuflas",
+          "las",
+          "Slippers"
+        ],
+        [
+          "cordón",
+          "el",
+          "Shoelace"
+        ],
+        [
+          "suela",
+          "la",
+          "Shoe sole"
+        ],
+        [
+          "tacón",
+          "el",
+          "Heel"
+        ]
+      ]
+    },
+    {
+      "n": "Jewelry",
+      "p": [
+        [
+          "collar",
+          "el",
+          "Necklace"
+        ],
+        [
+          "pendientes",
+          "los",
+          "Earrings"
+        ],
+        [
+          "brazalete",
+          "el",
+          "Bangle"
+        ],
+        [
+          "tobillera",
+          "la",
+          "Anklet"
+        ],
+        [
+          "relicario",
+          "el",
+          "Locket"
+        ],
+        [
+          "broche",
+          "el",
+          "Brooch"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Grooming",
+      "p": [
+        [
+          "peine",
+          "el",
+          "Comb"
+        ],
+        [
+          "champú",
+          "el",
+          "Shampoo"
+        ],
+        [
+          "uña",
+          "la",
+          "Nail"
+        ],
+        [
+          "cortaúñas",
+          "el",
+          "Nail clipper"
+        ],
+        [
+          "maquinilla de afeitar",
+          "la",
+          "Razor"
+        ],
+        [
+          "perfume",
+          "el",
+          "Perfume"
+        ]
+      ]
+    },
+    {
+      "n": "Laundry",
+      "p": [
+        [
+          "lavado de ropa",
+          "el",
+          "Washing clothes"
+        ],
+        [
+          "detergente",
+          "el",
+          "Detergent"
+        ],
+        [
+          "secado",
+          "el",
+          "Drying"
+        ],
+        [
+          "doblado",
+          "el",
+          "Folding"
+        ],
+        [
+          "mancha",
+          "la",
+          "Stain"
+        ],
+        [
+          "cesto de ropa sucia",
+          "el",
+          "Laundry basket"
+        ]
+      ]
+    },
+    {
+      "n": "Cleaning Tools",
+      "p": [
+        [
+          "escoba",
+          "la",
+          "Broom"
+        ],
+        [
+          "fregona",
+          "la",
+          "Mop"
+        ],
+        [
+          "esponja",
+          "la",
+          "Sponge"
+        ],
+        [
+          "plumero",
+          "el",
+          "Duster"
+        ],
+        [
+          "papelera",
+          "la",
+          "Wastebasket"
+        ],
+        [
+          "desinfectante",
+          "el",
+          "Disinfectant"
+        ]
+      ]
+    },
+    {
+      "n": "Household Chores",
+      "p": [
+        [
+          "fregar el suelo",
+          "expresión",
+          "Mopping the floor"
+        ],
+        [
+          "barrer",
+          "verbo",
+          "Sweeping"
+        ],
+        [
+          "lavar los platos",
+          "expresión",
+          "Washing dishes"
+        ],
+        [
+          "hacer la cama",
+          "expresión",
+          "Making the bed"
+        ],
+        [
+          "cocinar",
+          "verbo",
+          "Cooking"
+        ],
+        [
+          "regar las plantas",
+          "expresión",
+          "Watering plants"
+        ]
+      ]
+    },
+    {
+      "n": "Office Supplies",
+      "p": [
+        [
+          "grapadora",
+          "la",
+          "Stapler"
+        ],
+        [
+          "clip sujetapapeles",
+          "el",
+          "Paper clip"
+        ],
+        [
+          "carpeta",
+          "la",
+          "Folder"
+        ],
+        [
+          "marcador",
+          "el",
+          "Marker"
+        ],
+        [
+          "sobre",
+          "el",
+          "Envelope"
+        ],
+        [
+          "calculadora",
+          "la",
+          "Calculator"
+        ]
+      ]
+    },
+    {
+      "n": "Computer Hardware",
+      "p": [
+        [
+          "teclado",
+          "el",
+          "Keyboard"
+        ],
+        [
+          "ratón",
+          "el",
+          "Mouse"
+        ],
+        [
+          "impresora",
+          "la",
+          "Printer"
+        ],
+        [
+          "monitor",
+          "el",
+          "Monitor"
+        ],
+        [
+          "disco duro",
+          "el",
+          "Hard drive"
+        ],
+        [
+          "cargador",
+          "el",
+          "Charger"
+        ]
+      ]
+    },
+    {
+      "n": "Internet Basics",
+      "p": [
+        [
+          "navegador",
+          "el",
+          "Browser"
+        ],
+        [
+          "enlace",
+          "el",
+          "Link"
+        ],
+        [
+          "enrutador",
+          "el",
+          "Router"
+        ],
+        [
+          "red",
+          "la",
+          "Network"
+        ],
+        [
+          "wifi",
+          "el",
+          "Wi-Fi"
+        ],
+        [
+          "motor de búsqueda",
+          "el",
+          "Search engine"
+        ]
+      ]
+    },
+    {
+      "n": "Mobile Phone",
+      "p": [
+        [
+          "pantalla táctil",
+          "la",
+          "Touchscreen"
+        ],
+        [
+          "batería",
+          "la",
+          "Battery"
+        ],
+        [
+          "llamada",
+          "la",
+          "Call"
+        ],
+        [
+          "contacto",
+          "el",
+          "Contact"
+        ],
+        [
+          "tono de llamada",
+          "el",
+          "Ringtone"
+        ],
+        [
+          "cargar",
+          "verbo",
+          "Charge"
+        ]
+      ]
+    },
+    {
+      "n": "Email Terms",
+      "p": [
+        [
+          "bandeja de entrada",
+          "la",
+          "Inbox"
+        ],
+        [
+          "archivo adjunto",
+          "el",
+          "Attachment"
+        ],
+        [
+          "asunto",
+          "el",
+          "Subject"
+        ],
+        [
+          "remitente",
+          "el",
+          "Sender"
+        ],
+        [
+          "destinatario",
+          "el",
+          "Recipient"
+        ],
+        [
+          "responder",
+          "verbo",
+          "Reply"
+        ]
+      ]
+    },
+    {
+      "n": "Social Media",
+      "p": [
+        [
+          "publicación",
+          "la",
+          "Post"
+        ],
+        [
+          "reacción",
+          "la",
+          "Reaction"
+        ],
+        [
+          "me gusta",
+          "expresión",
+          "Like"
+        ],
+        [
+          "seguidor",
+          "el",
+          "Follower"
+        ],
+        [
+          "perfil",
+          "el",
+          "Profile"
+        ],
+        [
+          "etiqueta",
+          "la",
+          "Hashtag"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Safety",
+      "p": [
+        [
+          "privacidad",
+          "la",
+          "Privacy"
+        ],
+        [
+          "verificación",
+          "la",
+          "Verification"
+        ],
+        [
+          "fraude",
+          "el",
+          "Fraud"
+        ],
+        [
+          "sospechoso",
+          "adjetivo",
+          "Suspicious"
+        ],
+        [
+          "conexión segura",
+          "la",
+          "Secure connection"
+        ],
+        [
+          "copia de seguridad",
+          "la",
+          "Backup"
+        ]
+      ]
+    },
+    {
+      "n": "Photography Gear",
+      "p": [
+        [
+          "obturador",
+          "el",
+          "Shutter"
+        ],
+        [
+          "trípode",
+          "el",
+          "Tripod"
+        ],
+        [
+          "flash",
+          "el",
+          "Flash"
+        ],
+        [
+          "tapa del objetivo",
+          "la",
+          "Lens cap"
+        ],
+        [
+          "retrato",
+          "el",
+          "Portrait"
+        ],
+        [
+          "paisaje",
+          "el",
+          "Landscape"
+        ]
+      ]
+    },
+    {
+      "n": "Film Making",
+      "p": [
+        [
+          "escena",
+          "la",
+          "Scene"
+        ],
+        [
+          "vestuario",
+          "el",
+          "Costume"
+        ],
+        [
+          "edición",
+          "la",
+          "Editing"
+        ],
+        [
+          "subtítulo",
+          "el",
+          "Subtitle"
+        ],
+        [
+          "rodaje",
+          "el",
+          "Filming"
+        ],
+        [
+          "efecto de sonido",
+          "el",
+          "Sound effect"
+        ]
+      ]
+    },
+    {
+      "n": "Theater",
+      "p": [
+        [
+          "obra teatral",
+          "la",
+          "Stage play"
+        ],
+        [
+          "utilería",
+          "la",
+          "Stage props"
+        ],
+        [
+          "espectador",
+          "el",
+          "Theatergoer"
+        ],
+        [
+          "diálogo",
+          "el",
+          "Dialogue"
+        ],
+        [
+          "ensayo",
+          "el",
+          "Rehearsal"
+        ],
+        [
+          "actuación",
+          "la",
+          "Acting"
+        ]
+      ]
+    },
+    {
+      "n": "Dance",
+      "p": [
+        [
+          "bailarín/a",
+          "el/la",
+          "Dancer"
+        ],
+        [
+          "gesto de la mano",
+          "el",
+          "Hand gesture"
+        ],
+        [
+          "paso",
+          "el",
+          "Step"
+        ],
+        [
+          "giro",
+          "el",
+          "Spin"
+        ],
+        [
+          "coreografía",
+          "la",
+          "Choreography"
+        ],
+        [
+          "danza grupal",
+          "la",
+          "Group dance"
+        ]
+      ]
+    },
+    {
+      "n": "Book Genres",
+      "p": [
+        [
+          "biografía",
+          "la",
+          "Biography"
+        ],
+        [
+          "autobiografía",
+          "la",
+          "Autobiography"
+        ],
+        [
+          "novela de misterio",
+          "la",
+          "Mystery story"
+        ],
+        [
+          "ciencia ficción",
+          "la",
+          "Science fiction"
+        ],
+        [
+          "cuento de hadas",
+          "el",
+          "Fairy tale"
+        ],
+        [
+          "libro de viajes",
+          "el",
+          "Travelogue"
+        ]
+      ]
+    },
+    {
+      "n": "Library Terms",
+      "p": [
+        [
+          "lector",
+          "el",
+          "Reader"
+        ],
+        [
+          "préstamo",
+          "el",
+          "Loan"
+        ],
+        [
+          "devolución",
+          "la",
+          "Return"
+        ],
+        [
+          "estante",
+          "el",
+          "Shelf"
+        ],
+        [
+          "índice",
+          "el",
+          "Table of contents"
+        ],
+        [
+          "membresía",
+          "la",
+          "Membership"
+        ]
+      ]
+    },
+    {
+      "n": "River Geography",
+      "p": [
+        [
+          "afluente",
+          "el",
+          "Tributary"
+        ],
+        [
+          "ribera",
+          "la",
+          "Riverbank"
+        ],
+        [
+          "nacimiento",
+          "el",
+          "Source"
+        ],
+        [
+          "estuario",
+          "el",
+          "Estuary"
+        ],
+        [
+          "delta",
+          "el",
+          "Delta"
+        ],
+        [
+          "corriente",
+          "la",
+          "Current"
+        ]
+      ]
+    },
+    {
+      "n": "Mountain Terms",
+      "p": [
+        [
+          "cima",
+          "la",
+          "Peak"
+        ],
+        [
+          "ladera",
+          "la",
+          "Slope"
+        ],
+        [
+          "garganta",
+          "la",
+          "Gorge"
+        ],
+        [
+          "paso de montaña",
+          "el",
+          "Mountain pass"
+        ],
+        [
+          "estribación",
+          "la",
+          "Foothill"
+        ],
+        [
+          "glaciar",
+          "el",
+          "Glacier"
+        ]
+      ]
+    },
+    {
+      "n": "Environmental Care",
+      "p": [
+        [
+          "reciclaje",
+          "el",
+          "Recycling"
+        ],
+        [
+          "residuos",
+          "los",
+          "Waste"
+        ],
+        [
+          "libre de contaminación",
+          "adjetivo",
+          "Pollution-free"
+        ],
+        [
+          "conservación",
+          "la",
+          "Conservation"
+        ],
+        [
+          "reforestación",
+          "la",
+          "Afforestation"
+        ],
+        [
+          "ecológico",
+          "adjetivo",
+          "Eco-friendly"
+        ]
+      ]
+    },
+    {
+      "n": "Energy Sources",
+      "p": [
+        [
+          "electricidad",
+          "la",
+          "Electricity"
+        ],
+        [
+          "energía solar",
+          "la",
+          "Solar energy"
+        ],
+        [
+          "energía eólica",
+          "la",
+          "Wind power"
+        ],
+        [
+          "combustible",
+          "el",
+          "Fuel"
+        ],
+        [
+          "carbón",
+          "el",
+          "Coal"
+        ],
+        [
+          "gas natural",
+          "el",
+          "Natural gas"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Animals",
+      "p": [
+        [
+          "oveja",
+          "la",
+          "Sheep"
+        ],
+        [
+          "caballo",
+          "el",
+          "Horse"
+        ],
+        [
+          "cerdo",
+          "el",
+          "Pig"
+        ],
+        [
+          "búfalo de agua",
+          "el",
+          "Buffalo"
+        ],
+        [
+          "conejo",
+          "el",
+          "Rabbit"
+        ],
+        [
+          "camello",
+          "el",
+          "Camel"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Work",
+      "p": [
+        [
+          "arado",
+          "el",
+          "Plough"
+        ],
+        [
+          "hoz",
+          "la",
+          "Sickle"
+        ],
+        [
+          "siembra de semillas",
+          "la",
+          "Sowing seeds"
+        ],
+        [
+          "malas hierbas",
+          "las",
+          "Weeds"
+        ],
+        [
+          "fertilizante",
+          "el",
+          "Fertilizer"
+        ],
+        [
+          "trilla",
+          "la",
+          "Threshing"
+        ]
+      ]
+    },
+    {
+      "n": "Fruit Trees",
+      "p": [
+        [
+          "yaca",
+          "la",
+          "Jackfruit"
+        ],
+        [
+          "guayaba",
+          "la",
+          "Guava"
+        ],
+        [
+          "jambolán",
+          "el",
+          "Java plum"
+        ],
+        [
+          "tamarindo",
+          "el",
+          "Tamarind"
+        ],
+        [
+          "coco",
+          "el",
+          "Coconut"
+        ],
+        [
+          "papaya",
+          "la",
+          "Papaya"
+        ]
+      ]
+    },
+    {
+      "n": "Flowers",
+      "p": [
+        [
+          "rosa",
+          "la",
+          "Rose"
+        ],
+        [
+          "jazmín",
+          "el",
+          "Jasmine"
+        ],
+        [
+          "nenúfar",
+          "el",
+          "Water lily"
+        ],
+        [
+          "clavel de moro",
+          "el",
+          "Marigold"
+        ],
+        [
+          "girasol",
+          "el",
+          "Sunflower"
+        ],
+        [
+          "nardo",
+          "el",
+          "Tuberose"
+        ]
+      ]
+    },
+    {
+      "n": "Reptiles and Amphibians",
+      "p": [
+        [
+          "rana",
+          "la",
+          "Frog"
+        ],
+        [
+          "lagarto",
+          "el",
+          "Lizard"
+        ],
+        [
+          "camaleón",
+          "el",
+          "Chameleon"
+        ],
+        [
+          "salamandra",
+          "la",
+          "Salamander"
+        ],
+        [
+          "pitón",
+          "el",
+          "Python"
+        ],
+        [
+          "varano",
+          "el",
+          "Monitor lizard"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Birds",
+      "p": [
+        [
+          "gallina",
+          "la",
+          "Hen"
+        ],
+        [
+          "pollito",
+          "el",
+          "Chick"
+        ],
+        [
+          "pavo",
+          "el",
+          "Turkey"
+        ],
+        [
+          "codorniz",
+          "la",
+          "Quail"
+        ],
+        [
+          "cisne",
+          "el",
+          "Swan"
+        ],
+        [
+          "búho",
+          "el",
+          "Owl"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean and Coast",
+      "p": [
+        [
+          "ola",
+          "la",
+          "Wave"
+        ],
+        [
+          "costa",
+          "la",
+          "Seashore"
+        ],
+        [
+          "duna",
+          "la",
+          "Sand dune"
+        ],
+        [
+          "marea",
+          "la",
+          "Tide"
+        ],
+        [
+          "salado",
+          "adjetivo",
+          "Salty"
+        ],
+        [
+          "marino",
+          "adjetivo",
+          "Marine"
+        ]
+      ]
+    },
+    {
+      "n": "Digestive System",
+      "p": [
+        [
+          "estómago",
+          "el",
+          "Stomach"
+        ],
+        [
+          "intestino",
+          "el",
+          "Intestine"
+        ],
+        [
+          "hígado",
+          "el",
+          "Liver"
+        ],
+        [
+          "bilis",
+          "la",
+          "Bile"
+        ],
+        [
+          "digestión",
+          "la",
+          "Digestion"
+        ],
+        [
+          "hambre",
+          "el",
+          "Hunger"
+        ]
+      ]
+    },
+    {
+      "n": "Common Symptoms",
+      "p": [
+        [
+          "dolor de cabeza",
+          "el",
+          "Headache"
+        ],
+        [
+          "vómito",
+          "el",
+          "Vomiting"
+        ],
+        [
+          "mareo",
+          "el",
+          "Dizziness"
+        ],
+        [
+          "alergia",
+          "la",
+          "Allergy"
+        ],
+        [
+          "hinchazón",
+          "la",
+          "Swelling"
+        ],
+        [
+          "debilidad",
+          "la",
+          "Weakness"
+        ]
+      ]
+    },
+    {
+      "n": "At the Pharmacy",
+      "p": [
+        [
+          "pastilla",
+          "la",
+          "Pill"
+        ],
+        [
+          "pomada",
+          "la",
+          "Ointment"
+        ],
+        [
+          "jarabe",
+          "el",
+          "Syrup"
+        ],
+        [
+          "dosis",
+          "la",
+          "Dose"
+        ],
+        [
+          "receta",
+          "la",
+          "Prescription"
+        ],
+        [
+          "efecto secundario",
+          "el",
+          "Side effect"
+        ]
+      ]
+    },
+    {
+      "n": "Dental Care",
+      "p": [
+        [
+          "diente",
+          "el",
+          "Tooth"
+        ],
+        [
+          "encía",
+          "la",
+          "Gum"
+        ],
+        [
+          "dentista",
+          "el/la",
+          "Dentist"
+        ],
+        [
+          "pasta dental",
+          "la",
+          "Toothpaste"
+        ],
+        [
+          "hilo dental",
+          "el",
+          "Dental floss"
+        ],
+        [
+          "dolor de muelas",
+          "el",
+          "Toothache"
+        ]
+      ]
+    },
+    {
+      "n": "Hospital Departments",
+      "p": [
+        [
+          "urgencias",
+          "las",
+          "Emergency department"
+        ],
+        [
+          "sala de maternidad",
+          "la",
+          "Maternity ward"
+        ],
+        [
+          "cirugía",
+          "la",
+          "Surgery"
+        ],
+        [
+          "diagnóstico",
+          "el",
+          "Diagnosis"
+        ],
+        [
+          "radiografía",
+          "la",
+          "X-ray"
+        ],
+        [
+          "ambulancia",
+          "la",
+          "Ambulance"
+        ]
+      ]
+    },
+    {
+      "n": "Emergency Response",
+      "p": [
+        [
+          "primeros auxilios",
+          "los",
+          "First aid"
+        ],
+        [
+          "vendaje",
+          "el",
+          "Bandage"
+        ],
+        [
+          "camilla",
+          "la",
+          "Stretcher"
+        ],
+        [
+          "extinción de incendios",
+          "la",
+          "Firefighting"
+        ],
+        [
+          "socorrista",
+          "el/la",
+          "Rescuer"
+        ],
+        [
+          "bomberos",
+          "los",
+          "Fire service"
+        ]
+      ]
+    },
+    {
+      "n": "Athletics",
+      "p": [
+        [
+          "corredor",
+          "el",
+          "Runner"
+        ],
+        [
+          "carrera",
+          "la",
+          "Race"
+        ],
+        [
+          "distancia",
+          "la",
+          "Distance"
+        ],
+        [
+          "valla",
+          "la",
+          "Hurdle"
+        ],
+        [
+          "medalla",
+          "la",
+          "Medal"
+        ],
+        [
+          "récord",
+          "el",
+          "Record"
+        ]
+      ]
+    },
+    {
+      "n": "Cricket Terms",
+      "p": [
+        [
+          "portillo",
+          "el",
+          "Wicket"
+        ],
+        [
+          "bateador",
+          "el",
+          "Batter"
+        ],
+        [
+          "lanzador",
+          "el",
+          "Bowler"
+        ],
+        [
+          "árbitro",
+          "el",
+          "Umpire"
+        ],
+        [
+          "carrera",
+          "la",
+          "Run"
+        ],
+        [
+          "over",
+          "el",
+          "Over"
+        ]
+      ]
+    },
+    {
+      "n": "Football Terms",
+      "p": [
+        [
+          "portero",
+          "el",
+          "Goalkeeper"
+        ],
+        [
+          "poste de la portería",
+          "el",
+          "Goalpost"
+        ],
+        [
+          "penalti",
+          "el",
+          "Penalty"
+        ],
+        [
+          "pase",
+          "el",
+          "Pass"
+        ],
+        [
+          "árbitro",
+          "el",
+          "Referee"
+        ],
+        [
+          "mitad",
+          "la",
+          "Half"
+        ]
+      ]
+    },
+    {
+      "n": "Board Games",
+      "p": [
+        [
+          "ajedrez",
+          "el",
+          "Chess"
+        ],
+        [
+          "pieza",
+          "la",
+          "Game piece"
+        ],
+        [
+          "dado",
+          "el",
+          "Dice"
+        ],
+        [
+          "tablero",
+          "el",
+          "Board"
+        ],
+        [
+          "jugada",
+          "la",
+          "Move"
+        ],
+        [
+          "ganador",
+          "el",
+          "Winner"
+        ]
+      ]
+    },
+    {
+      "n": "Vehicle Parts",
+      "p": [
+        [
+          "rueda",
+          "la",
+          "Wheel"
+        ],
+        [
+          "motor",
+          "el",
+          "Engine"
+        ],
+        [
+          "freno",
+          "el",
+          "Brake"
+        ],
+        [
+          "volante",
+          "el",
+          "Steering wheel"
+        ],
+        [
+          "parabrisas",
+          "el",
+          "Windshield"
+        ],
+        [
+          "faro",
+          "el",
+          "Headlight"
+        ]
+      ]
+    },
+    {
+      "n": "Public Transport",
+      "p": [
+        [
+          "rickshaw",
+          "el",
+          "Rickshaw"
+        ],
+        [
+          "autorickshaw",
+          "el",
+          "Auto-rickshaw"
+        ],
+        [
+          "metro",
+          "el",
+          "Metro rail"
+        ],
+        [
+          "tarifa",
+          "la",
+          "Fare"
+        ],
+        [
+          "refugio para pasajeros",
+          "el",
+          "Passenger shelter"
+        ],
+        [
+          "ruta",
+          "la",
+          "Route"
+        ]
+      ]
+    },
+    {
+      "n": "Road Signs",
+      "p": [
+        [
+          "prohibido el paso",
+          "expresión",
+          "No entry"
+        ],
+        [
+          "sentido único",
+          "el",
+          "One way"
+        ],
+        [
+          "límite de velocidad",
+          "el",
+          "Speed limit"
+        ],
+        [
+          "señal de advertencia",
+          "la",
+          "Warning sign"
+        ],
+        [
+          "cruce",
+          "el",
+          "Crossing"
+        ],
+        [
+          "semáforo",
+          "el",
+          "Traffic light"
+        ]
+      ]
+    },
+    {
+      "n": "At the Airport",
+      "p": [
+        [
+          "facturación",
+          "la",
+          "Check-in"
+        ],
+        [
+          "control de pasaportes",
+          "el",
+          "Passport control"
+        ],
+        [
+          "salida",
+          "la",
+          "Departure"
+        ],
+        [
+          "llegada",
+          "la",
+          "Arrival"
+        ],
+        [
+          "recogida de equipaje",
+          "la",
+          "Baggage claim"
+        ],
+        [
+          "control de seguridad",
+          "el",
+          "Security check"
+        ]
+      ]
+    }
+  ]
+}

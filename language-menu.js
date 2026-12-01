@@ -127,6 +127,10 @@
 
         window.R = data.rounds;
         window.gameTitle = data.language.title;
+        document.body.classList.toggle(
+          'rtl-language',
+          language.code === 'ar' || language.code === 'fa'
+        );
         document.title = data.language.title;
         document.documentElement.lang = language.code;
 

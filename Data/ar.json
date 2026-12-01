@@ -1,0 +1,7012 @@
+{
+  "language": {
+    "code": "ar",
+    "name": "Arabic",
+    "nativeName": "العربية",
+    "title": "Arabic Link",
+    "fontFamily": "Noto Sans Arabic",
+    "description": "Match Arabic words with their English meanings"
+  },
+  "rounds": [
+    {
+      "n": "Common Objects",
+      "p": [
+        [
+          "كتاب",
+          "katab",
+          "Book"
+        ],
+        [
+          "طاولة",
+          "tawala",
+          "Table"
+        ],
+        [
+          "كرسي",
+          "karsay",
+          "Chair"
+        ],
+        [
+          "مرآة",
+          "mar'aa",
+          "Mirror"
+        ],
+        [
+          "مظلة",
+          "mazla",
+          "Umbrella"
+        ],
+        [
+          "دلو",
+          "dalw",
+          "Bucket"
+        ]
+      ]
+    },
+    {
+      "n": "Food Staples",
+      "p": [
+        [
+          "أرز",
+          "'araz",
+          "Rice"
+        ],
+        [
+          "سمك",
+          "samk",
+          "Fish"
+        ],
+        [
+          "خبز",
+          "kahbaz",
+          "Bread"
+        ],
+        [
+          "بيضة",
+          "bayda",
+          "Egg"
+        ],
+        [
+          "حليب",
+          "halyab",
+          "Milk"
+        ],
+        [
+          "سكر",
+          "sakr",
+          "Sugar"
+        ]
+      ]
+    },
+    {
+      "n": "Fruits",
+      "p": [
+        [
+          "مانجو",
+          "manajw",
+          "Mango"
+        ],
+        [
+          "برتقال",
+          "bartaqal",
+          "Orange"
+        ],
+        [
+          "موز",
+          "mawz",
+          "Banana"
+        ],
+        [
+          "تفاح",
+          "tafah",
+          "Apple"
+        ],
+        [
+          "ليمون",
+          "laymawn",
+          "Lemon"
+        ],
+        [
+          "عنب",
+          "'nab",
+          "Grape"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Utensils",
+      "p": [
+        [
+          "ملعقة",
+          "mal'qa",
+          "Spoon"
+        ],
+        [
+          "سكين",
+          "sakyan",
+          "Knife"
+        ],
+        [
+          "طبق",
+          "tabq",
+          "Plate"
+        ],
+        [
+          "كوب",
+          "kawb",
+          "Glass"
+        ],
+        [
+          "قدر",
+          "qadr",
+          "Pot"
+        ],
+        [
+          "موقد",
+          "mawqad",
+          "Stove"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Basics",
+      "p": [
+        [
+          "قميص",
+          "qamyas",
+          "Shirt"
+        ],
+        [
+          "بنطال",
+          "bantal",
+          "Pants"
+        ],
+        [
+          "حذاء",
+          "hadha'",
+          "Shoe"
+        ],
+        [
+          "قبعة",
+          "qab'a",
+          "Cap"
+        ],
+        [
+          "سترة",
+          "satra",
+          "Jacket"
+        ],
+        [
+          "تنورة",
+          "tanwara",
+          "Skirt"
+        ]
+      ]
+    },
+    {
+      "n": "Household Items",
+      "p": [
+        [
+          "باب",
+          "bab",
+          "Door"
+        ],
+        [
+          "نافذة",
+          "nafadha",
+          "Window"
+        ],
+        [
+          "سرير",
+          "saryar",
+          "Bed"
+        ],
+        [
+          "وسادة",
+          "wasada",
+          "Pillow"
+        ],
+        [
+          "بطانية",
+          "batanaya",
+          "Blanket"
+        ],
+        [
+          "جدار",
+          "jadar",
+          "Wall"
+        ]
+      ]
+    },
+    {
+      "n": "Stationery",
+      "p": [
+        [
+          "قلم",
+          "qalm",
+          "Pen"
+        ],
+        [
+          "ورق",
+          "warq",
+          "Paper"
+        ],
+        [
+          "حقيبة",
+          "haqyaba",
+          "Bag"
+        ],
+        [
+          "قلم رصاص",
+          "qalm rasas",
+          "Pencil"
+        ],
+        [
+          "ممحاة",
+          "mamhaa",
+          "Eraser"
+        ],
+        [
+          "مسطرة",
+          "mastara",
+          "Ruler"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Items",
+      "p": [
+        [
+          "هاتف",
+          "hataf",
+          "Phone"
+        ],
+        [
+          "مفتاح",
+          "maftah",
+          "Key"
+        ],
+        [
+          "ساعة",
+          "sa'a",
+          "Watch"
+        ],
+        [
+          "محفظة",
+          "mahfaza",
+          "Purse"
+        ],
+        [
+          "نظارات",
+          "nazarat",
+          "Glasses"
+        ],
+        [
+          "خاتم",
+          "kahatam",
+          "Ring"
+        ]
+      ]
+    },
+    {
+      "n": "Simple Adjectives",
+      "p": [
+        [
+          "كبير",
+          "kabyar",
+          "Big"
+        ],
+        [
+          "صغير",
+          "saghayr",
+          "Small"
+        ],
+        [
+          "جديد",
+          "jadyad",
+          "New"
+        ],
+        [
+          "قديم",
+          "qadyam",
+          "Old"
+        ],
+        [
+          "جيد",
+          "jayd",
+          "Good"
+        ],
+        [
+          "سيئ",
+          "say'i",
+          "Bad"
+        ]
+      ]
+    },
+    {
+      "n": "Around Town",
+      "p": [
+        [
+          "سوق",
+          "sawq",
+          "Market"
+        ],
+        [
+          "متجر",
+          "matjar",
+          "Shop"
+        ],
+        [
+          "طريق",
+          "taryaq",
+          "Road"
+        ],
+        [
+          "جسر",
+          "jasr",
+          "Bridge"
+        ],
+        [
+          "حديقة",
+          "hadyaqa",
+          "Park"
+        ],
+        [
+          "مستشفى",
+          "mastashafa",
+          "Hospital"
+        ]
+      ]
+    },
+    {
+      "n": "More Foods",
+      "p": [
+        [
+          "لحم",
+          "lahm",
+          "Meat"
+        ],
+        [
+          "دجاج",
+          "dajaj",
+          "Chicken"
+        ],
+        [
+          "عدس",
+          "'das",
+          "Lentils"
+        ],
+        [
+          "خضروات",
+          "kahdarwat",
+          "Vegetables"
+        ],
+        [
+          "حلويات",
+          "halwayat",
+          "Sweets"
+        ],
+        [
+          "معكرونة",
+          "m'karwana",
+          "Noodles"
+        ]
+      ]
+    },
+    {
+      "n": "Beverages",
+      "p": [
+        [
+          "شاي",
+          "sahay",
+          "Tea"
+        ],
+        [
+          "قهوة",
+          "qahwa",
+          "Coffee"
+        ],
+        [
+          "عصير",
+          "'sayr",
+          "Juice"
+        ],
+        [
+          "ماء",
+          "ma'",
+          "Water"
+        ],
+        [
+          "لاسي",
+          "lasay",
+          "Lassi"
+        ],
+        [
+          "مشروب غازي",
+          "masharwab gahazay",
+          "Cold drink"
+        ]
+      ]
+    },
+    {
+      "n": "Daily Actions",
+      "p": [
+        [
+          "أن يأكل",
+          "'an y'akal",
+          "To eat"
+        ],
+        [
+          "أن يشرب",
+          "'an yasharb",
+          "To drink"
+        ],
+        [
+          "أن ينام",
+          "'an yanam",
+          "To sleep"
+        ],
+        [
+          "أن يمشي",
+          "'an yamsahy",
+          "To walk"
+        ],
+        [
+          "أن يركض",
+          "'an yarkad",
+          "To run"
+        ],
+        [
+          "أن يجلس",
+          "'an yajlas",
+          "To sit"
+        ]
+      ]
+    },
+    {
+      "n": "Time Words",
+      "p": [
+        [
+          "اليوم",
+          "alaywam",
+          "Today"
+        ],
+        [
+          "غدًا",
+          "ghadan",
+          "Tomorrow"
+        ],
+        [
+          "أمس",
+          "'amas",
+          "Yesterday"
+        ],
+        [
+          "الصباح",
+          "alasbah",
+          "Morning"
+        ],
+        [
+          "الظهر",
+          "alazhar",
+          "Noon"
+        ],
+        [
+          "الليل",
+          "alalyal",
+          "Night"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Basics",
+      "p": [
+        [
+          "مطر",
+          "matr",
+          "Rain"
+        ],
+        [
+          "سطوع الشمس",
+          "satw' alashams",
+          "Sunshine"
+        ],
+        [
+          "سحابة",
+          "sahaba",
+          "Cloud"
+        ],
+        [
+          "ريح",
+          "rayh",
+          "Wind"
+        ],
+        [
+          "حار",
+          "har",
+          "Hot"
+        ],
+        [
+          "بارد",
+          "barad",
+          "Cold"
+        ]
+      ]
+    },
+    {
+      "n": "Transport",
+      "p": [
+        [
+          "سيارة",
+          "sayara",
+          "Car"
+        ],
+        [
+          "حافلة",
+          "hafala",
+          "Bus"
+        ],
+        [
+          "قطار",
+          "qatar",
+          "Train"
+        ],
+        [
+          "طائرة",
+          "ta'ira",
+          "Airplane"
+        ],
+        [
+          "قارب",
+          "qarab",
+          "Boat"
+        ],
+        [
+          "دراجة",
+          "daraja",
+          "Cycle"
+        ]
+      ]
+    },
+    {
+      "n": "Common Animals",
+      "p": [
+        [
+          "كلب",
+          "kalb",
+          "Dog"
+        ],
+        [
+          "قطة",
+          "qata",
+          "Cat"
+        ],
+        [
+          "بقرة",
+          "baqra",
+          "Cow"
+        ],
+        [
+          "ماعز",
+          "ma'z",
+          "Goat"
+        ],
+        [
+          "ديك",
+          "dayk",
+          "Rooster"
+        ],
+        [
+          "بطة",
+          "bata",
+          "Duck"
+        ]
+      ]
+    },
+    {
+      "n": "Colors",
+      "p": [
+        [
+          "أحمر",
+          "'ahamr",
+          "Red"
+        ],
+        [
+          "أزرق",
+          "'azarq",
+          "Blue"
+        ],
+        [
+          "أخضر",
+          "'akahdar",
+          "Green"
+        ],
+        [
+          "أصفر",
+          "'asafr",
+          "Yellow"
+        ],
+        [
+          "أبيض",
+          "'abayd",
+          "White"
+        ],
+        [
+          "أسود",
+          "'asawd",
+          "Black"
+        ]
+      ]
+    },
+    {
+      "n": "Body Parts",
+      "p": [
+        [
+          "رأس",
+          "r'as",
+          "Head"
+        ],
+        [
+          "عين",
+          "'yan",
+          "Eye"
+        ],
+        [
+          "أنف",
+          "'anaf",
+          "Nose"
+        ],
+        [
+          "أذن",
+          "'adahn",
+          "Ear"
+        ],
+        [
+          "فم",
+          "fam",
+          "Mouth"
+        ],
+        [
+          "يد",
+          "yad",
+          "Hand"
+        ]
+      ]
+    },
+    {
+      "n": "Nuclear Family",
+      "p": [
+        [
+          "أب",
+          "'ab",
+          "Father"
+        ],
+        [
+          "أم",
+          "'am",
+          "Mother"
+        ],
+        [
+          "أخ",
+          "'akah",
+          "Brother"
+        ],
+        [
+          "أخت",
+          "'akaht",
+          "Sister"
+        ],
+        [
+          "ابن",
+          "aban",
+          "Son"
+        ],
+        [
+          "ابنة",
+          "abana",
+          "Daughter"
+        ]
+      ]
+    },
+    {
+      "n": "Vegetables",
+      "p": [
+        [
+          "بطاطا",
+          "batata",
+          "Potato"
+        ],
+        [
+          "بصل",
+          "basl",
+          "Onion"
+        ],
+        [
+          "ثوم",
+          "tahwam",
+          "Garlic"
+        ],
+        [
+          "قرع",
+          "qar'",
+          "Bottle gourd"
+        ],
+        [
+          "موز أخضر",
+          "mawz 'akahdar",
+          "Raw banana"
+        ],
+        [
+          "فجل",
+          "fajl",
+          "Radish"
+        ]
+      ]
+    },
+    {
+      "n": "Spices",
+      "p": [
+        [
+          "مسحوق الكركم",
+          "mashawq alakrakm",
+          "Turmeric powder"
+        ],
+        [
+          "فلفل حار",
+          "falfal har",
+          "Chili"
+        ],
+        [
+          "كمون",
+          "kamwan",
+          "Cumin"
+        ],
+        [
+          "كزبرة",
+          "kazbara",
+          "Coriander"
+        ],
+        [
+          "زيت",
+          "zayt",
+          "Oil"
+        ],
+        [
+          "ملح",
+          "malh",
+          "Salt"
+        ]
+      ]
+    },
+    {
+      "n": "Cooking Methods",
+      "p": [
+        [
+          "مقلي",
+          "maqlay",
+          "Fried"
+        ],
+        [
+          "مطبوخ",
+          "matbawkah",
+          "Cooked"
+        ],
+        [
+          "محترق",
+          "mahtarq",
+          "Burnt"
+        ],
+        [
+          "نيء",
+          "nay'",
+          "Raw"
+        ],
+        [
+          "طازج",
+          "tazaj",
+          "Fresh"
+        ],
+        [
+          "خفيف ومائي",
+          "kahfayf wama'iy",
+          "Thin / watery"
+        ]
+      ]
+    },
+    {
+      "n": "Furniture",
+      "p": [
+        [
+          "خزانة ملابس",
+          "kahzana malabas",
+          "Wardrobe"
+        ],
+        [
+          "مصباح طاولة",
+          "masbah tawala",
+          "Table lamp"
+        ],
+        [
+          "أريكة",
+          "'arayka",
+          "Sofa"
+        ],
+        [
+          "سجادة",
+          "sajada",
+          "Carpet"
+        ],
+        [
+          "ستارة",
+          "satara",
+          "Curtain"
+        ],
+        [
+          "ثريا",
+          "tahraya",
+          "Chandelier"
+        ]
+      ]
+    },
+    {
+      "n": "Rooms",
+      "p": [
+        [
+          "مطبخ",
+          "matbakh",
+          "Kitchen"
+        ],
+        [
+          "حمام",
+          "hamam",
+          "Bathroom"
+        ],
+        [
+          "غرفة جلوس",
+          "gahrafa jalwas",
+          "Drawing room"
+        ],
+        [
+          "شرفة",
+          "sahrafa",
+          "Veranda"
+        ],
+        [
+          "سطح المنزل",
+          "sath alamnazl",
+          "Rooftop"
+        ],
+        [
+          "مرآب",
+          "mar'ab",
+          "Garage"
+        ]
+      ]
+    },
+    {
+      "n": "Garden",
+      "p": [
+        [
+          "زهرة",
+          "zahra",
+          "Flower"
+        ],
+        [
+          "شجرة",
+          "sahjara",
+          "Tree"
+        ],
+        [
+          "عشب",
+          "'sahb",
+          "Grass"
+        ],
+        [
+          "كرمة",
+          "karma",
+          "Vine"
+        ],
+        [
+          "بذرة",
+          "badhara",
+          "Seed"
+        ],
+        [
+          "تربة",
+          "tarba",
+          "Soil"
+        ]
+      ]
+    },
+    {
+      "n": "Quantity Words",
+      "p": [
+        [
+          "قطعة واحدة",
+          "qat'a wahada",
+          "One item"
+        ],
+        [
+          "قطعتان",
+          "qat'tan",
+          "Two items"
+        ],
+        [
+          "عدة",
+          "'da",
+          "Several"
+        ],
+        [
+          "كثير",
+          "kathayr",
+          "Many"
+        ],
+        [
+          "قليل",
+          "qalyal",
+          "Few"
+        ],
+        [
+          "الكل",
+          "alakl",
+          "All"
+        ]
+      ]
+    },
+    {
+      "n": "Directions",
+      "p": [
+        [
+          "الشمال",
+          "alashamal",
+          "North"
+        ],
+        [
+          "الجنوب",
+          "alajnawb",
+          "South"
+        ],
+        [
+          "الشرق",
+          "alasharq",
+          "East"
+        ],
+        [
+          "الغرب",
+          "alagharb",
+          "West"
+        ],
+        [
+          "أعلى",
+          "'a'la",
+          "Up"
+        ],
+        [
+          "أسفل",
+          "'asafl",
+          "Down"
+        ]
+      ]
+    },
+    {
+      "n": "More Animals",
+      "p": [
+        [
+          "فيل",
+          "fayl",
+          "Elephant"
+        ],
+        [
+          "نمر",
+          "namr",
+          "Tiger"
+        ],
+        [
+          "أسد",
+          "'asad",
+          "Lion"
+        ],
+        [
+          "غراب",
+          "gahrab",
+          "Crow"
+        ],
+        [
+          "ثعبان",
+          "tah'ban",
+          "Snake"
+        ],
+        [
+          "سلحفاة",
+          "salhafaa",
+          "Turtle"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Basics",
+      "p": [
+        [
+          "نهر",
+          "nahr",
+          "River"
+        ],
+        [
+          "بحر",
+          "bahr",
+          "Sea"
+        ],
+        [
+          "سماء",
+          "sama'",
+          "Sky"
+        ],
+        [
+          "شمس",
+          "sahmas",
+          "Sun"
+        ],
+        [
+          "قمر",
+          "qamr",
+          "Moon"
+        ],
+        [
+          "نجم",
+          "najm",
+          "Star"
+        ]
+      ]
+    },
+    {
+      "n": "Generations",
+      "p": [
+        [
+          "جد",
+          "jad",
+          "Grandfather"
+        ],
+        [
+          "جدة",
+          "jada",
+          "Grandmother"
+        ],
+        [
+          "حفيد",
+          "hafyad",
+          "Grandson"
+        ],
+        [
+          "حفيدة",
+          "hafyada",
+          "Granddaughter"
+        ],
+        [
+          "ابن",
+          "aban",
+          "Son"
+        ],
+        [
+          "طفل",
+          "tafl",
+          "Child / offspring"
+        ]
+      ]
+    },
+    {
+      "n": "Body Advanced",
+      "p": [
+        [
+          "ظهر",
+          "zahr",
+          "Back"
+        ],
+        [
+          "خصر",
+          "kahsar",
+          "Waist"
+        ],
+        [
+          "كتف",
+          "katf",
+          "Shoulder"
+        ],
+        [
+          "ركبة",
+          "rakba",
+          "Knee"
+        ],
+        [
+          "ساق",
+          "saq",
+          "Leg"
+        ],
+        [
+          "إصبع",
+          "'isab'",
+          "Finger"
+        ]
+      ]
+    },
+    {
+      "n": "Health",
+      "p": [
+        [
+          "دواء",
+          "dawa'",
+          "Medicine"
+        ],
+        [
+          "ألم",
+          "'alam",
+          "Pain"
+        ],
+        [
+          "حمى",
+          "hama",
+          "Fever"
+        ],
+        [
+          "سعال",
+          "s'al",
+          "Cough"
+        ],
+        [
+          "زكام",
+          "zakam",
+          "Cold"
+        ],
+        [
+          "اضطراب المعدة",
+          "adatrab alam'da",
+          "Upset stomach"
+        ]
+      ]
+    },
+    {
+      "n": "Basic Emotions",
+      "p": [
+        [
+          "سعيد",
+          "s'yad",
+          "Happy"
+        ],
+        [
+          "حزين",
+          "hazyan",
+          "Sad"
+        ],
+        [
+          "خوف",
+          "kahwaf",
+          "Fear"
+        ],
+        [
+          "غضب",
+          "gahdab",
+          "Anger"
+        ],
+        [
+          "متفاجئ",
+          "matfaj'i",
+          "Surprised"
+        ],
+        [
+          "منزعج",
+          "manz'j",
+          "Annoyed"
+        ]
+      ]
+    },
+    {
+      "n": "Personality",
+      "p": [
+        [
+          "ذكي",
+          "dahkay",
+          "Intelligent"
+        ],
+        [
+          "طيب القلب",
+          "tayb alaqlab",
+          "Kind-hearted"
+        ],
+        [
+          "جشع",
+          "jash'",
+          "Greedy"
+        ],
+        [
+          "شجاع",
+          "sahja'",
+          "Brave"
+        ],
+        [
+          "كسول",
+          "kaswal",
+          "Lazy"
+        ],
+        [
+          "متواضع",
+          "matwad'",
+          "Humble"
+        ]
+      ]
+    },
+    {
+      "n": "Social Actions",
+      "p": [
+        [
+          "أن يتحدث",
+          "'an yathadtah",
+          "To talk"
+        ],
+        [
+          "أن يستمع",
+          "'an yastam'",
+          "To listen"
+        ],
+        [
+          "أن يرى",
+          "'an yara",
+          "To see"
+        ],
+        [
+          "أن يفهم",
+          "'an yafham",
+          "To understand"
+        ],
+        [
+          "أن ينسى",
+          "'an yansa",
+          "To forget"
+        ],
+        [
+          "أن يتذكر",
+          "'an yatdahkar",
+          "To remember"
+        ]
+      ]
+    },
+    {
+      "n": "School Life",
+      "p": [
+        [
+          "أن يدرس",
+          "'an yadras",
+          "To study"
+        ],
+        [
+          "أن يكتب",
+          "'an yaktab",
+          "To write"
+        ],
+        [
+          "صف",
+          "saf",
+          "Class"
+        ],
+        [
+          "عطلة",
+          "'tala",
+          "Holiday"
+        ],
+        [
+          "واجب منزلي",
+          "wajab manzaly",
+          "Homework"
+        ],
+        [
+          "درس",
+          "dars",
+          "Lesson"
+        ]
+      ]
+    },
+    {
+      "n": "Office",
+      "p": [
+        [
+          "مكتب",
+          "maktab",
+          "Office"
+        ],
+        [
+          "اجتماع",
+          "ajatma'",
+          "Meeting"
+        ],
+        [
+          "مشروع",
+          "masharw'",
+          "Project"
+        ],
+        [
+          "موعد نهائي",
+          "maw'd naha'iy",
+          "Deadline"
+        ],
+        [
+          "مدير",
+          "madyar",
+          "Boss"
+        ],
+        [
+          "زميل",
+          "zamyal",
+          "Colleague"
+        ]
+      ]
+    },
+    {
+      "n": "Technology",
+      "p": [
+        [
+          "حاسوب",
+          "hasawb",
+          "Computer"
+        ],
+        [
+          "إنترنت",
+          "'inatrant",
+          "Internet"
+        ],
+        [
+          "موقع إلكتروني",
+          "mawq' 'ilaktarwany",
+          "Website"
+        ],
+        [
+          "بريد إلكتروني",
+          "baryad 'ilaktarwany",
+          "Email"
+        ],
+        [
+          "كلمة مرور",
+          "kalma marwar",
+          "Password"
+        ],
+        [
+          "شاشة",
+          "sahasaha",
+          "Screen"
+        ]
+      ]
+    },
+    {
+      "n": "Communication",
+      "p": [
+        [
+          "رسالة",
+          "rasala",
+          "Letter"
+        ],
+        [
+          "أخبار",
+          "'akahbar",
+          "News"
+        ],
+        [
+          "رسالة قصيرة",
+          "rasala qasyara",
+          "Message"
+        ],
+        [
+          "مكالمة هاتفية",
+          "makalama hatafya",
+          "Phone call"
+        ],
+        [
+          "مكالمة فيديو",
+          "makalama faydayw",
+          "Video call"
+        ],
+        [
+          "إشعار",
+          "'isah'ar",
+          "Notice"
+        ]
+      ]
+    },
+    {
+      "n": "Skilled Professions",
+      "p": [
+        [
+          "طبيب",
+          "tabyab",
+          "Doctor"
+        ],
+        [
+          "مهندس",
+          "mahnads",
+          "Engineer"
+        ],
+        [
+          "محام",
+          "maham",
+          "Lawyer"
+        ],
+        [
+          "ممرض",
+          "mamrad",
+          "Nurse"
+        ],
+        [
+          "فنان",
+          "fanan",
+          "Artist"
+        ],
+        [
+          "كاتب",
+          "katab",
+          "Writer"
+        ]
+      ]
+    },
+    {
+      "n": "Government",
+      "p": [
+        [
+          "حكومة",
+          "hakwama",
+          "Government"
+        ],
+        [
+          "انتخابات",
+          "anatkahabat",
+          "Election"
+        ],
+        [
+          "تصويت",
+          "taswayt",
+          "Vote"
+        ],
+        [
+          "رئيس",
+          "r'iyas",
+          "President"
+        ],
+        [
+          "وزير",
+          "wazyar",
+          "Minister"
+        ],
+        [
+          "برلمان",
+          "barlaman",
+          "Parliament"
+        ]
+      ]
+    },
+    {
+      "n": "Safety",
+      "p": [
+        [
+          "سرقة",
+          "sarqa",
+          "Theft"
+        ],
+        [
+          "حادث",
+          "hadath",
+          "Accident"
+        ],
+        [
+          "حالة طوارئ",
+          "hala tawar'i",
+          "Emergency"
+        ],
+        [
+          "سلامة",
+          "salama",
+          "Safety"
+        ],
+        [
+          "إنقاذ",
+          "'inaqadah",
+          "Rescue"
+        ],
+        [
+          "يقظة",
+          "yaqza",
+          "Alertness"
+        ]
+      ]
+    },
+    {
+      "n": "Trade",
+      "p": [
+        [
+          "أعمال تجارية",
+          "'a'mal tajaraya",
+          "Business"
+        ],
+        [
+          "صاحب متجر",
+          "sahab matjar",
+          "Shopkeeper"
+        ],
+        [
+          "مشتري",
+          "mashatray",
+          "Buyer"
+        ],
+        [
+          "بائع",
+          "ba'i'",
+          "Seller"
+        ],
+        [
+          "سعر",
+          "s'r",
+          "Price"
+        ],
+        [
+          "اتفاق",
+          "atafaq",
+          "Agreement"
+        ]
+      ]
+    },
+    {
+      "n": "Banking",
+      "p": [
+        [
+          "مال",
+          "mal",
+          "Money"
+        ],
+        [
+          "مصرف",
+          "masraf",
+          "Bank"
+        ],
+        [
+          "حساب",
+          "hasab",
+          "Account"
+        ],
+        [
+          "سحب",
+          "sahb",
+          "Withdrawal"
+        ],
+        [
+          "إيداع",
+          "'iyada'",
+          "Deposit"
+        ],
+        [
+          "محاسبة",
+          "mahasaba",
+          "Accounting"
+        ]
+      ]
+    },
+    {
+      "n": "Landforms",
+      "p": [
+        [
+          "جزيرة",
+          "jazyara",
+          "Island"
+        ],
+        [
+          "شلال",
+          "sahlal",
+          "Waterfall"
+        ],
+        [
+          "بحيرة",
+          "bahyara",
+          "Lake"
+        ],
+        [
+          "هضبة",
+          "hadba",
+          "Plateau"
+        ],
+        [
+          "ساحل",
+          "sahal",
+          "Coast"
+        ],
+        [
+          "مضيق",
+          "madyaq",
+          "Strait"
+        ]
+      ]
+    },
+    {
+      "n": "Places",
+      "p": [
+        [
+          "الهند",
+          "alahnad",
+          "India"
+        ],
+        [
+          "بنغلاديش",
+          "bangahladaysah",
+          "Bangladesh"
+        ],
+        [
+          "دكا",
+          "daka",
+          "Dhaka"
+        ],
+        [
+          "كولكاتا",
+          "kawlakata",
+          "Kolkata"
+        ],
+        [
+          "لندن",
+          "landan",
+          "London"
+        ],
+        [
+          "نيويورك",
+          "naywaywark",
+          "New York"
+        ]
+      ]
+    },
+    {
+      "n": "Worship",
+      "p": [
+        [
+          "معبد",
+          "m'bad",
+          "Temple"
+        ],
+        [
+          "مسجد",
+          "masjad",
+          "Mosque"
+        ],
+        [
+          "كنيسة",
+          "kanyasa",
+          "Church"
+        ],
+        [
+          "صلاة",
+          "salaa",
+          "Prayer"
+        ],
+        [
+          "دين",
+          "dayn",
+          "Religion"
+        ],
+        [
+          "عبادة",
+          "'bada",
+          "Worship"
+        ]
+      ]
+    },
+    {
+      "n": "Festivals",
+      "p": [
+        [
+          "مراسم عبادة",
+          "marasam 'bada",
+          "Worship ceremony"
+        ],
+        [
+          "عيد",
+          "'yad",
+          "Eid"
+        ],
+        [
+          "عيد الميلاد",
+          "'yad alamyalad",
+          "Christmas"
+        ],
+        [
+          "رأس السنة",
+          "r'as alasna",
+          "New Year"
+        ],
+        [
+          "ألعاب نارية",
+          "'al'ab naraya",
+          "Fireworks"
+        ],
+        [
+          "مراسم",
+          "marasam",
+          "Ceremony"
+        ]
+      ]
+    },
+    {
+      "n": "Creativity",
+      "p": [
+        [
+          "صورة",
+          "sawra",
+          "Picture"
+        ],
+        [
+          "أن يرسم",
+          "'an yarsam",
+          "To draw"
+        ],
+        [
+          "أغنية",
+          "'agahnaya",
+          "Song"
+        ],
+        [
+          "أن يعزف",
+          "'an y'zaf",
+          "To play instrument"
+        ],
+        [
+          "أن يرقص",
+          "'an yarqas",
+          "To dance"
+        ],
+        [
+          "أن يبدع",
+          "'an yabd'",
+          "To create"
+        ]
+      ]
+    },
+    {
+      "n": "Taste and Texture",
+      "p": [
+        [
+          "لزج",
+          "lazj",
+          "Sticky"
+        ],
+        [
+          "حامض",
+          "hamad",
+          "Sour"
+        ],
+        [
+          "مالح",
+          "malah",
+          "Salty"
+        ],
+        [
+          "حار",
+          "har",
+          "Spicy"
+        ],
+        [
+          "ناعم",
+          "na'm",
+          "Soft"
+        ],
+        [
+          "صلب",
+          "salb",
+          "Hard"
+        ]
+      ]
+    },
+    {
+      "n": "Construction",
+      "p": [
+        [
+          "طوب",
+          "tawb",
+          "Brick"
+        ],
+        [
+          "إسمنت",
+          "'isamnat",
+          "Cement"
+        ],
+        [
+          "رمل",
+          "raml",
+          "Sand"
+        ],
+        [
+          "حديد",
+          "hadyad",
+          "Iron"
+        ],
+        [
+          "خشب",
+          "kahsahb",
+          "Wood"
+        ],
+        [
+          "طلاء",
+          "tala'",
+          "Paint"
+        ]
+      ]
+    },
+    {
+      "n": "Senses",
+      "p": [
+        [
+          "رائحة",
+          "ra'iha",
+          "Smell"
+        ],
+        [
+          "مذاق",
+          "madhaq",
+          "Taste"
+        ],
+        [
+          "لمس",
+          "lams",
+          "Touch"
+        ],
+        [
+          "صوت",
+          "sawt",
+          "Sound"
+        ],
+        [
+          "بصر",
+          "basr",
+          "Sight"
+        ],
+        [
+          "سمع",
+          "sam'",
+          "Hearing"
+        ]
+      ]
+    },
+    {
+      "n": "Travel",
+      "p": [
+        [
+          "تذكرة",
+          "tadhakra",
+          "Ticket"
+        ],
+        [
+          "جواز سفر",
+          "jawaz safr",
+          "Passport"
+        ],
+        [
+          "تأشيرة",
+          "t'asahyara",
+          "Visa"
+        ],
+        [
+          "فندق",
+          "fandaq",
+          "Hotel"
+        ],
+        [
+          "أمتعة",
+          "'amat'a",
+          "Luggage"
+        ],
+        [
+          "رحلة",
+          "rahla",
+          "Journey"
+        ]
+      ]
+    },
+    {
+      "n": "Sports",
+      "p": [
+        [
+          "لعبة",
+          "l'ba",
+          "Game"
+        ],
+        [
+          "كريكيت",
+          "karyakyat",
+          "Cricket"
+        ],
+        [
+          "كرة القدم",
+          "kara alaqdam",
+          "Football"
+        ],
+        [
+          "فريق",
+          "faryaq",
+          "Team"
+        ],
+        [
+          "منافسة",
+          "manafasa",
+          "Competition"
+        ],
+        [
+          "بطل",
+          "batl",
+          "Champion"
+        ]
+      ]
+    },
+    {
+      "n": "Instruments",
+      "p": [
+        [
+          "طبلة",
+          "tabla",
+          "Tabla"
+        ],
+        [
+          "أكورديون",
+          "'akawradyawn",
+          "Harmonium"
+        ],
+        [
+          "ناي",
+          "nay",
+          "Flute"
+        ],
+        [
+          "سيتار",
+          "saytar",
+          "Sitar"
+        ],
+        [
+          "طبل",
+          "tabl",
+          "Drum"
+        ],
+        [
+          "كمان",
+          "kaman",
+          "Violin"
+        ]
+      ]
+    },
+    {
+      "n": "Agriculture",
+      "p": [
+        [
+          "زراعة",
+          "zara'a",
+          "Cultivation"
+        ],
+        [
+          "محصول",
+          "mahsawl",
+          "Crop"
+        ],
+        [
+          "أرض",
+          "'arad",
+          "Land"
+        ],
+        [
+          "ري",
+          "ray",
+          "Irrigation"
+        ],
+        [
+          "الزراعة",
+          "alazra'a",
+          "Agriculture"
+        ],
+        [
+          "حصاد",
+          "hasad",
+          "Harvest"
+        ]
+      ]
+    },
+    {
+      "n": "Measurements",
+      "p": [
+        [
+          "طول",
+          "tawl",
+          "Length"
+        ],
+        [
+          "عرض",
+          "'rad",
+          "Width"
+        ],
+        [
+          "ارتفاع",
+          "aratfa'",
+          "Height"
+        ],
+        [
+          "وزن",
+          "wazn",
+          "Weight"
+        ],
+        [
+          "حجم",
+          "hajm",
+          "Volume"
+        ],
+        [
+          "درجة الحرارة",
+          "darja alahrara",
+          "Temperature"
+        ]
+      ]
+    },
+    {
+      "n": "Food Prep",
+      "p": [
+        [
+          "أن يخلط",
+          "'an yakhalt",
+          "To mix"
+        ],
+        [
+          "أن يقطع",
+          "'an yaqt'",
+          "To cut"
+        ],
+        [
+          "أن يهرس",
+          "'an yahras",
+          "To mash"
+        ],
+        [
+          "أن يصفّي",
+          "'an yusaffi",
+          "To strain"
+        ],
+        [
+          "أن يتماسك",
+          "'an yatmasak",
+          "To set"
+        ],
+        [
+          "أن يسخن",
+          "'an yaskahn",
+          "To heat"
+        ]
+      ]
+    },
+    {
+      "n": "Social Issues",
+      "p": [
+        [
+          "فقر",
+          "faqr",
+          "Poverty"
+        ],
+        [
+          "بطالة",
+          "batala",
+          "Unemployment"
+        ],
+        [
+          "تعليم",
+          "t'laym",
+          "Education"
+        ],
+        [
+          "صحة",
+          "saha",
+          "Health"
+        ],
+        [
+          "بيئة",
+          "bay'ia",
+          "Environment"
+        ],
+        [
+          "تلوث",
+          "talwath",
+          "Pollution"
+        ]
+      ]
+    },
+    {
+      "n": "Fitness",
+      "p": [
+        [
+          "تمرين",
+          "tamrayn",
+          "Exercise"
+        ],
+        [
+          "جري",
+          "jary",
+          "Running"
+        ],
+        [
+          "سباحة",
+          "sabaha",
+          "Swimming"
+        ],
+        [
+          "صالة رياضية",
+          "sala rayadaya",
+          "Gym"
+        ],
+        [
+          "يوغا",
+          "yawgaha",
+          "Yoga"
+        ],
+        [
+          "كمال الأجسام",
+          "kamal al'ajasam",
+          "Bodybuilding"
+        ]
+      ]
+    },
+    {
+      "n": "Maritime",
+      "p": [
+        [
+          "سفينة",
+          "safyana",
+          "Ship"
+        ],
+        [
+          "بحار",
+          "bahar",
+          "Sailor"
+        ],
+        [
+          "ميناء",
+          "mayna'",
+          "Port"
+        ],
+        [
+          "مرساة",
+          "marsaa",
+          "Anchor"
+        ],
+        [
+          "مد وجزر",
+          "mad wajzar",
+          "Tide"
+        ],
+        [
+          "منارة",
+          "manara",
+          "Lighthouse"
+        ]
+      ]
+    },
+    {
+      "n": "Cinema",
+      "p": [
+        [
+          "سينما",
+          "saynama",
+          "Cinema"
+        ],
+        [
+          "فيلم",
+          "faylam",
+          "Film"
+        ],
+        [
+          "ممثل",
+          "mamtahl",
+          "Actor"
+        ],
+        [
+          "ممثلة",
+          "mamtahla",
+          "Actress"
+        ],
+        [
+          "مخرج",
+          "makharj",
+          "Director"
+        ],
+        [
+          "سيناريو",
+          "saynarayw",
+          "Screenplay"
+        ]
+      ]
+    },
+    {
+      "n": "Science",
+      "p": [
+        [
+          "مختبر",
+          "makhatbar",
+          "Laboratory"
+        ],
+        [
+          "ذرة",
+          "dahra",
+          "Atom"
+        ],
+        [
+          "جزيء",
+          "jazy'",
+          "Molecule"
+        ],
+        [
+          "طاقة",
+          "taqa",
+          "Energy"
+        ],
+        [
+          "إشعاع",
+          "'isah'a'",
+          "Radiation"
+        ],
+        [
+          "تجربة",
+          "tajraba",
+          "Experiment"
+        ]
+      ]
+    },
+    {
+      "n": "Politics",
+      "p": [
+        [
+          "ديمقراطية",
+          "daymaqrataya",
+          "Democracy"
+        ],
+        [
+          "ديكتاتورية",
+          "daykatatawraya",
+          "Dictatorship"
+        ],
+        [
+          "ثورة",
+          "tahwara",
+          "Revolution"
+        ],
+        [
+          "إصلاح",
+          "'isalah",
+          "Reform"
+        ],
+        [
+          "مقاومة",
+          "maqawama",
+          "Resistance"
+        ],
+        [
+          "حركة",
+          "harka",
+          "Movement"
+        ]
+      ]
+    },
+    {
+      "n": "Economics",
+      "p": [
+        [
+          "إنتاج",
+          "'inataj",
+          "Production"
+        ],
+        [
+          "استهلاك",
+          "asathalak",
+          "Consumption"
+        ],
+        [
+          "تسويق",
+          "taswayq",
+          "Marketing"
+        ],
+        [
+          "تصدير",
+          "tasdayr",
+          "Export"
+        ],
+        [
+          "استيراد",
+          "asatyarad",
+          "Import"
+        ],
+        [
+          "تضخم",
+          "tadkahm",
+          "Inflation"
+        ]
+      ]
+    },
+    {
+      "n": "Environment",
+      "p": [
+        [
+          "مناخ",
+          "manakah",
+          "Climate"
+        ],
+        [
+          "إزالة الغابات",
+          "'izala alaghabat",
+          "Deforestation"
+        ],
+        [
+          "تنوع بيولوجي",
+          "tanw' baywalwajy",
+          "Biodiversity"
+        ],
+        [
+          "نظام بيئي",
+          "nazam bay'iy",
+          "Ecosystem"
+        ],
+        [
+          "مستدام",
+          "mastadam",
+          "Sustainable"
+        ],
+        [
+          "إعادة التشجير",
+          "'i'ada alatsahjayr",
+          "Afforestation"
+        ]
+      ]
+    },
+    {
+      "n": "History",
+      "p": [
+        [
+          "قديم",
+          "qadyam",
+          "Ancient"
+        ],
+        [
+          "علم الآثار",
+          "'lam al'atahar",
+          "Archaeology"
+        ],
+        [
+          "حضارة",
+          "hadara",
+          "Civilization"
+        ],
+        [
+          "سلالة حاكمة",
+          "salala hakama",
+          "Dynasty"
+        ],
+        [
+          "نضال الاستقلال",
+          "nadal alasatqalal",
+          "Independence struggle"
+        ],
+        [
+          "نصب تذكاري",
+          "nasb tadhakaray",
+          "Monument"
+        ]
+      ]
+    },
+    {
+      "n": "Culture",
+      "p": [
+        [
+          "تراث",
+          "taratah",
+          "Heritage"
+        ],
+        [
+          "عرف",
+          "'raf",
+          "Custom"
+        ],
+        [
+          "تقليد",
+          "taqlayd",
+          "Tradition"
+        ],
+        [
+          "ثقافة شعبية",
+          "tahqafa sah'baya",
+          "Folk culture"
+        ],
+        [
+          "طقس",
+          "taqs",
+          "Ritual"
+        ],
+        [
+          "انسجام",
+          "anasjam",
+          "Harmony / unison"
+        ]
+      ]
+    },
+    {
+      "n": "Linguistics",
+      "p": [
+        [
+          "قواعد",
+          "qawa'd",
+          "Grammar"
+        ],
+        [
+          "جملة",
+          "jamla",
+          "Sentence"
+        ],
+        [
+          "حرف",
+          "harf",
+          "Letter / character"
+        ],
+        [
+          "معنى",
+          "m'na",
+          "Meaning"
+        ],
+        [
+          "نطق",
+          "natq",
+          "Pronunciation"
+        ],
+        [
+          "لغة",
+          "lagha",
+          "Language"
+        ]
+      ]
+    },
+    {
+      "n": "In-Laws",
+      "p": [
+        [
+          "حمو",
+          "hamw",
+          "Father-in-law"
+        ],
+        [
+          "حماة",
+          "hamaa",
+          "Mother-in-law"
+        ],
+        [
+          "أخ الزوج الأصغر",
+          "'akah alazwaj al'asaghar",
+          "Husband's younger brother"
+        ],
+        [
+          "أخت الزوج",
+          "'akaht alazwaj",
+          "Husband's sister"
+        ],
+        [
+          "عم",
+          "'m",
+          "Father's elder brother / paternal uncle"
+        ],
+        [
+          "كنة",
+          "kana",
+          "Daughter-in-law"
+        ]
+      ]
+    },
+    {
+      "n": "Internal Organs",
+      "p": [
+        [
+          "كبد",
+          "kabd",
+          "Liver"
+        ],
+        [
+          "كلية",
+          "kalya",
+          "Kidney"
+        ],
+        [
+          "عضلة",
+          "'dala",
+          "Muscle"
+        ],
+        [
+          "مفصل",
+          "mafsal",
+          "Joint"
+        ],
+        [
+          "مرض",
+          "mard",
+          "Disease"
+        ],
+        [
+          "علاج",
+          "'laj",
+          "Remedy"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Cooking",
+      "p": [
+        [
+          "مزيج توابل",
+          "mazyaj tawabal",
+          "Spice mix"
+        ],
+        [
+          "خضروات بالكاري",
+          "kahdarwat balakaray",
+          "Curry vegetables"
+        ],
+        [
+          "مرق خفيف",
+          "marq kahfayf",
+          "Watery curry"
+        ],
+        [
+          "محمّر",
+          "muhammar",
+          "Roasted / browned"
+        ],
+        [
+          "مسلوق",
+          "maslawq",
+          "Boiled"
+        ],
+        [
+          "صلصة تشاتني",
+          "salsa tashatany",
+          "Chutney"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Dress",
+      "p": [
+        [
+          "ساري",
+          "saray",
+          "Sari"
+        ],
+        [
+          "دوتي تقليدي",
+          "dawtay taqlayday",
+          "Traditional dhoti"
+        ],
+        [
+          "قميص داخلي",
+          "qamyas dakahlay",
+          "Undershirt / vest"
+        ],
+        [
+          "رداء علوي",
+          "rada' 'lawy",
+          "Upper garment"
+        ],
+        [
+          "وشاح",
+          "washah",
+          "Scarf / veil"
+        ],
+        [
+          "لونغي",
+          "lawnaghay",
+          "Lungi"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Crafts",
+      "p": [
+        [
+          "صناعة الفخار",
+          "sana'a alafkahar",
+          "Pottery"
+        ],
+        [
+          "نسيج يدوي",
+          "nasyaj yadway",
+          "Handloom"
+        ],
+        [
+          "حياكة",
+          "hayaka",
+          "Weaving"
+        ],
+        [
+          "نسيج جامداني",
+          "nasyaj jamadanay",
+          "Jamdani weaving"
+        ],
+        [
+          "تطريز ناكشي",
+          "tatrayz nakashay",
+          "Nakshi embroidery"
+        ],
+        [
+          "موسلين",
+          "mawsalyan",
+          "Muslin"
+        ]
+      ]
+    },
+    {
+      "n": "Severe Weather",
+      "p": [
+        [
+          "برق",
+          "barq",
+          "Lightning"
+        ],
+        [
+          "إعصار",
+          "'i'sar",
+          "Cyclone"
+        ],
+        [
+          "ضباب",
+          "dabab",
+          "Fog / mist"
+        ],
+        [
+          "تساقط الثلوج",
+          "tasaqat alathalwaj",
+          "Snowfall"
+        ],
+        [
+          "زلزال",
+          "zalzal",
+          "Earthquake"
+        ],
+        [
+          "فيضان",
+          "faydan",
+          "Flood"
+        ]
+      ]
+    },
+    {
+      "n": "Wildlife",
+      "p": [
+        [
+          "ابن آوى",
+          "aban 'awa",
+          "Jackal"
+        ],
+        [
+          "تمساح",
+          "tamsah",
+          "Crocodile"
+        ],
+        [
+          "غزال",
+          "gahzal",
+          "Deer"
+        ],
+        [
+          "قرد",
+          "qard",
+          "Monkey"
+        ],
+        [
+          "كوبرا",
+          "kawbara",
+          "Cobra"
+        ],
+        [
+          "نمس",
+          "nams",
+          "Mongoose"
+        ]
+      ]
+    },
+    {
+      "n": "Advanced Geography",
+      "p": [
+        [
+          "صحراء",
+          "sahra'",
+          "Desert"
+        ],
+        [
+          "جزيرة نهرية",
+          "jazyara nahraya",
+          "Riverine island"
+        ],
+        [
+          "قناة",
+          "qanaa",
+          "Canal"
+        ],
+        [
+          "أرض رطبة",
+          "'arad ratba",
+          "Wetland / lake"
+        ],
+        [
+          "خزان",
+          "kahzan",
+          "Reservoir"
+        ],
+        [
+          "وادٍ",
+          "wadin",
+          "Valley"
+        ]
+      ]
+    },
+    {
+      "n": "Traditional Jobs",
+      "p": [
+        [
+          "حرفي",
+          "harfay",
+          "Artisan"
+        ],
+        [
+          "بنّاء",
+          "banna'",
+          "Mason"
+        ],
+        [
+          "صياد",
+          "sayad",
+          "Fisherman"
+        ],
+        [
+          "مزارع",
+          "mazar'",
+          "Farmer"
+        ],
+        [
+          "تاجر",
+          "tajar",
+          "Merchant"
+        ],
+        [
+          "مهندس معماري",
+          "mahnads m'maray",
+          "Architect"
+        ]
+      ]
+    },
+    {
+      "n": "Commerce",
+      "p": [
+        [
+          "ربح",
+          "rabh",
+          "Profit"
+        ],
+        [
+          "خسارة",
+          "kahsara",
+          "Loss"
+        ],
+        [
+          "معاملة",
+          "m'amala",
+          "Transaction"
+        ],
+        [
+          "استثمار",
+          "asattahmar",
+          "Investment"
+        ],
+        [
+          "دين",
+          "dayn",
+          "Debt / loan"
+        ],
+        [
+          "مدخرات",
+          "madkahrat",
+          "Savings"
+        ]
+      ]
+    },
+    {
+      "n": "Social Relations",
+      "p": [
+        [
+          "احترام",
+          "ahatram",
+          "Respect"
+        ],
+        [
+          "عدم احترام",
+          "'dam ahatram",
+          "Disrespect"
+        ],
+        [
+          "ثقة",
+          "tahqa",
+          "Trust"
+        ],
+        [
+          "تعاطف",
+          "t'ataf",
+          "Empathy"
+        ],
+        [
+          "غيرة",
+          "gahyara",
+          "Jealousy"
+        ],
+        [
+          "غرور",
+          "gahrawr",
+          "Arrogance"
+        ]
+      ]
+    },
+    {
+      "n": "Justice",
+      "p": [
+        [
+          "حكم",
+          "hakm",
+          "Judgment"
+        ],
+        [
+          "محكمة",
+          "mahkama",
+          "Court"
+        ],
+        [
+          "قانون",
+          "qanawn",
+          "Law"
+        ],
+        [
+          "شاهد",
+          "sahahad",
+          "Witness"
+        ],
+        [
+          "سجين",
+          "sajyan",
+          "Prisoner"
+        ],
+        [
+          "عقوبة",
+          "'qawba",
+          "Punishment"
+        ]
+      ]
+    },
+    {
+      "n": "Seasons",
+      "p": [
+        [
+          "ربيع",
+          "raby'",
+          "Spring"
+        ],
+        [
+          "صيف",
+          "sayf",
+          "Summer"
+        ],
+        [
+          "موسم الأمطار",
+          "mawsam al'amatar",
+          "Monsoon"
+        ],
+        [
+          "خريف",
+          "kahrayf",
+          "Autumn"
+        ],
+        [
+          "ما قبل الشتاء",
+          "ma qabl alashata'",
+          "Pre-winter"
+        ],
+        [
+          "شتاء",
+          "sahta'",
+          "Winter"
+        ]
+      ]
+    },
+    {
+      "n": "Deep Emotions",
+      "p": [
+        [
+          "فرح",
+          "farh",
+          "Joy"
+        ],
+        [
+          "كآبة",
+          "k'aba",
+          "Melancholy"
+        ],
+        [
+          "قلق",
+          "qalq",
+          "Anxiety"
+        ],
+        [
+          "رعب",
+          "r'b",
+          "Terror / panic"
+        ],
+        [
+          "ندم",
+          "nadm",
+          "Regret"
+        ],
+        [
+          "جرح الكرامة",
+          "jarh alakrama",
+          "Offended pride"
+        ]
+      ]
+    },
+    {
+      "n": "Core Values",
+      "p": [
+        [
+          "حرية",
+          "harya",
+          "Freedom"
+        ],
+        [
+          "حقيقة",
+          "haqyaqa",
+          "Truth"
+        ],
+        [
+          "باطل",
+          "batal",
+          "Falsehood"
+        ],
+        [
+          "عدالة",
+          "'dala",
+          "Justice"
+        ],
+        [
+          "ظلم",
+          "zalm",
+          "Injustice"
+        ],
+        [
+          "واجب",
+          "wajab",
+          "Duty"
+        ]
+      ]
+    },
+    {
+      "n": "Literary Nature",
+      "p": [
+        [
+          "طبيعة",
+          "taby'a",
+          "Nature"
+        ],
+        [
+          "غابة",
+          "gahaba",
+          "Forest / woodland"
+        ],
+        [
+          "أفق",
+          "'afaq",
+          "Horizon"
+        ],
+        [
+          "ليل",
+          "layl",
+          "Night (literary)"
+        ],
+        [
+          "غسق",
+          "gahsaq",
+          "Dusk / evening"
+        ],
+        [
+          "فجر",
+          "fajr",
+          "Early morning"
+        ]
+      ]
+    },
+    {
+      "n": "Literature Forms",
+      "p": [
+        [
+          "شعر",
+          "sah'r",
+          "Poetry"
+        ],
+        [
+          "رواية",
+          "rawaya",
+          "Novel"
+        ],
+        [
+          "مسرحية",
+          "masrahya",
+          "Drama / play"
+        ],
+        [
+          "مقال",
+          "maqal",
+          "Essay"
+        ],
+        [
+          "نثر",
+          "nathar",
+          "Prose"
+        ],
+        [
+          "بيت شعر",
+          "bayt sah'r",
+          "Verse"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Register",
+      "p": [
+        [
+          "حضور",
+          "hadwar",
+          "Presence"
+        ],
+        [
+          "غياب",
+          "gahyab",
+          "Absence"
+        ],
+        [
+          "موافقة",
+          "mawafaqa",
+          "Consent"
+        ],
+        [
+          "اعتراض",
+          "a'tarad",
+          "Dissent"
+        ],
+        [
+          "استدعاء",
+          "asatd'a'",
+          "Summons / call"
+        ],
+        [
+          "رفض",
+          "rafd",
+          "Rejection"
+        ]
+      ]
+    },
+    {
+      "n": "Journalism",
+      "p": [
+        [
+          "أخبار",
+          "'akahbar",
+          "News"
+        ],
+        [
+          "محرر",
+          "mahrar",
+          "Editor"
+        ],
+        [
+          "تقرير",
+          "taqrayr",
+          "Report"
+        ],
+        [
+          "بيان",
+          "bayan",
+          "Statement"
+        ],
+        [
+          "تعليق",
+          "t'layq",
+          "Commentary"
+        ],
+        [
+          "مقابلة",
+          "maqabala",
+          "Interview"
+        ]
+      ]
+    },
+    {
+      "n": "Academic",
+      "p": [
+        [
+          "بحث",
+          "bahtah",
+          "Research"
+        ],
+        [
+          "نظرية",
+          "nazraya",
+          "Theory"
+        ],
+        [
+          "دليل",
+          "dalyal",
+          "Evidence / proof"
+        ],
+        [
+          "ملاحظة",
+          "malahaza",
+          "Observation"
+        ],
+        [
+          "تحليل",
+          "tahlayl",
+          "Analysis"
+        ],
+        [
+          "تركيب",
+          "tarkayb",
+          "Synthesis"
+        ]
+      ]
+    },
+    {
+      "n": "Poetic Words",
+      "p": [
+        [
+          "سماء",
+          "sama'",
+          "Sky (poetic)"
+        ],
+        [
+          "ظلام",
+          "zalam",
+          "Darkness"
+        ],
+        [
+          "شعاع",
+          "sah'a'",
+          "Ray of light"
+        ],
+        [
+          "قمر",
+          "qamr",
+          "Moon (poetic)"
+        ],
+        [
+          "فجر",
+          "fajr",
+          "Dawn / reddish"
+        ],
+        [
+          "نور",
+          "nawr",
+          "Light"
+        ]
+      ]
+    },
+    {
+      "n": "Formal Connectors",
+      "p": [
+        [
+          "لذلك",
+          "ladhalk",
+          "Therefore"
+        ],
+        [
+          "وبناءً على ذلك",
+          "wa bina'an 'ala dhalik",
+          "Accordingly"
+        ],
+        [
+          "منهجي",
+          "manhajy",
+          "Systematic"
+        ],
+        [
+          "لا غنى عنه",
+          "la gahna 'nah",
+          "Indispensable"
+        ],
+        [
+          "مؤقتًا",
+          "mu'aqqatan",
+          "For now / temporarily"
+        ],
+        [
+          "فورًا",
+          "fawran",
+          "Immediately"
+        ]
+      ]
+    },
+    {
+      "n": "Sophisticated Adj.",
+      "p": [
+        [
+          "متواصل",
+          "matwasal",
+          "Uninterrupted"
+        ],
+        [
+          "بلا حدود",
+          "bala hadwad",
+          "Limitless / boundless"
+        ],
+        [
+          "غير مرئي",
+          "gahyar mar'iy",
+          "Invisible"
+        ],
+        [
+          "لا نهائي",
+          "la naha'iy",
+          "Infinite"
+        ],
+        [
+          "أصيل",
+          "'asayl",
+          "Natural / genuine"
+        ],
+        [
+          "بلا عوائق",
+          "bala 'wa'iq",
+          "Unhindered"
+        ]
+      ]
+    },
+    {
+      "n": "Philosophy",
+      "p": [
+        [
+          "وجود",
+          "wajwad",
+          "Existence"
+        ],
+        [
+          "وعي",
+          "w'y",
+          "Consciousness"
+        ],
+        [
+          "معرفة",
+          "m'rafa",
+          "Knowledge"
+        ],
+        [
+          "جهل",
+          "jahl",
+          "Ignorance"
+        ],
+        [
+          "تحرر",
+          "tahrar",
+          "Liberation"
+        ],
+        [
+          "عبودية",
+          "'bawdaya",
+          "Bondage"
+        ]
+      ]
+    },
+    {
+      "n": "Time Concepts",
+      "p": [
+        [
+          "لحظة",
+          "lahza",
+          "Moment"
+        ],
+        [
+          "غمضة عين",
+          "gahmada 'yan",
+          "Blink of an eye"
+        ],
+        [
+          "حقبة",
+          "haqba",
+          "Era / epoch"
+        ],
+        [
+          "ماضٍ",
+          "madin",
+          "Past"
+        ],
+        [
+          "أبدية",
+          "'abadya",
+          "Eternity"
+        ],
+        [
+          "عابر",
+          "'abar",
+          "Momentary / fleeting"
+        ]
+      ]
+    },
+    {
+      "n": "Mathematics",
+      "p": [
+        [
+          "جمع",
+          "jam'",
+          "Addition"
+        ],
+        [
+          "طرح",
+          "tarh",
+          "Subtraction"
+        ],
+        [
+          "ضرب",
+          "darb",
+          "Multiplication"
+        ],
+        [
+          "قسمة",
+          "qasma",
+          "Division"
+        ],
+        [
+          "معادلة",
+          "m'adala",
+          "Equation"
+        ],
+        [
+          "هندسة",
+          "handasa",
+          "Geometry"
+        ]
+      ]
+    },
+    {
+      "n": "Music and Arts",
+      "p": [
+        [
+          "لحن",
+          "lahn",
+          "Melody / note"
+        ],
+        [
+          "إيقاع",
+          "'iyaqa'",
+          "Rhythm / beat"
+        ],
+        [
+          "عزف موسيقي",
+          "'zaf mawsayqay",
+          "Instrumental performance"
+        ],
+        [
+          "موسيقى",
+          "mawsayqa",
+          "Music"
+        ],
+        [
+          "رقص",
+          "raqs",
+          "Dance"
+        ],
+        [
+          "إلقاء",
+          "'ilaqa'",
+          "Recitation"
+        ]
+      ]
+    },
+    {
+      "n": "Descriptive Compounds",
+      "p": [
+        [
+          "وجه مبتسم",
+          "wajh mabtasm",
+          "Smiling face"
+        ],
+        [
+          "دامع",
+          "dam'",
+          "Tearful"
+        ],
+        [
+          "خلاب",
+          "kahlab",
+          "Pleasant / scenic"
+        ],
+        [
+          "متعذر الوصول",
+          "mat'dahr alawsawl",
+          "Inaccessible"
+        ],
+        [
+          "متاح بسهولة",
+          "matah bashawla",
+          "Easily available"
+        ],
+        [
+          "نادر",
+          "nadar",
+          "Rare / scarce"
+        ]
+      ]
+    },
+    {
+      "n": "Negative Prefixes",
+      "p": [
+        [
+          "غير مصرح به",
+          "gahyar masrah bah",
+          "Unauthorized"
+        ],
+        [
+          "غير ضروري",
+          "gahyar darwary",
+          "Unnecessary"
+        ],
+        [
+          "غير أمين",
+          "gahyar 'amayn",
+          "Dishonest"
+        ],
+        [
+          "ناكر للجميل",
+          "nakar laljamyal",
+          "Ungrateful"
+        ],
+        [
+          "غير حقيقي",
+          "gahyar haqyaqy",
+          "Unreal"
+        ],
+        [
+          "عنيد",
+          "'nayd",
+          "Unyielding"
+        ]
+      ]
+    },
+    {
+      "n": "Rise and Fall",
+      "p": [
+        [
+          "هزيمة",
+          "hazyama",
+          "Defeat / downfall"
+        ],
+        [
+          "صعود",
+          "s'wad",
+          "Ascension / rise"
+        ],
+        [
+          "انحدار",
+          "anahdar",
+          "Fall / decline"
+        ],
+        [
+          "إحياء",
+          "'ihaya'",
+          "Revival"
+        ],
+        [
+          "تدهور",
+          "tadhawr",
+          "Degeneration"
+        ],
+        [
+          "تقدم",
+          "taqdam",
+          "Progress / improvement"
+        ]
+      ]
+    },
+    {
+      "n": "Breakfast",
+      "p": [
+        [
+          "إفطار",
+          "'ifatar",
+          "Breakfast"
+        ],
+        [
+          "خبز مسطح",
+          "kahbaz mastah",
+          "Flatbread"
+        ],
+        [
+          "أرز منتفخ",
+          "'araz mantafkah",
+          "Puffed rice"
+        ],
+        [
+          "زبدة",
+          "zabda",
+          "Butter"
+        ],
+        [
+          "عسل",
+          "'sal",
+          "Honey"
+        ],
+        [
+          "مربى",
+          "marba",
+          "Jam"
+        ]
+      ]
+    },
+    {
+      "n": "Desserts",
+      "p": [
+        [
+          "بودينغ الأرز",
+          "bawdaynagh al'araz",
+          "Rice pudding"
+        ],
+        [
+          "راسغولا",
+          "rasaghawla",
+          "Rasgulla"
+        ],
+        [
+          "سانديش",
+          "sanadyash",
+          "Sandesh"
+        ],
+        [
+          "كعكة الأرز",
+          "k'ka al'araz",
+          "Rice cake"
+        ],
+        [
+          "أرز بالحليب",
+          "'araz balahlayb",
+          "Kheer"
+        ],
+        [
+          "آيس كريم",
+          "'ayas karyam",
+          "Ice cream"
+        ]
+      ]
+    },
+    {
+      "n": "Seafood",
+      "p": [
+        [
+          "سمك الهيلسا",
+          "samk alahyalsa",
+          "Hilsa"
+        ],
+        [
+          "روبيان",
+          "rawbayan",
+          "Prawn"
+        ],
+        [
+          "سلطعون",
+          "salt'wan",
+          "Crab"
+        ],
+        [
+          "محار",
+          "mahar",
+          "Oyster"
+        ],
+        [
+          "تونة",
+          "tawna",
+          "Tuna"
+        ],
+        [
+          "سمك مجفف",
+          "samk majfaf",
+          "Dried fish"
+        ]
+      ]
+    },
+    {
+      "n": "Kitchen Actions",
+      "p": [
+        [
+          "أن يغسل",
+          "'an yaghasl",
+          "To wash"
+        ],
+        [
+          "أن ينقع",
+          "'an yanq'",
+          "To soak"
+        ],
+        [
+          "أن يغلي",
+          "'an yaghaly",
+          "To boil"
+        ],
+        [
+          "أن يشوي",
+          "'an yashawy",
+          "To roast"
+        ],
+        [
+          "تقديم الطعام",
+          "taqdaym alat'am",
+          "Serving"
+        ],
+        [
+          "أن يتذوق",
+          "'an yatdahwaq",
+          "To taste"
+        ]
+      ]
+    },
+    {
+      "n": "Bathroom",
+      "p": [
+        [
+          "صابون",
+          "sabawn",
+          "Soap"
+        ],
+        [
+          "منشفة",
+          "mansahfa",
+          "Towel"
+        ],
+        [
+          "فرشاة",
+          "farsahaa",
+          "Brush"
+        ],
+        [
+          "أن ينظف أسنانه",
+          "'an yanzaf 'asananah",
+          "To brush teeth"
+        ],
+        [
+          "مغسلة",
+          "maghasla",
+          "Washbasin"
+        ],
+        [
+          "دش",
+          "dash",
+          "Shower"
+        ]
+      ]
+    },
+    {
+      "n": "Bedroom",
+      "p": [
+        [
+          "ملاءة سرير",
+          "mala'a saryar",
+          "Bedsheet"
+        ],
+        [
+          "ناموسية",
+          "namawsaya",
+          "Mosquito net"
+        ],
+        [
+          "علاقة ملابس",
+          "'laqa malabas",
+          "Clothes rack"
+        ],
+        [
+          "مرحاض",
+          "marhad",
+          "Commode / toilet"
+        ],
+        [
+          "نوم",
+          "nawm",
+          "Sleep"
+        ],
+        [
+          "حلم",
+          "halm",
+          "Dream"
+        ]
+      ]
+    },
+    {
+      "n": "Tools",
+      "p": [
+        [
+          "مطرقة",
+          "matraqa",
+          "Hammer"
+        ],
+        [
+          "برغي",
+          "bargahy",
+          "Screw"
+        ],
+        [
+          "منشار",
+          "mansahar",
+          "Saw"
+        ],
+        [
+          "مسمار",
+          "masmar",
+          "Nail"
+        ],
+        [
+          "مفتاح ربط",
+          "maftah rabt",
+          "Wrench"
+        ],
+        [
+          "حبل",
+          "habl",
+          "Rope"
+        ]
+      ]
+    },
+    {
+      "n": "Repairs",
+      "p": [
+        [
+          "إصلاح",
+          "'isalah",
+          "Repair"
+        ],
+        [
+          "مكسور",
+          "maksawr",
+          "Broken"
+        ],
+        [
+          "أن يوصل",
+          "'an yawsal",
+          "To join"
+        ],
+        [
+          "تسرّب",
+          "tasarrub",
+          "Leak"
+        ],
+        [
+          "نظيف",
+          "nazyaf",
+          "Clean"
+        ],
+        [
+          "أن يستبدل",
+          "'an yastabdal",
+          "Replace"
+        ]
+      ]
+    },
+    {
+      "n": "Road Travel",
+      "p": [
+        [
+          "موقف الحافلات",
+          "mawqaf alahafalat",
+          "Bus stop"
+        ],
+        [
+          "وجهة",
+          "wajha",
+          "Destination"
+        ],
+        [
+          "سائق",
+          "sa'iq",
+          "Driver"
+        ],
+        [
+          "راكب",
+          "rakab",
+          "Passenger"
+        ],
+        [
+          "جسر",
+          "jasr",
+          "Bridge"
+        ],
+        [
+          "انعطاف",
+          "an'taf",
+          "Turn"
+        ]
+      ]
+    },
+    {
+      "n": "Air Travel",
+      "p": [
+        [
+          "مطار",
+          "matar",
+          "Airport"
+        ],
+        [
+          "رحلة جوية",
+          "rahla jawya",
+          "Flight"
+        ],
+        [
+          "طيار",
+          "tayar",
+          "Pilot"
+        ],
+        [
+          "مقعد",
+          "maq'd",
+          "Seat"
+        ],
+        [
+          "صعود إلى الطائرة",
+          "s'wad 'ila alata'ira",
+          "Boarding"
+        ],
+        [
+          "حقيبة سفر",
+          "haqyaba safr",
+          "Suitcase"
+        ]
+      ]
+    },
+    {
+      "n": "Train Travel",
+      "p": [
+        [
+          "قطار",
+          "qatar",
+          "Train"
+        ],
+        [
+          "محطة",
+          "mahta",
+          "Station"
+        ],
+        [
+          "شباك التذاكر",
+          "sahbak alatdahakar",
+          "Ticket office"
+        ],
+        [
+          "خط",
+          "kaht",
+          "Line"
+        ],
+        [
+          "عربة قطار",
+          "'raba qatar",
+          "Carriage"
+        ],
+        [
+          "إشارة",
+          "'isahara",
+          "Signal"
+        ]
+      ]
+    },
+    {
+      "n": "School Subjects",
+      "p": [
+        [
+          "اللغة البنغالية",
+          "alalgaha alabnaghalaya",
+          "Bengali"
+        ],
+        [
+          "الإنجليزية",
+          "al'inajlayzaya",
+          "English"
+        ],
+        [
+          "التاريخ",
+          "alataraykah",
+          "History"
+        ],
+        [
+          "الجغرافيا",
+          "alajgahrafaya",
+          "Geography"
+        ],
+        [
+          "العلوم",
+          "al'lawm",
+          "Science"
+        ],
+        [
+          "الرياضيات",
+          "alaryadayat",
+          "Mathematics"
+        ]
+      ]
+    },
+    {
+      "n": "Classroom",
+      "p": [
+        [
+          "معلم",
+          "m'lam",
+          "Teacher"
+        ],
+        [
+          "طالب",
+          "talab",
+          "Student"
+        ],
+        [
+          "سبورة",
+          "sabwara",
+          "Blackboard"
+        ],
+        [
+          "دفتر",
+          "daftar",
+          "Notebook"
+        ],
+        [
+          "رف كتب",
+          "raf katb",
+          "Bookshelf"
+        ],
+        [
+          "امتحان",
+          "amathan",
+          "Exam"
+        ]
+      ]
+    },
+    {
+      "n": "University",
+      "p": [
+        [
+          "جامعة",
+          "jam'a",
+          "University"
+        ],
+        [
+          "أستاذ",
+          "'asatadah",
+          "Professor"
+        ],
+        [
+          "شهادة جامعية",
+          "sahhada jam'ya",
+          "Degree"
+        ],
+        [
+          "قسم",
+          "qasm",
+          "Department"
+        ],
+        [
+          "مكتبة",
+          "maktaba",
+          "Library"
+        ],
+        [
+          "ندوة",
+          "nadwa",
+          "Seminar"
+        ]
+      ]
+    },
+    {
+      "n": "Workplace",
+      "p": [
+        [
+          "وظيفة",
+          "wazyafa",
+          "Job"
+        ],
+        [
+          "راتب",
+          "ratab",
+          "Salary"
+        ],
+        [
+          "استراحة",
+          "asatraha",
+          "Break"
+        ],
+        [
+          "مهارة",
+          "mahara",
+          "Skill"
+        ],
+        [
+          "مسؤولية",
+          "mas'uwalya",
+          "Responsibility"
+        ],
+        [
+          "موعد",
+          "maw'd",
+          "Appointment"
+        ]
+      ]
+    },
+    {
+      "n": "Business Terms",
+      "p": [
+        [
+          "ربح",
+          "rabh",
+          "Profit"
+        ],
+        [
+          "إيرادات",
+          "'iyaradat",
+          "Revenue"
+        ],
+        [
+          "رائد أعمال",
+          "ra'id 'a'mal",
+          "Entrepreneur"
+        ],
+        [
+          "شركة",
+          "sahraka",
+          "Company"
+        ],
+        [
+          "سهم",
+          "sahm",
+          "Share"
+        ],
+        [
+          "شراكة",
+          "sahraka",
+          "Partnership"
+        ]
+      ]
+    },
+    {
+      "n": "Money Matters",
+      "p": [
+        [
+          "ورقة نقدية",
+          "warqa naqdaya",
+          "Banknote"
+        ],
+        [
+          "عملة معدنية",
+          "'mala m'danya",
+          "Coin"
+        ],
+        [
+          "قسط",
+          "qast",
+          "Installment"
+        ],
+        [
+          "فائدة",
+          "fa'ida",
+          "Interest"
+        ],
+        [
+          "ميزانية",
+          "mayzanaya",
+          "Budget"
+        ],
+        [
+          "نفقة",
+          "nafqa",
+          "Expense"
+        ]
+      ]
+    },
+    {
+      "n": "Health Care",
+      "p": [
+        [
+          "مركز صحي",
+          "markaz sahy",
+          "Health center"
+        ],
+        [
+          "مريض",
+          "maryad",
+          "Patient"
+        ],
+        [
+          "عيادة",
+          "'yada",
+          "Clinic"
+        ],
+        [
+          "قابلة",
+          "qabala",
+          "Midwife"
+        ],
+        [
+          "عملية جراحية",
+          "'malya jarahaya",
+          "Operation"
+        ],
+        [
+          "علاج",
+          "'laj",
+          "Treatment"
+        ]
+      ]
+    },
+    {
+      "n": "At the Doctor",
+      "p": [
+        [
+          "جسم",
+          "jasm",
+          "Body"
+        ],
+        [
+          "نبض",
+          "nabd",
+          "Pulse"
+        ],
+        [
+          "دم",
+          "dam",
+          "Blood"
+        ],
+        [
+          "حلق",
+          "halq",
+          "Throat"
+        ],
+        [
+          "نَفَس",
+          "nafas",
+          "Breath"
+        ],
+        [
+          "راحة",
+          "raha",
+          "Rest"
+        ]
+      ]
+    },
+    {
+      "n": "Feelings",
+      "p": [
+        [
+          "أمل",
+          "'amal",
+          "Hope"
+        ],
+        [
+          "خيبة أمل",
+          "kahyaba 'amal",
+          "Disappointment"
+        ],
+        [
+          "خجل",
+          "kahjal",
+          "Shame"
+        ],
+        [
+          "تعاطف",
+          "t'ataf",
+          "Empathy"
+        ],
+        [
+          "فخر",
+          "fakhar",
+          "Pride"
+        ],
+        [
+          "سلام",
+          "salam",
+          "Peace"
+        ]
+      ]
+    },
+    {
+      "n": "Character Traits",
+      "p": [
+        [
+          "صادق",
+          "sadaq",
+          "Honest"
+        ],
+        [
+          "مجتهد",
+          "majtahd",
+          "Hardworking"
+        ],
+        [
+          "هادئ",
+          "had'i",
+          "Calm"
+        ],
+        [
+          "قلق الحركة",
+          "qalq alahraka",
+          "Restless"
+        ],
+        [
+          "رحيم",
+          "rahyam",
+          "Compassionate"
+        ],
+        [
+          "وفي",
+          "wafy",
+          "Loyal"
+        ]
+      ]
+    },
+    {
+      "n": "Conversation",
+      "p": [
+        [
+          "سؤال",
+          "s'ual",
+          "Question"
+        ],
+        [
+          "إجابة",
+          "'ijaba",
+          "Response"
+        ],
+        [
+          "سبب",
+          "sabb",
+          "Reason"
+        ],
+        [
+          "مثال",
+          "mathal",
+          "Example"
+        ],
+        [
+          "مشكلة",
+          "mashakla",
+          "Problem"
+        ],
+        [
+          "حل",
+          "hal",
+          "Solution"
+        ]
+      ]
+    },
+    {
+      "n": "Grammar Words",
+      "p": [
+        [
+          "سابقة",
+          "sabaqa",
+          "Prefix"
+        ],
+        [
+          "أداة نحوية",
+          "'adaa nahwaya",
+          "Particle (grammar)"
+        ],
+        [
+          "اسم",
+          "asam",
+          "Noun"
+        ],
+        [
+          "فعل",
+          "f'l",
+          "Verb"
+        ],
+        [
+          "صفة",
+          "safa",
+          "Adjective"
+        ],
+        [
+          "ضمير",
+          "damyar",
+          "Pronoun"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Prepositions",
+      "p": [
+        [
+          "مع",
+          "m'",
+          "With"
+        ],
+        [
+          "لأجل",
+          "l'ajal",
+          "For"
+        ],
+        [
+          "من",
+          "man",
+          "From"
+        ],
+        [
+          "نحو",
+          "nahw",
+          "Toward"
+        ],
+        [
+          "بين",
+          "bayn",
+          "Between"
+        ],
+        [
+          "تحت",
+          "taht",
+          "Below"
+        ]
+      ]
+    },
+    {
+      "n": "Shapes",
+      "p": [
+        [
+          "دائرة",
+          "da'ira",
+          "Circle"
+        ],
+        [
+          "مربع",
+          "marb'",
+          "Square"
+        ],
+        [
+          "مثلث",
+          "mathaltah",
+          "Triangle"
+        ],
+        [
+          "مستطيل",
+          "mastatyal",
+          "Rectangle"
+        ],
+        [
+          "خط",
+          "kaht",
+          "Line"
+        ],
+        [
+          "زاوية",
+          "zawaya",
+          "Angle"
+        ]
+      ]
+    },
+    {
+      "n": "Numbers",
+      "p": [
+        [
+          "صفر",
+          "safr",
+          "Zero"
+        ],
+        [
+          "عشرة",
+          "'sahra",
+          "Ten"
+        ],
+        [
+          "مئة",
+          "m'ia",
+          "Hundred"
+        ],
+        [
+          "ألف",
+          "'alaf",
+          "Thousand"
+        ],
+        [
+          "الأول",
+          "al'awal",
+          "First"
+        ],
+        [
+          "الأخير",
+          "al'akahyar",
+          "Last"
+        ]
+      ]
+    },
+    {
+      "n": "Calendar",
+      "p": [
+        [
+          "أسبوع",
+          "'asabw'",
+          "Week"
+        ],
+        [
+          "شهر",
+          "sahhar",
+          "Month"
+        ],
+        [
+          "سنة",
+          "sana",
+          "Year"
+        ],
+        [
+          "الاثنين",
+          "alatahnayn",
+          "Monday"
+        ],
+        [
+          "الجمعة",
+          "alajm'a",
+          "Friday"
+        ],
+        [
+          "الأحد",
+          "al'ahad",
+          "Sunday"
+        ]
+      ]
+    },
+    {
+      "n": "Seasonal Changes",
+      "p": [
+        [
+          "حر الصيف",
+          "har alasyaf",
+          "Summer heat"
+        ],
+        [
+          "مطر موسمي",
+          "matr mawsamy",
+          "Monsoon rain"
+        ],
+        [
+          "سماء الخريف",
+          "sama' alakharyaf",
+          "Autumn sky"
+        ],
+        [
+          "مهرجان الحصاد",
+          "mahrajan alahsad",
+          "Harvest festival"
+        ],
+        [
+          "ضباب الشتاء",
+          "dabab alashata'",
+          "Winter mist"
+        ],
+        [
+          "أزهار الربيع",
+          "'azahar alarbay'",
+          "Spring blossoms"
+        ]
+      ]
+    },
+    {
+      "n": "Weather Advanced",
+      "p": [
+        [
+          "عاصفة",
+          "'asafa",
+          "Storm"
+        ],
+        [
+          "رعد",
+          "r'd",
+          "Thunder"
+        ],
+        [
+          "غشاوة",
+          "gahsahawa",
+          "Haze"
+        ],
+        [
+          "ندى",
+          "nada",
+          "Dew"
+        ],
+        [
+          "ثلج",
+          "tahlaj",
+          "Snow"
+        ],
+        [
+          "رطوبة",
+          "ratwaba",
+          "Humidity"
+        ]
+      ]
+    },
+    {
+      "n": "Plants",
+      "p": [
+        [
+          "ورقة",
+          "warqa",
+          "Leaf"
+        ],
+        [
+          "غصن",
+          "gahsan",
+          "Branch"
+        ],
+        [
+          "جذر",
+          "jadhar",
+          "Root"
+        ],
+        [
+          "ساق",
+          "saq",
+          "Stem"
+        ],
+        [
+          "ثمرة",
+          "tahmara",
+          "Fruit"
+        ],
+        [
+          "برعم",
+          "bar'm",
+          "Bud"
+        ]
+      ]
+    },
+    {
+      "n": "Wild Animals",
+      "p": [
+        [
+          "ذئب",
+          "dah'ib",
+          "Wolf"
+        ],
+        [
+          "وحيد القرن",
+          "wahyad alaqran",
+          "Rhinoceros"
+        ],
+        [
+          "ثعلب",
+          "tah'lab",
+          "Fox"
+        ],
+        [
+          "دب",
+          "dab",
+          "Bear"
+        ],
+        [
+          "زرافة",
+          "zarafa",
+          "Giraffe"
+        ],
+        [
+          "حمار وحشي",
+          "hamar wahsahy",
+          "Zebra"
+        ]
+      ]
+    },
+    {
+      "n": "Birds",
+      "p": [
+        [
+          "طائر",
+          "ta'ir",
+          "Bird"
+        ],
+        [
+          "حمامة",
+          "hamama",
+          "Pigeon"
+        ],
+        [
+          "عصفور",
+          "'safwar",
+          "Sparrow"
+        ],
+        [
+          "ببغاء",
+          "babgaha'",
+          "Parrot"
+        ],
+        [
+          "طاووس",
+          "tawaws",
+          "Peacock"
+        ],
+        [
+          "نسر",
+          "nasr",
+          "Eagle"
+        ]
+      ]
+    },
+    {
+      "n": "Insects",
+      "p": [
+        [
+          "بعوضة",
+          "b'wada",
+          "Mosquito"
+        ],
+        [
+          "ذبابة",
+          "dahbaba",
+          "Fly"
+        ],
+        [
+          "نملة",
+          "namla",
+          "Ant"
+        ],
+        [
+          "نحلة",
+          "nahla",
+          "Bee"
+        ],
+        [
+          "فراشة",
+          "farasaha",
+          "Butterfly"
+        ],
+        [
+          "يعسوب",
+          "y'sawb",
+          "Dragonfly"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean Life",
+      "p": [
+        [
+          "حوت",
+          "hawt",
+          "Whale"
+        ],
+        [
+          "دلفين",
+          "dalfayn",
+          "Dolphin"
+        ],
+        [
+          "قرش",
+          "qarsah",
+          "Shark"
+        ],
+        [
+          "أخطبوط",
+          "'akahtabwat",
+          "Octopus"
+        ],
+        [
+          "سلحفاة بحرية",
+          "salhafaa bahraya",
+          "Sea turtle"
+        ],
+        [
+          "مرجان",
+          "marjan",
+          "Coral"
+        ]
+      ]
+    },
+    {
+      "n": "Arts",
+      "p": [
+        [
+          "فرشاة رسم",
+          "farsahaa rasm",
+          "Paintbrush"
+        ],
+        [
+          "لوحة قماشية",
+          "lawha qamasahya",
+          "Canvas"
+        ],
+        [
+          "فرشاة",
+          "farsahaa",
+          "Brush"
+        ],
+        [
+          "منحوتة",
+          "manhawta",
+          "Sculpture"
+        ],
+        [
+          "معرض",
+          "m'rad",
+          "Exhibition"
+        ],
+        [
+          "تصميم",
+          "tasmaym",
+          "Design"
+        ]
+      ]
+    },
+    {
+      "n": "Music",
+      "p": [
+        [
+          "مغنٍ",
+          "mughanni",
+          "Singer"
+        ],
+        [
+          "موسيقي",
+          "mawsayqay",
+          "Musician"
+        ],
+        [
+          "آلة موسيقية",
+          "'ala mawsayqaya",
+          "Instrument"
+        ],
+        [
+          "منصة",
+          "mansa",
+          "Stage"
+        ],
+        [
+          "مستمع",
+          "mastam'",
+          "Listener"
+        ],
+        [
+          "تدريب",
+          "tadrayb",
+          "Practice"
+        ]
+      ]
+    },
+    {
+      "n": "Reading",
+      "p": [
+        [
+          "صفحة",
+          "safha",
+          "Page"
+        ],
+        [
+          "غلاف",
+          "gahlaf",
+          "Cover"
+        ],
+        [
+          "عنوان الكتاب",
+          "'nawan alaktab",
+          "Book title"
+        ],
+        [
+          "فصل",
+          "fasl",
+          "Chapter"
+        ],
+        [
+          "قصة",
+          "qasa",
+          "Story"
+        ],
+        [
+          "شخصية",
+          "sahkahsaya",
+          "Character"
+        ]
+      ]
+    },
+    {
+      "n": "News",
+      "p": [
+        [
+          "عنوان رئيسي",
+          "'nawan r'iyasy",
+          "Headline"
+        ],
+        [
+          "صحيفة",
+          "sahyafa",
+          "Newspaper"
+        ],
+        [
+          "راديو",
+          "radayw",
+          "Radio"
+        ],
+        [
+          "بث",
+          "bath",
+          "Broadcast"
+        ],
+        [
+          "حدث",
+          "hadtah",
+          "Event"
+        ],
+        [
+          "مشاهد",
+          "mashahad",
+          "Viewer"
+        ]
+      ]
+    },
+    {
+      "n": "Photography",
+      "p": [
+        [
+          "كاميرا",
+          "kamayra",
+          "Camera"
+        ],
+        [
+          "عدسة",
+          "'dasa",
+          "Lens"
+        ],
+        [
+          "ضوء",
+          "daw'",
+          "Light"
+        ],
+        [
+          "ظل",
+          "zal",
+          "Shadow"
+        ],
+        [
+          "تركيز",
+          "tarkayz",
+          "Focus"
+        ],
+        [
+          "صورة فوتوغرافية",
+          "sawra fawtawgahrafaya",
+          "Photograph"
+        ]
+      ]
+    },
+    {
+      "n": "Sports Gear",
+      "p": [
+        [
+          "كرة",
+          "kara",
+          "Ball"
+        ],
+        [
+          "مضرب",
+          "madrab",
+          "Bat"
+        ],
+        [
+          "شبكة",
+          "sahbaka",
+          "Net"
+        ],
+        [
+          "قميص رياضي",
+          "qamyas rayaday",
+          "Jersey"
+        ],
+        [
+          "حذاء رياضي",
+          "hadha' rayaday",
+          "Sports shoe"
+        ],
+        [
+          "ملعب",
+          "mal'b",
+          "Field"
+        ]
+      ]
+    },
+    {
+      "n": "Home Appliances",
+      "p": [
+        [
+          "ثلاجة",
+          "tahlaja",
+          "Refrigerator"
+        ],
+        [
+          "مروحة",
+          "marwaha",
+          "Fan"
+        ],
+        [
+          "تلفاز",
+          "talfaz",
+          "Television"
+        ],
+        [
+          "غسالة",
+          "gahsala",
+          "Washing machine"
+        ],
+        [
+          "مكنسة كهربائية",
+          "maknasa kahraba'iya",
+          "Vacuum cleaner"
+        ],
+        [
+          "مكواة",
+          "makwaa",
+          "Iron"
+        ]
+      ]
+    },
+    {
+      "n": "Market Shopping",
+      "p": [
+        [
+          "بضائع",
+          "bada'i'",
+          "Goods"
+        ],
+        [
+          "منتج",
+          "mantaj",
+          "Product"
+        ],
+        [
+          "سعر",
+          "s'r",
+          "Price"
+        ],
+        [
+          "سلة",
+          "sala",
+          "Basket"
+        ],
+        [
+          "حقيبة",
+          "haqyaba",
+          "Bag"
+        ],
+        [
+          "تسوق",
+          "taswaq",
+          "Shopping"
+        ]
+      ]
+    },
+    {
+      "n": "Village Life",
+      "p": [
+        [
+          "قرية",
+          "qarya",
+          "Village"
+        ],
+        [
+          "بركة",
+          "barka",
+          "Pond"
+        ],
+        [
+          "حقل أرز",
+          "haql 'araz",
+          "Paddy"
+        ],
+        [
+          "عربة ثور",
+          "'raba tahwar",
+          "Bullock cart"
+        ],
+        [
+          "كوخ",
+          "kawkah",
+          "Hut"
+        ],
+        [
+          "سوق ريفي",
+          "sawq rayfay",
+          "Rural market"
+        ]
+      ]
+    },
+    {
+      "n": "City Life",
+      "p": [
+        [
+          "مدينة",
+          "madyana",
+          "City"
+        ],
+        [
+          "حركة المرور",
+          "harka alamrawr",
+          "Traffic"
+        ],
+        [
+          "رصيف",
+          "rasyaf",
+          "Sidewalk"
+        ],
+        [
+          "مبنى شاهق",
+          "mabna sahahaq",
+          "High-rise building"
+        ],
+        [
+          "مصباح شارع",
+          "masbah sahar'",
+          "Streetlight"
+        ],
+        [
+          "ازدحام مروري",
+          "azadham marwary",
+          "Traffic jam"
+        ]
+      ]
+    },
+    {
+      "n": "Relationships",
+      "p": [
+        [
+          "صديق",
+          "sadyaq",
+          "Friend"
+        ],
+        [
+          "جار",
+          "jar",
+          "Neighbor"
+        ],
+        [
+          "ضيف",
+          "dayf",
+          "Guest"
+        ],
+        [
+          "أسرة",
+          "'asara",
+          "Family"
+        ],
+        [
+          "زواج",
+          "zawaj",
+          "Marriage"
+        ],
+        [
+          "حب",
+          "hab",
+          "Love"
+        ]
+      ]
+    },
+    {
+      "n": "Useful Adverbs",
+      "p": [
+        [
+          "هنا",
+          "hana",
+          "Here"
+        ],
+        [
+          "هناك",
+          "hanak",
+          "There"
+        ],
+        [
+          "الآن",
+          "al'an",
+          "Now"
+        ],
+        [
+          "لاحقًا",
+          "lahiqan",
+          "Later"
+        ],
+        [
+          "بسرعة",
+          "basr'a",
+          "Quickly"
+        ],
+        [
+          "ببطء",
+          "babt'",
+          "Slowly"
+        ]
+      ]
+    },
+    {
+      "n": "Nature Advanced",
+      "p": [
+        [
+          "غابة",
+          "gahaba",
+          "Forest"
+        ],
+        [
+          "جبل",
+          "jabl",
+          "Mountain"
+        ],
+        [
+          "شلال",
+          "sahlal",
+          "Waterfall"
+        ],
+        [
+          "لسان رملي",
+          "lasan ramlay",
+          "Sandbar"
+        ],
+        [
+          "تغدق المياه",
+          "taghadq alamyah",
+          "Waterlogging"
+        ],
+        [
+          "جفاف",
+          "jafaf",
+          "Drought"
+        ]
+      ]
+    },
+    {
+      "n": "Celebrations",
+      "p": [
+        [
+          "هدية",
+          "hadya",
+          "Gift"
+        ],
+        [
+          "كعكة",
+          "k'ka",
+          "Cake"
+        ],
+        [
+          "شمعة",
+          "sahm'a",
+          "Candle"
+        ],
+        [
+          "دعوة",
+          "d'wa",
+          "Invitation"
+        ],
+        [
+          "زينة",
+          "zayna",
+          "Decoration"
+        ],
+        [
+          "مهرجان",
+          "mahrajan",
+          "Festival"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Life",
+      "p": [
+        [
+          "تطبيق",
+          "tatbayq",
+          "App"
+        ],
+        [
+          "ملف",
+          "malf",
+          "File"
+        ],
+        [
+          "التقاط صورة",
+          "alatqat sawra",
+          "Taking a photo"
+        ],
+        [
+          "تنزيل",
+          "tanzayl",
+          "Download"
+        ],
+        [
+          "تحميل",
+          "tahmayl",
+          "Upload"
+        ],
+        [
+          "إرسال رسالة",
+          "'irasal rasala",
+          "Sending a message"
+        ]
+      ]
+    },
+    {
+      "n": "Everyday Phrases",
+      "p": [
+        [
+          "مرحبًا",
+          "marhaban",
+          "Hello"
+        ],
+        [
+          "شكرًا",
+          "shukran",
+          "Thank you"
+        ],
+        [
+          "من فضلك",
+          "man fadlak",
+          "Please"
+        ],
+        [
+          "عذرًا",
+          "'udhran",
+          "Excuse me"
+        ],
+        [
+          "إلى اللقاء",
+          "'ila alalqa'",
+          "Goodbye"
+        ],
+        [
+          "تهانينا",
+          "tahanayna",
+          "Congratulations"
+        ]
+      ]
+    },
+    {
+      "n": "Baking",
+      "p": [
+        [
+          "دقيق",
+          "daqyaq",
+          "Flour"
+        ],
+        [
+          "خميرة",
+          "kahmayra",
+          "Yeast"
+        ],
+        [
+          "فرن",
+          "farn",
+          "Oven"
+        ],
+        [
+          "بسكويت",
+          "baskawyat",
+          "Biscuit"
+        ],
+        [
+          "معجنات",
+          "m'janat",
+          "Pastry"
+        ],
+        [
+          "مخبز",
+          "makhabz",
+          "Bakery"
+        ]
+      ]
+    },
+    {
+      "n": "Dairy Products",
+      "p": [
+        [
+          "زبادي",
+          "zabaday",
+          "Yogurt"
+        ],
+        [
+          "بانير",
+          "banayr",
+          "Paneer"
+        ],
+        [
+          "سمن",
+          "samn",
+          "Ghee"
+        ],
+        [
+          "جبن طازج",
+          "jabn tazaj",
+          "Fresh cheese"
+        ],
+        [
+          "قشدة",
+          "qashada",
+          "Cream"
+        ],
+        [
+          "لبن مخيض",
+          "labn makhayd",
+          "Buttermilk"
+        ]
+      ]
+    },
+    {
+      "n": "Herbs and Spices",
+      "p": [
+        [
+          "قرنفل",
+          "qarnafl",
+          "Clove"
+        ],
+        [
+          "هيل",
+          "hayl",
+          "Cardamom"
+        ],
+        [
+          "قرفة",
+          "qarfa",
+          "Cinnamon"
+        ],
+        [
+          "فلفل أسود",
+          "falfal 'asawd",
+          "Black pepper"
+        ],
+        [
+          "جوزة الطيب",
+          "jawza alatyab",
+          "Nutmeg"
+        ],
+        [
+          "صولجان",
+          "sawlajan",
+          "Mace"
+        ]
+      ]
+    },
+    {
+      "n": "Street Snacks",
+      "p": [
+        [
+          "معجنات سينغارا",
+          "m'janat saynaghara",
+          "Singara pastry"
+        ],
+        [
+          "سمبوسة",
+          "sambawsa",
+          "Samosa"
+        ],
+        [
+          "فطيرة مقلية",
+          "fatyara maqlaya",
+          "Fritter"
+        ],
+        [
+          "مزيج وجبات حارة",
+          "mazyaj wajbat hara",
+          "Spicy snack mix"
+        ],
+        [
+          "باني بوري",
+          "banay bawray",
+          "Pani puri"
+        ],
+        [
+          "فطيرة مالحة",
+          "fatyara malaha",
+          "Savory fritter"
+        ]
+      ]
+    },
+    {
+      "n": "Clothing Accessories",
+      "p": [
+        [
+          "جوارب",
+          "jawarab",
+          "Socks"
+        ],
+        [
+          "حزام",
+          "hazam",
+          "Belt"
+        ],
+        [
+          "وشاح",
+          "washah",
+          "Scarf"
+        ],
+        [
+          "قفازات",
+          "qafazat",
+          "Gloves"
+        ],
+        [
+          "زر",
+          "zar",
+          "Button"
+        ],
+        [
+          "سلسلة",
+          "salsala",
+          "Chain"
+        ]
+      ]
+    },
+    {
+      "n": "Fabrics",
+      "p": [
+        [
+          "قطن",
+          "qatn",
+          "Cotton"
+        ],
+        [
+          "حرير",
+          "haryar",
+          "Silk"
+        ],
+        [
+          "صوف",
+          "sawf",
+          "Wool"
+        ],
+        [
+          "مخمل",
+          "makhaml",
+          "Velvet"
+        ],
+        [
+          "كتان",
+          "katan",
+          "Linen"
+        ],
+        [
+          "قماش",
+          "qamasah",
+          "Fabric"
+        ]
+      ]
+    },
+    {
+      "n": "Footwear",
+      "p": [
+        [
+          "صنادل",
+          "sanadal",
+          "Sandals"
+        ],
+        [
+          "أحذية طويلة",
+          "'ahadhaya tawyala",
+          "Boots"
+        ],
+        [
+          "نعال",
+          "n'al",
+          "Slippers"
+        ],
+        [
+          "رباط الحذاء",
+          "rabat alahdaha'",
+          "Shoelace"
+        ],
+        [
+          "نعل الحذاء",
+          "n'l alahdaha'",
+          "Shoe sole"
+        ],
+        [
+          "كعب",
+          "k'b",
+          "Heel"
+        ]
+      ]
+    },
+    {
+      "n": "Jewelry",
+      "p": [
+        [
+          "قلادة",
+          "qalada",
+          "Necklace"
+        ],
+        [
+          "أقراط",
+          "'aqarat",
+          "Earrings"
+        ],
+        [
+          "سوار",
+          "sawar",
+          "Bangle"
+        ],
+        [
+          "خلخال",
+          "kahlakhal",
+          "Anklet"
+        ],
+        [
+          "قلادة صغيرة",
+          "qalada saghayra",
+          "Locket"
+        ],
+        [
+          "دبوس زينة",
+          "dabwas zayna",
+          "Brooch"
+        ]
+      ]
+    },
+    {
+      "n": "Personal Grooming",
+      "p": [
+        [
+          "مشط",
+          "mashat",
+          "Comb"
+        ],
+        [
+          "شامبو",
+          "sahamabw",
+          "Shampoo"
+        ],
+        [
+          "ظفر",
+          "zafr",
+          "Nail"
+        ],
+        [
+          "قصافة أظافر",
+          "qasafa 'azafar",
+          "Nail clipper"
+        ],
+        [
+          "شفرة حلاقة",
+          "sahfara halaqa",
+          "Razor"
+        ],
+        [
+          "عطر",
+          "'tar",
+          "Perfume"
+        ]
+      ]
+    },
+    {
+      "n": "Laundry",
+      "p": [
+        [
+          "غسل الملابس",
+          "gahsal alamlabas",
+          "Washing clothes"
+        ],
+        [
+          "منظف",
+          "manzaf",
+          "Detergent"
+        ],
+        [
+          "تجفيف",
+          "tajfayf",
+          "Drying"
+        ],
+        [
+          "طيّ",
+          "tayy",
+          "Folding"
+        ],
+        [
+          "بقعة",
+          "baq'a",
+          "Stain"
+        ],
+        [
+          "سلة غسيل",
+          "sala gahsayl",
+          "Laundry basket"
+        ]
+      ]
+    },
+    {
+      "n": "Cleaning Tools",
+      "p": [
+        [
+          "مكنسة",
+          "maknasa",
+          "Broom"
+        ],
+        [
+          "ممسحة",
+          "mamsaha",
+          "Mop"
+        ],
+        [
+          "إسفنجة",
+          "'isafnaja",
+          "Sponge"
+        ],
+        [
+          "منفضة",
+          "manfada",
+          "Duster"
+        ],
+        [
+          "سلة مهملات",
+          "sala mahmalat",
+          "Wastebasket"
+        ],
+        [
+          "مطهر",
+          "mathar",
+          "Disinfectant"
+        ]
+      ]
+    },
+    {
+      "n": "Household Chores",
+      "p": [
+        [
+          "مسح الأرض",
+          "mash al'arad",
+          "Mopping the floor"
+        ],
+        [
+          "كنس",
+          "kans",
+          "Sweeping"
+        ],
+        [
+          "غسل الأطباق",
+          "gahsal al'atabaq",
+          "Washing dishes"
+        ],
+        [
+          "ترتيب السرير",
+          "tartayb alasrayr",
+          "Making the bed"
+        ],
+        [
+          "طبخ",
+          "tabkah",
+          "Cooking"
+        ],
+        [
+          "سقي النباتات",
+          "saqy alanbatat",
+          "Watering plants"
+        ]
+      ]
+    },
+    {
+      "n": "Office Supplies",
+      "p": [
+        [
+          "دباسة",
+          "dabasa",
+          "Stapler"
+        ],
+        [
+          "مشبك ورق",
+          "mashabk warq",
+          "Paper clip"
+        ],
+        [
+          "مجلد",
+          "majlad",
+          "Folder"
+        ],
+        [
+          "قلم تحديد",
+          "qalm tahdayd",
+          "Marker"
+        ],
+        [
+          "ظرف",
+          "zarf",
+          "Envelope"
+        ],
+        [
+          "آلة حاسبة",
+          "'ala hasaba",
+          "Calculator"
+        ]
+      ]
+    },
+    {
+      "n": "Computer Hardware",
+      "p": [
+        [
+          "لوحة مفاتيح",
+          "lawha mafatayh",
+          "Keyboard"
+        ],
+        [
+          "فأرة",
+          "f'ara",
+          "Mouse"
+        ],
+        [
+          "طابعة",
+          "tab'a",
+          "Printer"
+        ],
+        [
+          "شاشة",
+          "sahasaha",
+          "Monitor"
+        ],
+        [
+          "قرص صلب",
+          "qars salb",
+          "Hard drive"
+        ],
+        [
+          "شاحن",
+          "sahahan",
+          "Charger"
+        ]
+      ]
+    },
+    {
+      "n": "Internet Basics",
+      "p": [
+        [
+          "متصفح",
+          "matsafh",
+          "Browser"
+        ],
+        [
+          "رابط",
+          "rabat",
+          "Link"
+        ],
+        [
+          "موجّه",
+          "muwajjih",
+          "Router"
+        ],
+        [
+          "شبكة",
+          "sahbaka",
+          "Network"
+        ],
+        [
+          "واي فاي",
+          "way fay",
+          "Wi-Fi"
+        ],
+        [
+          "محرك بحث",
+          "mahrak bahtah",
+          "Search engine"
+        ]
+      ]
+    },
+    {
+      "n": "Mobile Phone",
+      "p": [
+        [
+          "شاشة لمس",
+          "sahasaha lams",
+          "Touchscreen"
+        ],
+        [
+          "بطارية",
+          "bataraya",
+          "Battery"
+        ],
+        [
+          "مكالمة",
+          "makalama",
+          "Call"
+        ],
+        [
+          "جهة اتصال",
+          "jaha atasal",
+          "Contact"
+        ],
+        [
+          "نغمة رنين",
+          "naghama ranyan",
+          "Ringtone"
+        ],
+        [
+          "شحن",
+          "sahhan",
+          "Charge"
+        ]
+      ]
+    },
+    {
+      "n": "Email Terms",
+      "p": [
+        [
+          "صندوق الوارد",
+          "sandawq alawarad",
+          "Inbox"
+        ],
+        [
+          "مرفق",
+          "marfaq",
+          "Attachment"
+        ],
+        [
+          "الموضوع",
+          "alamwadw'",
+          "Subject"
+        ],
+        [
+          "المرسل",
+          "alamrasl",
+          "Sender"
+        ],
+        [
+          "المستلم",
+          "alamsatlam",
+          "Recipient"
+        ],
+        [
+          "رد",
+          "rad",
+          "Reply"
+        ]
+      ]
+    },
+    {
+      "n": "Social Media",
+      "p": [
+        [
+          "منشور",
+          "mansahwar",
+          "Post"
+        ],
+        [
+          "تفاعل",
+          "tafa'l",
+          "Reaction"
+        ],
+        [
+          "إعجاب",
+          "'i'jab",
+          "Like"
+        ],
+        [
+          "متابع",
+          "matab'",
+          "Follower"
+        ],
+        [
+          "ملف شخصي",
+          "malf sahkahsay",
+          "Profile"
+        ],
+        [
+          "وسم",
+          "wasm",
+          "Hashtag"
+        ]
+      ]
+    },
+    {
+      "n": "Digital Safety",
+      "p": [
+        [
+          "خصوصية",
+          "kahsawsaya",
+          "Privacy"
+        ],
+        [
+          "تحقق",
+          "tahqaq",
+          "Verification"
+        ],
+        [
+          "احتيال",
+          "ahatyal",
+          "Fraud"
+        ],
+        [
+          "مريب",
+          "maryab",
+          "Suspicious"
+        ],
+        [
+          "اتصال آمن",
+          "atasal 'aman",
+          "Secure connection"
+        ],
+        [
+          "نسخة احتياطية",
+          "naskaha ahatyataya",
+          "Backup"
+        ]
+      ]
+    },
+    {
+      "n": "Photography Gear",
+      "p": [
+        [
+          "غالق الكاميرا",
+          "gahalaq alakamayra",
+          "Shutter"
+        ],
+        [
+          "حامل ثلاثي",
+          "hamal tahlatahy",
+          "Tripod"
+        ],
+        [
+          "فلاش",
+          "falasah",
+          "Flash"
+        ],
+        [
+          "غطاء العدسة",
+          "gahta' al'dasa",
+          "Lens cap"
+        ],
+        [
+          "صورة شخصية",
+          "sawra sahkahsaya",
+          "Portrait"
+        ],
+        [
+          "منظر طبيعي",
+          "manzar taby'y",
+          "Landscape"
+        ]
+      ]
+    },
+    {
+      "n": "Film Making",
+      "p": [
+        [
+          "مشهد",
+          "mashahd",
+          "Scene"
+        ],
+        [
+          "زي",
+          "zay",
+          "Costume"
+        ],
+        [
+          "مونتاج",
+          "mawnataj",
+          "Editing"
+        ],
+        [
+          "ترجمة مكتوبة",
+          "tarjama maktawba",
+          "Subtitle"
+        ],
+        [
+          "تصوير",
+          "taswayr",
+          "Filming"
+        ],
+        [
+          "مؤثر صوتي",
+          "m'utahr sawtay",
+          "Sound effect"
+        ]
+      ]
+    },
+    {
+      "n": "Theater",
+      "p": [
+        [
+          "مسرحية",
+          "masrahya",
+          "Stage play"
+        ],
+        [
+          "مستلزمات المسرح",
+          "mastalzamat alamsarh",
+          "Stage props"
+        ],
+        [
+          "مرتاد المسرح",
+          "martad alamsarh",
+          "Theatergoer"
+        ],
+        [
+          "حوار",
+          "hawar",
+          "Dialogue"
+        ],
+        [
+          "بروفة",
+          "barwafa",
+          "Rehearsal"
+        ],
+        [
+          "تمثيل",
+          "tamtahyal",
+          "Acting"
+        ]
+      ]
+    },
+    {
+      "n": "Dance",
+      "p": [
+        [
+          "راقص",
+          "raqas",
+          "Dancer"
+        ],
+        [
+          "إيماءة اليد",
+          "'iyama'a alayd",
+          "Hand gesture"
+        ],
+        [
+          "خطوة",
+          "kahtawa",
+          "Step"
+        ],
+        [
+          "دوران",
+          "dawran",
+          "Spin"
+        ],
+        [
+          "تصميم الرقصات",
+          "tasmaym alarqasat",
+          "Choreography"
+        ],
+        [
+          "رقص جماعي",
+          "raqs jama'y",
+          "Group dance"
+        ]
+      ]
+    },
+    {
+      "n": "Book Genres",
+      "p": [
+        [
+          "سيرة ذاتية",
+          "sayra dahataya",
+          "Biography"
+        ],
+        [
+          "سيرة شخصية",
+          "sayra sahkahsaya",
+          "Autobiography"
+        ],
+        [
+          "قصة غموض",
+          "qasa gahmawd",
+          "Mystery story"
+        ],
+        [
+          "خيال علمي",
+          "kahyal 'lamy",
+          "Science fiction"
+        ],
+        [
+          "حكاية خرافية",
+          "hakaya kahrafaya",
+          "Fairy tale"
+        ],
+        [
+          "أدب الرحلات",
+          "'adab alarhalat",
+          "Travelogue"
+        ]
+      ]
+    },
+    {
+      "n": "Library Terms",
+      "p": [
+        [
+          "قارئ",
+          "qar'i",
+          "Reader"
+        ],
+        [
+          "إعارة",
+          "'i'ara",
+          "Loan"
+        ],
+        [
+          "إرجاع",
+          "'iraja'",
+          "Return"
+        ],
+        [
+          "رف",
+          "raf",
+          "Shelf"
+        ],
+        [
+          "جدول المحتويات",
+          "jadwal alamhatwayat",
+          "Table of contents"
+        ],
+        [
+          "عضوية",
+          "'dawya",
+          "Membership"
+        ]
+      ]
+    },
+    {
+      "n": "River Geography",
+      "p": [
+        [
+          "رافد",
+          "rafad",
+          "Tributary"
+        ],
+        [
+          "ضفة النهر",
+          "dafa alanhar",
+          "Riverbank"
+        ],
+        [
+          "منبع",
+          "manb'",
+          "Source"
+        ],
+        [
+          "مصب",
+          "masb",
+          "Estuary"
+        ],
+        [
+          "دلتا",
+          "dalta",
+          "Delta"
+        ],
+        [
+          "تيار",
+          "tayar",
+          "Current"
+        ]
+      ]
+    },
+    {
+      "n": "Mountain Terms",
+      "p": [
+        [
+          "قمة",
+          "qama",
+          "Peak"
+        ],
+        [
+          "منحدر",
+          "manhadr",
+          "Slope"
+        ],
+        [
+          "خانق",
+          "kahanaq",
+          "Gorge"
+        ],
+        [
+          "ممر جبلي",
+          "mamr jablay",
+          "Mountain pass"
+        ],
+        [
+          "سفح الجبل",
+          "safh alajbal",
+          "Foothill"
+        ],
+        [
+          "نهر جليدي",
+          "nahr jalyady",
+          "Glacier"
+        ]
+      ]
+    },
+    {
+      "n": "Environmental Care",
+      "p": [
+        [
+          "إعادة التدوير",
+          "'i'ada alatdawyar",
+          "Recycling"
+        ],
+        [
+          "نفايات",
+          "nafayat",
+          "Waste"
+        ],
+        [
+          "خالٍ من التلوث",
+          "khalin min al-talawwuth",
+          "Pollution-free"
+        ],
+        [
+          "حماية",
+          "hamaya",
+          "Conservation"
+        ],
+        [
+          "إعادة التشجير",
+          "'i'ada alatsahjayr",
+          "Afforestation"
+        ],
+        [
+          "صديق للبيئة",
+          "sadyaq lalbay'ia",
+          "Eco-friendly"
+        ]
+      ]
+    },
+    {
+      "n": "Energy Sources",
+      "p": [
+        [
+          "كهرباء",
+          "kahraba'",
+          "Electricity"
+        ],
+        [
+          "طاقة شمسية",
+          "taqa sahmasya",
+          "Solar energy"
+        ],
+        [
+          "طاقة الرياح",
+          "taqa alaryah",
+          "Wind power"
+        ],
+        [
+          "وقود",
+          "waqwad",
+          "Fuel"
+        ],
+        [
+          "فحم",
+          "fahm",
+          "Coal"
+        ],
+        [
+          "غاز طبيعي",
+          "gahaz taby'y",
+          "Natural gas"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Animals",
+      "p": [
+        [
+          "خروف",
+          "kahrawf",
+          "Sheep"
+        ],
+        [
+          "حصان",
+          "hasan",
+          "Horse"
+        ],
+        [
+          "خنزير",
+          "kahnazyar",
+          "Pig"
+        ],
+        [
+          "جاموس",
+          "jamaws",
+          "Buffalo"
+        ],
+        [
+          "أرنب",
+          "'aranb",
+          "Rabbit"
+        ],
+        [
+          "جمل",
+          "jaml",
+          "Camel"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Work",
+      "p": [
+        [
+          "محراث",
+          "mahratah",
+          "Plough"
+        ],
+        [
+          "منجل",
+          "manjal",
+          "Sickle"
+        ],
+        [
+          "بذر البذور",
+          "badhar alabdahwar",
+          "Sowing seeds"
+        ],
+        [
+          "أعشاب ضارة",
+          "'a'sahab dara",
+          "Weeds"
+        ],
+        [
+          "سماد",
+          "samad",
+          "Fertilizer"
+        ],
+        [
+          "درس الحبوب",
+          "dars alahbawb",
+          "Threshing"
+        ]
+      ]
+    },
+    {
+      "n": "Fruit Trees",
+      "p": [
+        [
+          "جاك فروت",
+          "jak farwat",
+          "Jackfruit"
+        ],
+        [
+          "جوافة",
+          "jawafa",
+          "Guava"
+        ],
+        [
+          "برقوق جاوي",
+          "barqawq jaway",
+          "Java plum"
+        ],
+        [
+          "تمر هندي",
+          "tamr handay",
+          "Tamarind"
+        ],
+        [
+          "جوز الهند",
+          "jawz alahnad",
+          "Coconut"
+        ],
+        [
+          "بابايا",
+          "babaya",
+          "Papaya"
+        ]
+      ]
+    },
+    {
+      "n": "Flowers",
+      "p": [
+        [
+          "وردة",
+          "warda",
+          "Rose"
+        ],
+        [
+          "ياسمين",
+          "yasamyan",
+          "Jasmine"
+        ],
+        [
+          "زنبق الماء",
+          "zanbaq alama'",
+          "Water lily"
+        ],
+        [
+          "قطيفة",
+          "qatyafa",
+          "Marigold"
+        ],
+        [
+          "عباد الشمس",
+          "'bad alashams",
+          "Sunflower"
+        ],
+        [
+          "مسك الروم",
+          "mask alarwam",
+          "Tuberose"
+        ]
+      ]
+    },
+    {
+      "n": "Reptiles and Amphibians",
+      "p": [
+        [
+          "ضفدع",
+          "dafd'",
+          "Frog"
+        ],
+        [
+          "سحلية",
+          "sahlaya",
+          "Lizard"
+        ],
+        [
+          "حرباء",
+          "harba'",
+          "Chameleon"
+        ],
+        [
+          "سمندر",
+          "samnadr",
+          "Salamander"
+        ],
+        [
+          "أصلة",
+          "'asala",
+          "Python"
+        ],
+        [
+          "ورل",
+          "warl",
+          "Monitor lizard"
+        ]
+      ]
+    },
+    {
+      "n": "Farm Birds",
+      "p": [
+        [
+          "دجاجة",
+          "dajaja",
+          "Hen"
+        ],
+        [
+          "كتكوت",
+          "katkawt",
+          "Chick"
+        ],
+        [
+          "ديك رومي",
+          "dayk rawmay",
+          "Turkey"
+        ],
+        [
+          "سمان",
+          "saman",
+          "Quail"
+        ],
+        [
+          "بجعة",
+          "baj'a",
+          "Swan"
+        ],
+        [
+          "بومة",
+          "bawma",
+          "Owl"
+        ]
+      ]
+    },
+    {
+      "n": "Ocean and Coast",
+      "p": [
+        [
+          "موجة",
+          "mawja",
+          "Wave"
+        ],
+        [
+          "شاطئ البحر",
+          "sahat'i alabhar",
+          "Seashore"
+        ],
+        [
+          "كثيب رملي",
+          "kathayb ramlay",
+          "Sand dune"
+        ],
+        [
+          "مد وجزر",
+          "mad wajzar",
+          "Tide"
+        ],
+        [
+          "مالح",
+          "malah",
+          "Salty"
+        ],
+        [
+          "بحري",
+          "bahray",
+          "Marine"
+        ]
+      ]
+    },
+    {
+      "n": "Digestive System",
+      "p": [
+        [
+          "معدة",
+          "m'da",
+          "Stomach"
+        ],
+        [
+          "أمعاء",
+          "'am'a'",
+          "Intestine"
+        ],
+        [
+          "كبد",
+          "kabd",
+          "Liver"
+        ],
+        [
+          "صفراء",
+          "safra'",
+          "Bile"
+        ],
+        [
+          "هضم",
+          "hadm",
+          "Digestion"
+        ],
+        [
+          "جوع",
+          "jaw'",
+          "Hunger"
+        ]
+      ]
+    },
+    {
+      "n": "Common Symptoms",
+      "p": [
+        [
+          "صداع",
+          "sada'",
+          "Headache"
+        ],
+        [
+          "قيء",
+          "qay'",
+          "Vomiting"
+        ],
+        [
+          "دوار",
+          "dawar",
+          "Dizziness"
+        ],
+        [
+          "حساسية",
+          "hasasaya",
+          "Allergy"
+        ],
+        [
+          "تورم",
+          "tawram",
+          "Swelling"
+        ],
+        [
+          "ضعف",
+          "d'f",
+          "Weakness"
+        ]
+      ]
+    },
+    {
+      "n": "At the Pharmacy",
+      "p": [
+        [
+          "حبّة دواء",
+          "habbat dawa'",
+          "Pill"
+        ],
+        [
+          "مرهم",
+          "marham",
+          "Ointment"
+        ],
+        [
+          "شراب",
+          "sahrab",
+          "Syrup"
+        ],
+        [
+          "جرعة",
+          "jar'a",
+          "Dose"
+        ],
+        [
+          "وصفة طبية",
+          "wasfa tabya",
+          "Prescription"
+        ],
+        [
+          "أثر جانبي",
+          "'atahr janaby",
+          "Side effect"
+        ]
+      ]
+    },
+    {
+      "n": "Dental Care",
+      "p": [
+        [
+          "سن",
+          "san",
+          "Tooth"
+        ],
+        [
+          "لثة",
+          "latha",
+          "Gum"
+        ],
+        [
+          "طبيب أسنان",
+          "tabyab 'asanan",
+          "Dentist"
+        ],
+        [
+          "معجون أسنان",
+          "m'jawn 'asanan",
+          "Toothpaste"
+        ],
+        [
+          "خيط تنظيف الأسنان",
+          "kahyat tanzayf al'asanan",
+          "Dental floss"
+        ],
+        [
+          "ألم الأسنان",
+          "'alam al'asanan",
+          "Toothache"
+        ]
+      ]
+    },
+    {
+      "n": "Hospital Departments",
+      "p": [
+        [
+          "قسم الطوارئ",
+          "qasm alatwar'i",
+          "Emergency department"
+        ],
+        [
+          "جناح الولادة",
+          "janah alawlada",
+          "Maternity ward"
+        ],
+        [
+          "جراحة",
+          "jaraha",
+          "Surgery"
+        ],
+        [
+          "تشخيص",
+          "tashakhays",
+          "Diagnosis"
+        ],
+        [
+          "أشعة سينية",
+          "'asah'a saynaya",
+          "X-ray"
+        ],
+        [
+          "سيارة إسعاف",
+          "sayara 'is'af",
+          "Ambulance"
+        ]
+      ]
+    },
+    {
+      "n": "Emergency Response",
+      "p": [
+        [
+          "إسعافات أولية",
+          "'is'afat 'awalya",
+          "First aid"
+        ],
+        [
+          "ضمادة",
+          "damada",
+          "Bandage"
+        ],
+        [
+          "نقالة",
+          "naqala",
+          "Stretcher"
+        ],
+        [
+          "مكافحة الحرائق",
+          "makafaha alahra'iq",
+          "Firefighting"
+        ],
+        [
+          "منقذ",
+          "manqadh",
+          "Rescuer"
+        ],
+        [
+          "إدارة الإطفاء",
+          "'idara al'itafa'",
+          "Fire service"
+        ]
+      ]
+    },
+    {
+      "n": "Athletics",
+      "p": [
+        [
+          "عدّاء",
+          "'adda'",
+          "Runner"
+        ],
+        [
+          "سباق",
+          "sabaq",
+          "Race"
+        ],
+        [
+          "مسافة",
+          "masafa",
+          "Distance"
+        ],
+        [
+          "حاجز",
+          "hajaz",
+          "Hurdle"
+        ],
+        [
+          "ميدالية",
+          "maydalaya",
+          "Medal"
+        ],
+        [
+          "رقم قياسي",
+          "raqm qayasay",
+          "Record"
+        ]
+      ]
+    },
+    {
+      "n": "Cricket Terms",
+      "p": [
+        [
+          "ويكيت",
+          "waykayt",
+          "Wicket"
+        ],
+        [
+          "ضارب",
+          "darab",
+          "Batter"
+        ],
+        [
+          "رامٍ",
+          "ramin",
+          "Bowler"
+        ],
+        [
+          "حكم",
+          "hakm",
+          "Umpire"
+        ],
+        [
+          "ركضة",
+          "rakda",
+          "Run"
+        ],
+        [
+          "شوط",
+          "sahwat",
+          "Over"
+        ]
+      ]
+    },
+    {
+      "n": "Football Terms",
+      "p": [
+        [
+          "حارس مرمى",
+          "haras marma",
+          "Goalkeeper"
+        ],
+        [
+          "مرمى",
+          "marma",
+          "Goalpost"
+        ],
+        [
+          "ركلة جزاء",
+          "rakla jaza'",
+          "Penalty"
+        ],
+        [
+          "تمريرة",
+          "tamrayra",
+          "Pass"
+        ],
+        [
+          "حكم",
+          "hakm",
+          "Referee"
+        ],
+        [
+          "شوط",
+          "sahwat",
+          "Half"
+        ]
+      ]
+    },
+    {
+      "n": "Board Games",
+      "p": [
+        [
+          "شطرنج",
+          "sahtarnaj",
+          "Chess"
+        ],
+        [
+          "قطعة لعب",
+          "qat'a l'b",
+          "Game piece"
+        ],
+        [
+          "نرد",
+          "nard",
+          "Dice"
+        ],
+        [
+          "لوح",
+          "lawh",
+          "Board"
+        ],
+        [
+          "حركة",
+          "harka",
+          "Move"
+        ],
+        [
+          "فائز",
+          "fa'iz",
+          "Winner"
+        ]
+      ]
+    },
+    {
+      "n": "Vehicle Parts",
+      "p": [
+        [
+          "عجلة",
+          "'jala",
+          "Wheel"
+        ],
+        [
+          "محرك",
+          "mahrak",
+          "Engine"
+        ],
+        [
+          "فرامل",
+          "faramal",
+          "Brake"
+        ],
+        [
+          "عجلة قيادة",
+          "'jala qayada",
+          "Steering wheel"
+        ],
+        [
+          "زجاج أمامي",
+          "zajaj 'amamay",
+          "Windshield"
+        ],
+        [
+          "مصباح أمامي",
+          "masbah 'amamay",
+          "Headlight"
+        ]
+      ]
+    },
+    {
+      "n": "Public Transport",
+      "p": [
+        [
+          "ريكشا",
+          "raykasha",
+          "Rickshaw"
+        ],
+        [
+          "عربة آلية",
+          "'raba 'alaya",
+          "Auto-rickshaw"
+        ],
+        [
+          "مترو",
+          "matraw",
+          "Metro rail"
+        ],
+        [
+          "أجرة",
+          "'ajara",
+          "Fare"
+        ],
+        [
+          "مأوى الركاب",
+          "m'awa alarkab",
+          "Passenger shelter"
+        ],
+        [
+          "مسار",
+          "masar",
+          "Route"
+        ]
+      ]
+    },
+    {
+      "n": "Road Signs",
+      "p": [
+        [
+          "ممنوع الدخول",
+          "mamnaw' aladkahwal",
+          "No entry"
+        ],
+        [
+          "اتجاه واحد",
+          "atajah wahad",
+          "One way"
+        ],
+        [
+          "حد السرعة",
+          "had alasr'a",
+          "Speed limit"
+        ],
+        [
+          "إشارة تحذير",
+          "'isahara tahdahyar",
+          "Warning sign"
+        ],
+        [
+          "معبر",
+          "m'bar",
+          "Crossing"
+        ],
+        [
+          "إشارة مرور",
+          "'isahara marwar",
+          "Traffic light"
+        ]
+      ]
+    },
+    {
+      "n": "At the Airport",
+      "p": [
+        [
+          "تسجيل الوصول",
+          "tasjayl alawsawl",
+          "Check-in"
+        ],
+        [
+          "مراقبة الجوازات",
+          "maraqaba alajwazat",
+          "Passport control"
+        ],
+        [
+          "مغادرة",
+          "maghadara",
+          "Departure"
+        ],
+        [
+          "وصول",
+          "waswal",
+          "Arrival"
+        ],
+        [
+          "استلام الأمتعة",
+          "asatlam al'amat'a",
+          "Baggage claim"
+        ],
+        [
+          "تفتيش أمني",
+          "taftaysah 'amany",
+          "Security check"
+        ]
+      ]
+    }
+  ]
+}
