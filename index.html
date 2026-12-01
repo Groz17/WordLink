@@ -1044,12 +1044,12 @@ body: :before {
 <div class="stit">Bengali Link</div>
 <p class="ssub">Match Bengali words with their English meanings</p>
 <div class="sstats"><div><div class="sst-v">200</div><div class="sst-l">Rounds</div></div><div><div class="sst-v">1200</div><div class="sst-l">Words</div></div></div>
-<div class="how"><h3>How to Play</h3><ol><li>The highlighted Bengali word is your current pick</li><li>Press l or Enter to confirm and move to English</li><li>Use j/k to find the match, press l or Enter to pair</li><li>Press a to save word to list, y to copy, / for Wiktionary</li><li>Press p previous, n next round</li></ol></div>
+<div class="how"><h3>How to Play</h3><ol><li>The highlighted Bengali word is your current pick</li><li>Press l or Enter to confirm and move to English</li><li>Use j/k to find the match, press l or Enter to pair</li><li>Press w to save word to list, y to copy, / for Wiktionary</li><li>Press p previous, n next round</li></ol></div>
 <div class="keys">
 <div class="kg"><kbd>j</kbd><kbd>k</kbd> Navigate</div>
 <div class="kg"><kbd>l</kbd> Confirm</div>
 <div class="kg"><kbd>p</kbd><kbd>n</kbd> Prev / Next</div>
-<div class="kg"><kbd>a</kbd> Save word</div>
+<div class="kg"><kbd>w</kbd> Save word</div>
 <div class="kg"><kbd>y</kbd> Copy</div>
 <div class="kg"><kbd>/</kbd> Wiktionary</div>
 <div class="kg"><kbd>?</kbd> Hint</div>
@@ -1078,7 +1078,7 @@ body: :before {
 <div class="col" id="rC"><div class="clbl" id="rLbl2">English</div></div>
 </div>
 <div class="inst">
-<span style="color:var(--txm)"><i class="fas fa-keyboard" style="color:var(--fc);margin-right:.3rem;font-size:.7rem"></i>j/k navigate &middot; l confirm &middot; h back &middot; a save &middot; y copy &middot; / wiki</span>
+<span style="color:var(--txm)"><i class="fas fa-keyboard" style="color:var(--fc);margin-right:.3rem;font-size:.7rem"></i>j/k navigate &middot; l confirm &middot; h back &middot; w save &middot; y copy &middot; / wiki</span>
 <div class="ih" id="iH"><i class="fas fa-lightbulb"></i><span>Hint</span></div>
 <div class="ih" id="iA"><i class="fas fa-plus"></i><span>Save</span></div>
 <div class="ih" id="iY"><i class="fas fa-copy"></i><span>Copy</span></div>
@@ -2009,7 +2009,7 @@ document.addEventListener('keydown', function(e) {
       toast('Last round!', 'w')
     }
   }
-  else if(k==='a') {
+  else if(k==='w') {
     e.preventDefault(); saveWord()
   }
   else if(k==='y') {
