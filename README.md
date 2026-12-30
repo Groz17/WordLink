@@ -7,6 +7,12 @@ Pages workflow validates all language files and generates the menu catalog
 automatically. To preview locally, run `node scripts/build-language-index.js`
 before serving the repository root.
 
+## Progress
+
+WordLink saves the current round in browser `localStorage` separately for each
+language and resumes from that round when learning starts again. Clearing the
+browser's site data resets this progress.
+
 ## Translation references
 
 The vocabulary is curated for WordLink; dictionary entries were consulted for

@@ -1098,6 +1098,7 @@ body: :before {
 <button class="btn-p" id="expBtn" style="margin-top:.5rem;background:linear-gradient(135deg,var(--fc),#14b8a6);color:#042f2e">Export Full Report</button>
 <button class="btn-p" id="rpBtn" style="margin-top:.8rem">Play Again</button>
 </div></div>
+<script src="level-progress.js"></script>
 <script>
 var R=[];
 var S= {
@@ -1818,6 +1819,7 @@ function wikiWord() {
 function nR() {
   S.round++;
   render();
+  saveCurrentRound();
   sTi()
 }
 function pR() {
@@ -1825,6 +1827,7 @@ function pR() {
   saveRS();
   S.round--;
   render();
+  saveCurrentRound();
   loadRS();
   uI();
   rMp();
@@ -1836,6 +1839,7 @@ function pR() {
 function endG() {
   eTi();
   saveRS();
+  saveCurrentRound();
   goOv.classList.remove('hid');
   var acc=S.tAtt>0?Math.round(S.tCor/S.tAtt*100):0;
   var sub='You completed '+S.done.size+' of '+R.length+' rounds with '+acc+'% accuracy';
@@ -1906,9 +1910,20 @@ function exportAnki() {
   URL.revokeObjectURL(a.href);
   toast('Saved words exported!', 's')
 }
-function startG() {
+function loadCurrentRound() {
+  var progress=window.WordLinkProgress.load(window.languageCode, R.length);
+  if(!progress.ok)toast('Could not load saved progress.', 'w');
+  return progress.round
+}
+function saveCurrentRound() {
+  if(!window.WordLinkProgress.save(window.languageCode, S.round)) {
+    toast('Could not save current level.', 'w')
+  }
+}
+function startG(resume) {
+  var round=resume?loadCurrentRound():0;
   S= {
-    round:0,
+    round:round,
     score:0,
     combo:0,
     maxC:0,
@@ -1939,11 +1954,14 @@ function startG() {
   gs.classList.remove('hid');
   goOv.classList.add('hid');
   render();
+  saveCurrentRound();
   sTi()
 }
-$('startBtn').addEventListener('click', startG);
+$('startBtn').addEventListener('click', function() {
+  startG(true)
+});
 $('rpBtn').addEventListener('click', function() {
-  goOv.classList.add('hid'); startG()
+  goOv.classList.add('hid'); startG(false)
 });
 $('expBtn').addEventListener('click', exportReport);
 $('hBox').addEventListener('click', useHint);
@@ -1976,7 +1994,7 @@ document.addEventListener('pointermove', onMove);
 document.addEventListener('pointerup', onUp);
 document.addEventListener('keydown', function(e) {
   if(gs.classList.contains('hid')) {
-    if(e.key==='Enter')startG(); return
+    if(e.key==='Enter')startG(true); return
   }
   if(goOv.classList.contains('hid')===false) {
     if(e.key==='Enter') {
