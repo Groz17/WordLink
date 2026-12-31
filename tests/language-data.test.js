@@ -48,5 +48,70 @@ test('all language datasets contain 200 aligned, complete rounds', function () {
         assert.equal(pair[2], expectedTerm, fileName + ' English term alignment');
       });
     });
+
+  });
+});
+
+test('common non-Latin vocabulary uses corrected readable transliterations', function () {
+  const examples = {
+    ar: {
+      'كتاب': 'kitāb',
+      'خبز': 'khubz',
+      'كرسي': 'kursī',
+      'تفاح': 'tuffāḥ',
+      'ليمون': 'laymūn',
+      'اليوم': 'al-yawm',
+      'فيل': 'fīl'
+    },
+    fa: {
+      'کتاب': 'ketāb',
+      'برنج': 'berenj',
+      'تخم‌مرغ': 'tokhm-e morgh',
+      'آینه': 'āyene',
+      'کفش': 'kafsh',
+      'امروز': 'emruz',
+      'گربه': 'gorbe'
+    },
+    hi: {
+      'अंडा': 'aṇḍā',
+      'संतरा': 'santarā',
+      'कंबल': 'kambal'
+    }
+  };
+
+  Object.keys(examples).forEach(function (code) {
+    const data = JSON.parse(
+      fs.readFileSync(path.join(dataDirectory, code + '.json'), 'utf8')
+    );
+    const pairs = data.rounds.reduce(function (allPairs, round) {
+      return allPairs.concat(round.p);
+    }, []);
+
+    Object.keys(examples[code]).forEach(function (nativeWord) {
+      const pair = pairs.find(function (candidate) {
+        return candidate[0] === nativeWord;
+      });
+      assert.ok(pair, code + ' word ' + nativeWord);
+      assert.equal(pair[1], examples[code][nativeWord], code + ' ' + nativeWord);
+    });
+  });
+});
+
+test('non-Latin language romanizations use Latin script only', function () {
+  ['ar', 'bn', 'fa', 'hi'].forEach(function (code) {
+    const data = JSON.parse(
+      fs.readFileSync(path.join(dataDirectory, code + '.json'), 'utf8')
+    );
+
+    data.rounds.forEach(function (round) {
+      round.p.forEach(function (pair) {
+        assert.match(pair[1], /\p{Script=Latin}/u, code + ' romanized text');
+        assert.doesNotMatch(
+          pair[1],
+          /[\p{Script=Arabic}\p{Script=Devanagari}\p{Script=Bengali}]/u,
+          code + ' transliteration for ' + pair[0]
+        );
+      });
+    });
   });
 });

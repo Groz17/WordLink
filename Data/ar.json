@@ -13,27 +13,27 @@
       "p": [
         [
           "كتاب",
-          "katab",
+          "kitāb",
           "Book"
         ],
         [
           "طاولة",
-          "tawala",
+          "ṭāwila",
           "Table"
         ],
         [
           "كرسي",
-          "karsay",
+          "kursī",
           "Chair"
         ],
         [
           "مرآة",
-          "mar'aa",
+          "mirʾāh",
           "Mirror"
         ],
         [
           "مظلة",
-          "mazla",
+          "miẓalla",
           "Umbrella"
         ],
         [
@@ -48,32 +48,32 @@
       "p": [
         [
           "أرز",
-          "'araz",
+          "aruzz",
           "Rice"
         ],
         [
           "سمك",
-          "samk",
+          "samak",
           "Fish"
         ],
         [
           "خبز",
-          "kahbaz",
+          "khubz",
           "Bread"
         ],
         [
           "بيضة",
-          "bayda",
+          "bayḍa",
           "Egg"
         ],
         [
           "حليب",
-          "halyab",
+          "ḥalīb",
           "Milk"
         ],
         [
           "سكر",
-          "sakr",
+          "sukkar",
           "Sugar"
         ]
       ]
@@ -83,12 +83,12 @@
       "p": [
         [
           "مانجو",
-          "manajw",
+          "mānjū",
           "Mango"
         ],
         [
           "برتقال",
-          "bartaqal",
+          "burtuqāl",
           "Orange"
         ],
         [
@@ -98,17 +98,17 @@
         ],
         [
           "تفاح",
-          "tafah",
+          "tuffāḥ",
           "Apple"
         ],
         [
           "ليمون",
-          "laymawn",
+          "laymūn",
           "Lemon"
         ],
         [
           "عنب",
-          "'nab",
+          "ʿinab",
           "Grape"
         ]
       ]
@@ -118,32 +118,32 @@
       "p": [
         [
           "ملعقة",
-          "mal'qa",
+          "milʿaqa",
           "Spoon"
         ],
         [
           "سكين",
-          "sakyan",
+          "sikkīn",
           "Knife"
         ],
         [
           "طبق",
-          "tabq",
+          "ṭabaq",
           "Plate"
         ],
         [
           "كوب",
-          "kawb",
+          "kūb",
           "Glass"
         ],
         [
           "قدر",
-          "qadr",
+          "qidr",
           "Pot"
         ],
         [
           "موقد",
-          "mawqad",
+          "mawqid",
           "Stove"
         ]
       ]
@@ -153,32 +153,32 @@
       "p": [
         [
           "قميص",
-          "qamyas",
+          "qamīṣ",
           "Shirt"
         ],
         [
           "بنطال",
-          "bantal",
+          "binṭāl",
           "Pants"
         ],
         [
           "حذاء",
-          "hadha'",
+          "ḥidhāʾ",
           "Shoe"
         ],
         [
           "قبعة",
-          "qab'a",
+          "qubbaʿa",
           "Cap"
         ],
         [
           "سترة",
-          "satra",
+          "sitra",
           "Jacket"
         ],
         [
           "تنورة",
-          "tanwara",
+          "tannūra",
           "Skirt"
         ]
       ]
@@ -188,32 +188,32 @@
       "p": [
         [
           "باب",
-          "bab",
+          "bāb",
           "Door"
         ],
         [
           "نافذة",
-          "nafadha",
+          "nāfidha",
           "Window"
         ],
         [
           "سرير",
-          "saryar",
+          "sarīr",
           "Bed"
         ],
         [
           "وسادة",
-          "wasada",
+          "wisāda",
           "Pillow"
         ],
         [
           "بطانية",
-          "batanaya",
+          "biṭāniyya",
           "Blanket"
         ],
         [
           "جدار",
-          "jadar",
+          "jidār",
           "Wall"
         ]
       ]
@@ -223,32 +223,32 @@
       "p": [
         [
           "قلم",
-          "qalm",
+          "qalam",
           "Pen"
         ],
         [
           "ورق",
-          "warq",
+          "waraq",
           "Paper"
         ],
         [
           "حقيبة",
-          "haqyaba",
+          "ḥaqība",
           "Bag"
         ],
         [
           "قلم رصاص",
-          "qalm rasas",
+          "qalam raṣāṣ",
           "Pencil"
         ],
         [
           "ممحاة",
-          "mamhaa",
+          "mimḥāh",
           "Eraser"
         ],
         [
           "مسطرة",
-          "mastara",
+          "misṭara",
           "Ruler"
         ]
       ]
@@ -258,32 +258,32 @@
       "p": [
         [
           "هاتف",
-          "hataf",
+          "hātif",
           "Phone"
         ],
         [
           "مفتاح",
-          "maftah",
+          "miftāḥ",
           "Key"
         ],
         [
           "ساعة",
-          "sa'a",
+          "sāʿa",
           "Watch"
         ],
         [
           "محفظة",
-          "mahfaza",
+          "maḥfaẓa",
           "Purse"
         ],
         [
           "نظارات",
-          "nazarat",
+          "naẓẓārāt",
           "Glasses"
         ],
         [
           "خاتم",
-          "kahatam",
+          "khātim",
           "Ring"
         ]
       ]
@@ -293,32 +293,32 @@
       "p": [
         [
           "كبير",
-          "kabyar",
+          "kabīr",
           "Big"
         ],
         [
           "صغير",
-          "saghayr",
+          "ṣaghīr",
           "Small"
         ],
         [
           "جديد",
-          "jadyad",
+          "jadīd",
           "New"
         ],
         [
           "قديم",
-          "qadyam",
+          "qadīm",
           "Old"
         ],
         [
           "جيد",
-          "jayd",
+          "jayyid",
           "Good"
         ],
         [
           "سيئ",
-          "say'i",
+          "sayyiʾ",
           "Bad"
         ]
       ]
@@ -328,7 +328,7 @@
       "p": [
         [
           "سوق",
-          "sawq",
+          "sūq",
           "Market"
         ],
         [
@@ -338,22 +338,22 @@
         ],
         [
           "طريق",
-          "taryaq",
+          "ṭarīq",
           "Road"
         ],
         [
           "جسر",
-          "jasr",
+          "jisr",
           "Bridge"
         ],
         [
           "حديقة",
-          "hadyaqa",
+          "ḥadīqa",
           "Park"
         ],
         [
           "مستشفى",
-          "mastashafa",
+          "mustashfā",
           "Hospital"
         ]
       ]
@@ -363,32 +363,32 @@
       "p": [
         [
           "لحم",
-          "lahm",
+          "laḥm",
           "Meat"
         ],
         [
           "دجاج",
-          "dajaj",
+          "dajāj",
           "Chicken"
         ],
         [
           "عدس",
-          "'das",
+          "ʿadas",
           "Lentils"
         ],
         [
           "خضروات",
-          "kahdarwat",
+          "khuḍrawāt",
           "Vegetables"
         ],
         [
           "حلويات",
-          "halwayat",
+          "ḥalawiyyāt",
           "Sweets"
         ],
         [
           "معكرونة",
-          "m'karwana",
+          "makarūna",
           "Noodles"
         ]
       ]
@@ -398,7 +398,7 @@
       "p": [
         [
           "شاي",
-          "sahay",
+          "shāy",
           "Tea"
         ],
         [
@@ -408,22 +408,22 @@
         ],
         [
           "عصير",
-          "'sayr",
+          "ʿaṣīr",
           "Juice"
         ],
         [
           "ماء",
-          "ma'",
+          "māʾ",
           "Water"
         ],
         [
           "لاسي",
-          "lasay",
+          "lāsī",
           "Lassi"
         ],
         [
           "مشروب غازي",
-          "masharwab gahazay",
+          "mashrūb ghāzī",
           "Cold drink"
         ]
       ]
@@ -433,32 +433,32 @@
       "p": [
         [
           "أن يأكل",
-          "'an y'akal",
+          "an yaʾkul",
           "To eat"
         ],
         [
           "أن يشرب",
-          "'an yasharb",
+          "an yashrab",
           "To drink"
         ],
         [
           "أن ينام",
-          "'an yanam",
+          "an yanām",
           "To sleep"
         ],
         [
           "أن يمشي",
-          "'an yamsahy",
+          "an yamshī",
           "To walk"
         ],
         [
           "أن يركض",
-          "'an yarkad",
+          "an yarkuḍ",
           "To run"
         ],
         [
           "أن يجلس",
-          "'an yajlas",
+          "an yajlis",
           "To sit"
         ]
       ]
@@ -468,7 +468,7 @@
       "p": [
         [
           "اليوم",
-          "alaywam",
+          "al-yawm",
           "Today"
         ],
         [
@@ -478,22 +478,22 @@
         ],
         [
           "أمس",
-          "'amas",
+          "ams",
           "Yesterday"
         ],
         [
           "الصباح",
-          "alasbah",
+          "aṣ-ṣabāḥ",
           "Morning"
         ],
         [
           "الظهر",
-          "alazhar",
+          "aẓ-ẓuhr",
           "Noon"
         ],
         [
           "الليل",
-          "alalyal",
+          "al-layl",
           "Night"
         ]
       ]
@@ -503,32 +503,32 @@
       "p": [
         [
           "مطر",
-          "matr",
+          "maṭar",
           "Rain"
         ],
         [
           "سطوع الشمس",
-          "satw' alashams",
+          "ṣuṭūʿ ash-shams",
           "Sunshine"
         ],
         [
           "سحابة",
-          "sahaba",
+          "saḥāba",
           "Cloud"
         ],
         [
           "ريح",
-          "rayh",
+          "rīḥ",
           "Wind"
         ],
         [
           "حار",
-          "har",
+          "ḥārr",
           "Hot"
         ],
         [
           "بارد",
-          "barad",
+          "bārid",
           "Cold"
         ]
       ]
@@ -538,32 +538,32 @@
       "p": [
         [
           "سيارة",
-          "sayara",
+          "sayyāra",
           "Car"
         ],
         [
           "حافلة",
-          "hafala",
+          "ḥāfila",
           "Bus"
         ],
         [
           "قطار",
-          "qatar",
+          "qiṭār",
           "Train"
         ],
         [
           "طائرة",
-          "ta'ira",
+          "ṭāʾira",
           "Airplane"
         ],
         [
           "قارب",
-          "qarab",
+          "qārib",
           "Boat"
         ],
         [
           "دراجة",
-          "daraja",
+          "darrāja",
           "Cycle"
         ]
       ]
@@ -578,27 +578,27 @@
         ],
         [
           "قطة",
-          "qata",
+          "qiṭṭa",
           "Cat"
         ],
         [
           "بقرة",
-          "baqra",
+          "baqara",
           "Cow"
         ],
         [
           "ماعز",
-          "ma'z",
+          "māʿiz",
           "Goat"
         ],
         [
           "ديك",
-          "dayk",
+          "dīk",
           "Rooster"
         ],
         [
           "بطة",
-          "bata",
+          "baṭṭa",
           "Duck"
         ]
       ]
@@ -608,32 +608,32 @@
       "p": [
         [
           "أحمر",
-          "'ahamr",
+          "aḥmar",
           "Red"
         ],
         [
           "أزرق",
-          "'azarq",
+          "azraq",
           "Blue"
         ],
         [
           "أخضر",
-          "'akahdar",
+          "akhḍar",
           "Green"
         ],
         [
           "أصفر",
-          "'asafr",
+          "aṣfar",
           "Yellow"
         ],
         [
           "أبيض",
-          "'abayd",
+          "abyaḍ",
           "White"
         ],
         [
           "أسود",
-          "'asawd",
+          "aswad",
           "Black"
         ]
       ]
@@ -643,22 +643,22 @@
       "p": [
         [
           "رأس",
-          "r'as",
+          "raʾs",
           "Head"
         ],
         [
           "عين",
-          "'yan",
+          "ʿayn",
           "Eye"
         ],
         [
           "أنف",
-          "'anaf",
+          "anf",
           "Nose"
         ],
         [
           "أذن",
-          "'adahn",
+          "udhun",
           "Ear"
         ],
         [
@@ -678,32 +678,32 @@
       "p": [
         [
           "أب",
-          "'ab",
+          "ab",
           "Father"
         ],
         [
           "أم",
-          "'am",
+          "umm",
           "Mother"
         ],
         [
           "أخ",
-          "'akah",
+          "akh",
           "Brother"
         ],
         [
           "أخت",
-          "'akaht",
+          "ukht",
           "Sister"
         ],
         [
           "ابن",
-          "aban",
+          "ibn",
           "Son"
         ],
         [
           "ابنة",
-          "abana",
+          "ibna",
           "Daughter"
         ]
       ]
@@ -713,32 +713,32 @@
       "p": [
         [
           "بطاطا",
-          "batata",
+          "baṭāṭā",
           "Potato"
         ],
         [
           "بصل",
-          "basl",
+          "baṣal",
           "Onion"
         ],
         [
           "ثوم",
-          "tahwam",
+          "thūm",
           "Garlic"
         ],
         [
           "قرع",
-          "qar'",
+          "qaraʿ",
           "Bottle gourd"
         ],
         [
           "موز أخضر",
-          "mawz 'akahdar",
+          "mawz akhḍar",
           "Raw banana"
         ],
         [
           "فجل",
-          "fajl",
+          "fujl",
           "Radish"
         ]
       ]
@@ -748,22 +748,22 @@
       "p": [
         [
           "مسحوق الكركم",
-          "mashawq alakrakm",
+          "masḥūq al-kurkum",
           "Turmeric powder"
         ],
         [
           "فلفل حار",
-          "falfal har",
+          "filfil ḥārr",
           "Chili"
         ],
         [
           "كمون",
-          "kamwan",
+          "kamūn",
           "Cumin"
         ],
         [
           "كزبرة",
-          "kazbara",
+          "kuzbara",
           "Coriander"
         ],
         [
@@ -773,7 +773,7 @@
         ],
         [
           "ملح",
-          "malh",
+          "milḥ",
           "Salt"
         ]
       ]
@@ -783,32 +783,32 @@
       "p": [
         [
           "مقلي",
-          "maqlay",
+          "maqlī",
           "Fried"
         ],
         [
           "مطبوخ",
-          "matbawkah",
+          "maṭbūkh",
           "Cooked"
         ],
         [
           "محترق",
-          "mahtarq",
+          "muḥtaraq",
           "Burnt"
         ],
         [
           "نيء",
-          "nay'",
+          "nayʾ",
           "Raw"
         ],
         [
           "طازج",
-          "tazaj",
+          "ṭāzaj",
           "Fresh"
         ],
         [
           "خفيف ومائي",
-          "kahfayf wama'iy",
+          "khafīf wa māʾī",
           "Thin / watery"
         ]
       ]
@@ -818,32 +818,32 @@
       "p": [
         [
           "خزانة ملابس",
-          "kahzana malabas",
+          "khizānat malābis",
           "Wardrobe"
         ],
         [
           "مصباح طاولة",
-          "masbah tawala",
+          "miṣbāḥ ṭāwila",
           "Table lamp"
         ],
         [
           "أريكة",
-          "'arayka",
+          "arīka",
           "Sofa"
         ],
         [
           "سجادة",
-          "sajada",
+          "sajjāda",
           "Carpet"
         ],
         [
           "ستارة",
-          "satara",
+          "sitāra",
           "Curtain"
         ],
         [
           "ثريا",
-          "tahraya",
+          "thurayyā",
           "Chandelier"
         ]
       ]
@@ -853,32 +853,32 @@
       "p": [
         [
           "مطبخ",
-          "matbakh",
+          "maṭbakh",
           "Kitchen"
         ],
         [
           "حمام",
-          "hamam",
+          "ḥammām",
           "Bathroom"
         ],
         [
           "غرفة جلوس",
-          "gahrafa jalwas",
+          "ghurfat julūs",
           "Drawing room"
         ],
         [
           "شرفة",
-          "sahrafa",
+          "shurfa",
           "Veranda"
         ],
         [
           "سطح المنزل",
-          "sath alamnazl",
+          "saṭḥ al-manzil",
           "Rooftop"
         ],
         [
           "مرآب",
-          "mar'ab",
+          "mirʾāb",
           "Garage"
         ]
       ]
@@ -893,12 +893,12 @@
         ],
         [
           "شجرة",
-          "sahjara",
+          "shajara",
           "Tree"
         ],
         [
           "عشب",
-          "'sahb",
+          "ʿushb",
           "Grass"
         ],
         [
@@ -908,12 +908,12 @@
         ],
         [
           "بذرة",
-          "badhara",
+          "bidhra",
           "Seed"
         ],
         [
           "تربة",
-          "tarba",
+          "turba",
           "Soil"
         ]
       ]
@@ -923,32 +923,32 @@
       "p": [
         [
           "قطعة واحدة",
-          "qat'a wahada",
+          "qiṭʿa wāḥida",
           "One item"
         ],
         [
           "قطعتان",
-          "qat'tan",
+          "qiṭʿatān",
           "Two items"
         ],
         [
           "عدة",
-          "'da",
+          "ʿidda",
           "Several"
         ],
         [
           "كثير",
-          "kathayr",
+          "kathīr",
           "Many"
         ],
         [
           "قليل",
-          "qalyal",
+          "qalīl",
           "Few"
         ],
         [
           "الكل",
-          "alakl",
+          "al-kull",
           "All"
         ]
       ]
@@ -958,32 +958,32 @@
       "p": [
         [
           "الشمال",
-          "alashamal",
+          "ash-shamāl",
           "North"
         ],
         [
           "الجنوب",
-          "alajnawb",
+          "al-janūb",
           "South"
         ],
         [
           "الشرق",
-          "alasharq",
+          "ash-sharq",
           "East"
         ],
         [
           "الغرب",
-          "alagharb",
+          "al-gharb",
           "West"
         ],
         [
           "أعلى",
-          "'a'la",
+          "aʿlā",
           "Up"
         ],
         [
           "أسفل",
-          "'asafl",
+          "asfal",
           "Down"
         ]
       ]
@@ -993,32 +993,32 @@
       "p": [
         [
           "فيل",
-          "fayl",
+          "fīl",
           "Elephant"
         ],
         [
           "نمر",
-          "namr",
+          "nimr",
           "Tiger"
         ],
         [
           "أسد",
-          "'asad",
+          "asad",
           "Lion"
         ],
         [
           "غراب",
-          "gahrab",
+          "ghurāb",
           "Crow"
         ],
         [
           "ثعبان",
-          "tah'ban",
+          "thuʿbān",
           "Snake"
         ],
         [
           "سلحفاة",
-          "salhafaa",
+          "sulḥafāh",
           "Turtle"
         ]
       ]
@@ -1033,22 +1033,22 @@
         ],
         [
           "بحر",
-          "bahr",
+          "baḥr",
           "Sea"
         ],
         [
           "سماء",
-          "sama'",
+          "samāʾ",
           "Sky"
         ],
         [
           "شمس",
-          "sahmas",
+          "shams",
           "Sun"
         ],
         [
           "قمر",
-          "qamr",
+          "qamar",
           "Moon"
         ],
         [
@@ -1063,32 +1063,32 @@
       "p": [
         [
           "جد",
-          "jad",
+          "jadd",
           "Grandfather"
         ],
         [
           "جدة",
-          "jada",
+          "jadda",
           "Grandmother"
         ],
         [
           "حفيد",
-          "hafyad",
+          "ḥafīd",
           "Grandson"
         ],
         [
           "حفيدة",
-          "hafyada",
+          "ḥafīda",
           "Granddaughter"
         ],
         [
           "ابن",
-          "aban",
+          "ibn",
           "Son"
         ],
         [
           "طفل",
-          "tafl",
+          "ṭifl",
           "Child / offspring"
         ]
       ]
@@ -1098,32 +1098,32 @@
       "p": [
         [
           "ظهر",
-          "zahr",
+          "ẓahr",
           "Back"
         ],
         [
           "خصر",
-          "kahsar",
+          "khaṣr",
           "Waist"
         ],
         [
           "كتف",
-          "katf",
+          "katif",
           "Shoulder"
         ],
         [
           "ركبة",
-          "rakba",
+          "rukba",
           "Knee"
         ],
         [
           "ساق",
-          "saq",
+          "sāq",
           "Leg"
         ],
         [
           "إصبع",
-          "'isab'",
+          "iṣbaʿ",
           "Finger"
         ]
       ]
@@ -1133,32 +1133,32 @@
       "p": [
         [
           "دواء",
-          "dawa'",
+          "dawāʾ",
           "Medicine"
         ],
         [
           "ألم",
-          "'alam",
+          "alam",
           "Pain"
         ],
         [
           "حمى",
-          "hama",
+          "ḥummā",
           "Fever"
         ],
         [
           "سعال",
-          "s'al",
+          "suʿāl",
           "Cough"
         ],
         [
           "زكام",
-          "zakam",
+          "zukām",
           "Cold"
         ],
         [
           "اضطراب المعدة",
-          "adatrab alam'da",
+          "iḍṭirāb al-miʿda",
           "Upset stomach"
         ]
       ]
@@ -1168,32 +1168,32 @@
       "p": [
         [
           "سعيد",
-          "s'yad",
+          "saʿīd",
           "Happy"
         ],
         [
           "حزين",
-          "hazyan",
+          "ḥazīn",
           "Sad"
         ],
         [
           "خوف",
-          "kahwaf",
+          "khawf",
           "Fear"
         ],
         [
           "غضب",
-          "gahdab",
+          "ghaḍab",
           "Anger"
         ],
         [
           "متفاجئ",
-          "matfaj'i",
+          "mutafājiʾ",
           "Surprised"
         ],
         [
           "منزعج",
-          "manz'j",
+          "munzaʿij",
           "Annoyed"
         ]
       ]
@@ -1203,32 +1203,32 @@
       "p": [
         [
           "ذكي",
-          "dahkay",
+          "dhakī",
           "Intelligent"
         ],
         [
           "طيب القلب",
-          "tayb alaqlab",
+          "ṭayyib al-qalb",
           "Kind-hearted"
         ],
         [
           "جشع",
-          "jash'",
+          "jashʿ",
           "Greedy"
         ],
         [
           "شجاع",
-          "sahja'",
+          "shujāʿ",
           "Brave"
         ],
         [
           "كسول",
-          "kaswal",
+          "kasūl",
           "Lazy"
         ],
         [
           "متواضع",
-          "matwad'",
+          "mutawāḍiʿ",
           "Humble"
         ]
       ]
@@ -1238,32 +1238,32 @@
       "p": [
         [
           "أن يتحدث",
-          "'an yathadtah",
+          "an yataḥaddath",
           "To talk"
         ],
         [
           "أن يستمع",
-          "'an yastam'",
+          "an yastamiʿ",
           "To listen"
         ],
         [
           "أن يرى",
-          "'an yara",
+          "an yarā",
           "To see"
         ],
         [
           "أن يفهم",
-          "'an yafham",
+          "an yafham",
           "To understand"
         ],
         [
           "أن ينسى",
-          "'an yansa",
+          "an yansā",
           "To forget"
         ],
         [
           "أن يتذكر",
-          "'an yatdahkar",
+          "an yatadhakkar",
           "To remember"
         ]
       ]
@@ -1273,27 +1273,27 @@
       "p": [
         [
           "أن يدرس",
-          "'an yadras",
+          "an yadrus",
           "To study"
         ],
         [
           "أن يكتب",
-          "'an yaktab",
+          "an yaktub",
           "To write"
         ],
         [
           "صف",
-          "saf",
+          "ṣaff",
           "Class"
         ],
         [
           "عطلة",
-          "'tala",
+          "ʿuṭla",
           "Holiday"
         ],
         [
           "واجب منزلي",
-          "wajab manzaly",
+          "wājib manzilī",
           "Homework"
         ],
         [
@@ -1313,27 +1313,27 @@
         ],
         [
           "اجتماع",
-          "ajatma'",
+          "ijtimāʿ",
           "Meeting"
         ],
         [
           "مشروع",
-          "masharw'",
+          "mashrūʿ",
           "Project"
         ],
         [
           "موعد نهائي",
-          "maw'd naha'iy",
+          "mawʿid nihāʾī",
           "Deadline"
         ],
         [
           "مدير",
-          "madyar",
+          "mudīr",
           "Boss"
         ],
         [
           "زميل",
-          "zamyal",
+          "zamīl",
           "Colleague"
         ]
       ]
@@ -1343,32 +1343,32 @@
       "p": [
         [
           "حاسوب",
-          "hasawb",
+          "ḥāsūb",
           "Computer"
         ],
         [
           "إنترنت",
-          "'inatrant",
+          "internet",
           "Internet"
         ],
         [
           "موقع إلكتروني",
-          "mawq' 'ilaktarwany",
+          "mawqiʿ elektronī",
           "Website"
         ],
         [
           "بريد إلكتروني",
-          "baryad 'ilaktarwany",
+          "barīd elektronī",
           "Email"
         ],
         [
           "كلمة مرور",
-          "kalma marwar",
+          "kalimat murūr",
           "Password"
         ],
         [
           "شاشة",
-          "sahasaha",
+          "shāsha",
           "Screen"
         ]
       ]
@@ -1378,32 +1378,32 @@
       "p": [
         [
           "رسالة",
-          "rasala",
+          "risāla",
           "Letter"
         ],
         [
           "أخبار",
-          "'akahbar",
+          "akhbār",
           "News"
         ],
         [
           "رسالة قصيرة",
-          "rasala qasyara",
+          "risāla qaṣīra",
           "Message"
         ],
         [
           "مكالمة هاتفية",
-          "makalama hatafya",
+          "mukālima hātifiyya",
           "Phone call"
         ],
         [
           "مكالمة فيديو",
-          "makalama faydayw",
+          "mukālamat video",
           "Video call"
         ],
         [
           "إشعار",
-          "'isah'ar",
+          "ishʿār",
           "Notice"
         ]
       ]
@@ -1413,32 +1413,32 @@
       "p": [
         [
           "طبيب",
-          "tabyab",
+          "ṭabīb",
           "Doctor"
         ],
         [
           "مهندس",
-          "mahnads",
+          "muhandis",
           "Engineer"
         ],
         [
           "محام",
-          "maham",
+          "muḥāmī",
           "Lawyer"
         ],
         [
           "ممرض",
-          "mamrad",
+          "mumarriḍ",
           "Nurse"
         ],
         [
           "فنان",
-          "fanan",
+          "fannān",
           "Artist"
         ],
         [
           "كاتب",
-          "katab",
+          "kātib",
           "Writer"
         ]
       ]
@@ -1448,32 +1448,32 @@
       "p": [
         [
           "حكومة",
-          "hakwama",
+          "ḥukūma",
           "Government"
         ],
         [
           "انتخابات",
-          "anatkahabat",
+          "intikhābāt",
           "Election"
         ],
         [
           "تصويت",
-          "taswayt",
+          "taswīt",
           "Vote"
         ],
         [
           "رئيس",
-          "r'iyas",
+          "raʾīs",
           "President"
         ],
         [
           "وزير",
-          "wazyar",
+          "wazīr",
           "Minister"
         ],
         [
           "برلمان",
-          "barlaman",
+          "barlamān",
           "Parliament"
         ]
       ]
@@ -1483,32 +1483,32 @@
       "p": [
         [
           "سرقة",
-          "sarqa",
+          "sariqa",
           "Theft"
         ],
         [
           "حادث",
-          "hadath",
+          "ḥādith",
           "Accident"
         ],
         [
           "حالة طوارئ",
-          "hala tawar'i",
+          "ḥālat ṭawāriʾ",
           "Emergency"
         ],
         [
           "سلامة",
-          "salama",
+          "salāma",
           "Safety"
         ],
         [
           "إنقاذ",
-          "'inaqadah",
+          "inqādh",
           "Rescue"
         ],
         [
           "يقظة",
-          "yaqza",
+          "yaqẓa",
           "Alertness"
         ]
       ]
@@ -1518,32 +1518,32 @@
       "p": [
         [
           "أعمال تجارية",
-          "'a'mal tajaraya",
+          "aʿmāl tijāriyya",
           "Business"
         ],
         [
           "صاحب متجر",
-          "sahab matjar",
+          "ṣāḥib matjar",
           "Shopkeeper"
         ],
         [
           "مشتري",
-          "mashatray",
+          "mushtarī",
           "Buyer"
         ],
         [
           "بائع",
-          "ba'i'",
+          "bāʾiʿ",
           "Seller"
         ],
         [
           "سعر",
-          "s'r",
+          "siʿr",
           "Price"
         ],
         [
           "اتفاق",
-          "atafaq",
+          "ittifāq",
           "Agreement"
         ]
       ]
@@ -1553,32 +1553,32 @@
       "p": [
         [
           "مال",
-          "mal",
+          "māl",
           "Money"
         ],
         [
           "مصرف",
-          "masraf",
+          "maṣrif",
           "Bank"
         ],
         [
           "حساب",
-          "hasab",
+          "ḥisāb",
           "Account"
         ],
         [
           "سحب",
-          "sahb",
+          "saḥb",
           "Withdrawal"
         ],
         [
           "إيداع",
-          "'iyada'",
+          "īdāʿ",
           "Deposit"
         ],
         [
           "محاسبة",
-          "mahasaba",
+          "muḥāsaba",
           "Accounting"
         ]
       ]
@@ -1588,32 +1588,32 @@
       "p": [
         [
           "جزيرة",
-          "jazyara",
+          "jazīra",
           "Island"
         ],
         [
           "شلال",
-          "sahlal",
+          "shalāl",
           "Waterfall"
         ],
         [
           "بحيرة",
-          "bahyara",
+          "buḥayra",
           "Lake"
         ],
         [
           "هضبة",
-          "hadba",
+          "haḍaba",
           "Plateau"
         ],
         [
           "ساحل",
-          "sahal",
+          "sāḥil",
           "Coast"
         ],
         [
           "مضيق",
-          "madyaq",
+          "maḍīq",
           "Strait"
         ]
       ]
@@ -1623,32 +1623,32 @@
       "p": [
         [
           "الهند",
-          "alahnad",
+          "al-Hind",
           "India"
         ],
         [
           "بنغلاديش",
-          "bangahladaysah",
+          "Banghlādīsh",
           "Bangladesh"
         ],
         [
           "دكا",
-          "daka",
+          "Dhākā",
           "Dhaka"
         ],
         [
           "كولكاتا",
-          "kawlakata",
+          "Kulkātā",
           "Kolkata"
         ],
         [
           "لندن",
-          "landan",
+          "Landan",
           "London"
         ],
         [
           "نيويورك",
-          "naywaywark",
+          "Nīw Yūrk",
           "New York"
         ]
       ]
@@ -1658,32 +1658,32 @@
       "p": [
         [
           "معبد",
-          "m'bad",
+          "maʿbad",
           "Temple"
         ],
         [
           "مسجد",
-          "masjad",
+          "masjid",
           "Mosque"
         ],
         [
           "كنيسة",
-          "kanyasa",
+          "kanīsa",
           "Church"
         ],
         [
           "صلاة",
-          "salaa",
+          "ṣalāh",
           "Prayer"
         ],
         [
           "دين",
-          "dayn",
+          "dīn",
           "Religion"
         ],
         [
           "عبادة",
-          "'bada",
+          "ʿibāda",
           "Worship"
         ]
       ]
@@ -1693,32 +1693,32 @@
       "p": [
         [
           "مراسم عبادة",
-          "marasam 'bada",
+          "marāsīm ʿibāda",
           "Worship ceremony"
         ],
         [
           "عيد",
-          "'yad",
+          "ʿīd",
           "Eid"
         ],
         [
           "عيد الميلاد",
-          "'yad alamyalad",
+          "ʿīd al-mīlād",
           "Christmas"
         ],
         [
           "رأس السنة",
-          "r'as alasna",
+          "raʾs as-sana",
           "New Year"
         ],
         [
           "ألعاب نارية",
-          "'al'ab naraya",
+          "alʿāb nāriyya",
           "Fireworks"
         ],
         [
           "مراسم",
-          "marasam",
+          "marāsīm",
           "Ceremony"
         ]
       ]
@@ -1728,32 +1728,32 @@
       "p": [
         [
           "صورة",
-          "sawra",
+          "ṣūra",
           "Picture"
         ],
         [
           "أن يرسم",
-          "'an yarsam",
+          "an yarsum",
           "To draw"
         ],
         [
           "أغنية",
-          "'agahnaya",
+          "ughniya",
           "Song"
         ],
         [
           "أن يعزف",
-          "'an y'zaf",
+          "an yaʿzif",
           "To play instrument"
         ],
         [
           "أن يرقص",
-          "'an yarqas",
+          "an yarquṣ",
           "To dance"
         ],
         [
           "أن يبدع",
-          "'an yabd'",
+          "an yubdiʿ",
           "To create"
         ]
       ]
@@ -1763,32 +1763,32 @@
       "p": [
         [
           "لزج",
-          "lazj",
+          "lazij",
           "Sticky"
         ],
         [
           "حامض",
-          "hamad",
+          "ḥāmiḍ",
           "Sour"
         ],
         [
           "مالح",
-          "malah",
+          "māliḥ",
           "Salty"
         ],
         [
           "حار",
-          "har",
+          "ḥārr",
           "Spicy"
         ],
         [
           "ناعم",
-          "na'm",
+          "nāʿim",
           "Soft"
         ],
         [
           "صلب",
-          "salb",
+          "ṣulb",
           "Hard"
         ]
       ]
@@ -1798,12 +1798,12 @@
       "p": [
         [
           "طوب",
-          "tawb",
+          "ṭūb",
           "Brick"
         ],
         [
           "إسمنت",
-          "'isamnat",
+          "isminṭ",
           "Cement"
         ],
         [
@@ -1813,17 +1813,17 @@
         ],
         [
           "حديد",
-          "hadyad",
+          "ḥadīd",
           "Iron"
         ],
         [
           "خشب",
-          "kahsahb",
+          "khashab",
           "Wood"
         ],
         [
           "طلاء",
-          "tala'",
+          "ṭilāʾ",
           "Paint"
         ]
       ]
@@ -1833,12 +1833,12 @@
       "p": [
         [
           "رائحة",
-          "ra'iha",
+          "rāʾiḥa",
           "Smell"
         ],
         [
           "مذاق",
-          "madhaq",
+          "madhāq",
           "Taste"
         ],
         [
@@ -1848,17 +1848,17 @@
         ],
         [
           "صوت",
-          "sawt",
+          "ṣawt",
           "Sound"
         ],
         [
           "بصر",
-          "basr",
+          "baṣar",
           "Sight"
         ],
         [
           "سمع",
-          "sam'",
+          "samʿ",
           "Hearing"
         ]
       ]
@@ -1868,32 +1868,32 @@
       "p": [
         [
           "تذكرة",
-          "tadhakra",
+          "tadhkira",
           "Ticket"
         ],
         [
           "جواز سفر",
-          "jawaz safr",
+          "jawāz safar",
           "Passport"
         ],
         [
           "تأشيرة",
-          "t'asahyara",
+          "taʾshīra",
           "Visa"
         ],
         [
           "فندق",
-          "fandaq",
+          "funduq",
           "Hotel"
         ],
         [
           "أمتعة",
-          "'amat'a",
+          "amtiʿa",
           "Luggage"
         ],
         [
           "رحلة",
-          "rahla",
+          "riḥla",
           "Journey"
         ]
       ]
@@ -1903,32 +1903,32 @@
       "p": [
         [
           "لعبة",
-          "l'ba",
+          "luʿba",
           "Game"
         ],
         [
           "كريكيت",
-          "karyakyat",
+          "krīkīt",
           "Cricket"
         ],
         [
           "كرة القدم",
-          "kara alaqdam",
+          "kurat al-qadam",
           "Football"
         ],
         [
           "فريق",
-          "faryaq",
+          "farīq",
           "Team"
         ],
         [
           "منافسة",
-          "manafasa",
+          "munāfasa",
           "Competition"
         ],
         [
           "بطل",
-          "batl",
+          "baṭal",
           "Champion"
         ]
       ]
@@ -1938,32 +1938,32 @@
       "p": [
         [
           "طبلة",
-          "tabla",
+          "ṭabla",
           "Tabla"
         ],
         [
           "أكورديون",
-          "'akawradyawn",
+          "akordiyūn",
           "Harmonium"
         ],
         [
           "ناي",
-          "nay",
+          "nāy",
           "Flute"
         ],
         [
           "سيتار",
-          "saytar",
+          "sītār",
           "Sitar"
         ],
         [
           "طبل",
-          "tabl",
+          "ṭabl",
           "Drum"
         ],
         [
           "كمان",
-          "kaman",
+          "kāmān",
           "Violin"
         ]
       ]
@@ -1973,32 +1973,32 @@
       "p": [
         [
           "زراعة",
-          "zara'a",
+          "ziraʿa",
           "Cultivation"
         ],
         [
           "محصول",
-          "mahsawl",
+          "maḥṣūl",
           "Crop"
         ],
         [
           "أرض",
-          "'arad",
+          "arḍ",
           "Land"
         ],
         [
           "ري",
-          "ray",
+          "irwāʾ",
           "Irrigation"
         ],
         [
           "الزراعة",
-          "alazra'a",
+          "az-zirāʿa",
           "Agriculture"
         ],
         [
           "حصاد",
-          "hasad",
+          "ḥaṣād",
           "Harvest"
         ]
       ]
@@ -2008,17 +2008,17 @@
       "p": [
         [
           "طول",
-          "tawl",
+          "ṭūl",
           "Length"
         ],
         [
           "عرض",
-          "'rad",
+          "ʿarḍ",
           "Width"
         ],
         [
           "ارتفاع",
-          "aratfa'",
+          "irtifāʿ",
           "Height"
         ],
         [
@@ -2028,12 +2028,12 @@
         ],
         [
           "حجم",
-          "hajm",
+          "ḥajm",
           "Volume"
         ],
         [
           "درجة الحرارة",
-          "darja alahrara",
+          "darajat al-ḥarāra",
           "Temperature"
         ]
       ]
@@ -2043,32 +2043,32 @@
       "p": [
         [
           "أن يخلط",
-          "'an yakhalt",
+          "an yakhlit",
           "To mix"
         ],
         [
           "أن يقطع",
-          "'an yaqt'",
+          "an yaqṭaʿ",
           "To cut"
         ],
         [
           "أن يهرس",
-          "'an yahras",
+          "an yahrus",
           "To mash"
         ],
         [
           "أن يصفّي",
-          "'an yusaffi",
+          "an yuṣaffī",
           "To strain"
         ],
         [
           "أن يتماسك",
-          "'an yatmasak",
+          "an yatamāsak",
           "To set"
         ],
         [
           "أن يسخن",
-          "'an yaskahn",
+          "an yusakhkhin",
           "To heat"
         ]
       ]
@@ -2083,27 +2083,27 @@
         ],
         [
           "بطالة",
-          "batala",
+          "baṭāla",
           "Unemployment"
         ],
         [
           "تعليم",
-          "t'laym",
+          "taʿlīm",
           "Education"
         ],
         [
           "صحة",
-          "saha",
+          "ṣiḥḥa",
           "Health"
         ],
         [
           "بيئة",
-          "bay'ia",
+          "bīʾa",
           "Environment"
         ],
         [
           "تلوث",
-          "talwath",
+          "talawwuth",
           "Pollution"
         ]
       ]
@@ -2113,7 +2113,7 @@
       "p": [
         [
           "تمرين",
-          "tamrayn",
+          "tamrīn",
           "Exercise"
         ],
         [
@@ -2123,22 +2123,22 @@
         ],
         [
           "سباحة",
-          "sabaha",
+          "sibāḥa",
           "Swimming"
         ],
         [
           "صالة رياضية",
-          "sala rayadaya",
+          "ṣāla riyāḍiyya",
           "Gym"
         ],
         [
           "يوغا",
-          "yawgaha",
+          "yūghā",
           "Yoga"
         ],
         [
           "كمال الأجسام",
-          "kamal al'ajasam",
+          "kamāl al-ajsām",
           "Bodybuilding"
         ]
       ]
@@ -2148,32 +2148,32 @@
       "p": [
         [
           "سفينة",
-          "safyana",
+          "safīna",
           "Ship"
         ],
         [
           "بحار",
-          "bahar",
+          "baḥḥār",
           "Sailor"
         ],
         [
           "ميناء",
-          "mayna'",
+          "mināʾ",
           "Port"
         ],
         [
           "مرساة",
-          "marsaa",
+          "marsā",
           "Anchor"
         ],
         [
           "مد وجزر",
-          "mad wajzar",
+          "madd wa jazr",
           "Tide"
         ],
         [
           "منارة",
-          "manara",
+          "manāra",
           "Lighthouse"
         ]
       ]
@@ -2183,32 +2183,32 @@
       "p": [
         [
           "سينما",
-          "saynama",
+          "sīnimā",
           "Cinema"
         ],
         [
           "فيلم",
-          "faylam",
+          "fīlm",
           "Film"
         ],
         [
           "ممثل",
-          "mamtahl",
+          "mumaththil",
           "Actor"
         ],
         [
           "ممثلة",
-          "mamtahla",
+          "mumaththila",
           "Actress"
         ],
         [
           "مخرج",
-          "makharj",
+          "mukhrij",
           "Director"
         ],
         [
           "سيناريو",
-          "saynarayw",
+          "sināryū",
           "Screenplay"
         ]
       ]
@@ -2218,32 +2218,32 @@
       "p": [
         [
           "مختبر",
-          "makhatbar",
+          "mukhtabar",
           "Laboratory"
         ],
         [
           "ذرة",
-          "dahra",
+          "dharra",
           "Atom"
         ],
         [
           "جزيء",
-          "jazy'",
+          "juzayʾ",
           "Molecule"
         ],
         [
           "طاقة",
-          "taqa",
+          "ṭāqa",
           "Energy"
         ],
         [
           "إشعاع",
-          "'isah'a'",
+          "ishʿāʿ",
           "Radiation"
         ],
         [
           "تجربة",
-          "tajraba",
+          "tajriba",
           "Experiment"
         ]
       ]
@@ -2253,32 +2253,32 @@
       "p": [
         [
           "ديمقراطية",
-          "daymaqrataya",
+          "dīmuqrāṭiyya",
           "Democracy"
         ],
         [
           "ديكتاتورية",
-          "daykatatawraya",
+          "diktātūriyya",
           "Dictatorship"
         ],
         [
           "ثورة",
-          "tahwara",
+          "thawra",
           "Revolution"
         ],
         [
           "إصلاح",
-          "'isalah",
+          "iṣlāḥ",
           "Reform"
         ],
         [
           "مقاومة",
-          "maqawama",
+          "muqāwama",
           "Resistance"
         ],
         [
           "حركة",
-          "harka",
+          "ḥaraka",
           "Movement"
         ]
       ]
@@ -2288,32 +2288,32 @@
       "p": [
         [
           "إنتاج",
-          "'inataj",
+          "intāj",
           "Production"
         ],
         [
           "استهلاك",
-          "asathalak",
+          "istihlāk",
           "Consumption"
         ],
         [
           "تسويق",
-          "taswayq",
+          "taswīq",
           "Marketing"
         ],
         [
           "تصدير",
-          "tasdayr",
+          "taṣdīr",
           "Export"
         ],
         [
           "استيراد",
-          "asatyarad",
+          "istīrād",
           "Import"
         ],
         [
           "تضخم",
-          "tadkahm",
+          "taḍakhkhum",
           "Inflation"
         ]
       ]
@@ -2323,32 +2323,32 @@
       "p": [
         [
           "مناخ",
-          "manakah",
+          "manākh",
           "Climate"
         ],
         [
           "إزالة الغابات",
-          "'izala alaghabat",
+          "izālat al-ghābāt",
           "Deforestation"
         ],
         [
           "تنوع بيولوجي",
-          "tanw' baywalwajy",
+          "tanawwuʿ biyūlūjī",
           "Biodiversity"
         ],
         [
           "نظام بيئي",
-          "nazam bay'iy",
+          "niẓām bīʾī",
           "Ecosystem"
         ],
         [
           "مستدام",
-          "mastadam",
+          "mustadām",
           "Sustainable"
         ],
         [
           "إعادة التشجير",
-          "'i'ada alatsahjayr",
+          "iʿādat at-tashjīr",
           "Afforestation"
         ]
       ]
@@ -2358,32 +2358,32 @@
       "p": [
         [
           "قديم",
-          "qadyam",
+          "qadīm",
           "Ancient"
         ],
         [
           "علم الآثار",
-          "'lam al'atahar",
+          "ʿilm al-āthār",
           "Archaeology"
         ],
         [
           "حضارة",
-          "hadara",
+          "ḥaḍāra",
           "Civilization"
         ],
         [
           "سلالة حاكمة",
-          "salala hakama",
+          "silāla ḥākima",
           "Dynasty"
         ],
         [
           "نضال الاستقلال",
-          "nadal alasatqalal",
+          "niḍāl al-istiqlāl",
           "Independence struggle"
         ],
         [
           "نصب تذكاري",
-          "nasb tadhakaray",
+          "nuṣb tadhkārī",
           "Monument"
         ]
       ]
@@ -2393,32 +2393,32 @@
       "p": [
         [
           "تراث",
-          "taratah",
+          "turāth",
           "Heritage"
         ],
         [
           "عرف",
-          "'raf",
+          "ʿurf",
           "Custom"
         ],
         [
           "تقليد",
-          "taqlayd",
+          "taqlīd",
           "Tradition"
         ],
         [
           "ثقافة شعبية",
-          "tahqafa sah'baya",
+          "thaqāfa shaʿbiyya",
           "Folk culture"
         ],
         [
           "طقس",
-          "taqs",
+          "ṭaqs",
           "Ritual"
         ],
         [
           "انسجام",
-          "anasjam",
+          "insijām",
           "Harmony / unison"
         ]
       ]
@@ -2428,32 +2428,32 @@
       "p": [
         [
           "قواعد",
-          "qawa'd",
+          "qawāʿid",
           "Grammar"
         ],
         [
           "جملة",
-          "jamla",
+          "jumla",
           "Sentence"
         ],
         [
           "حرف",
-          "harf",
+          "ḥarf",
           "Letter / character"
         ],
         [
           "معنى",
-          "m'na",
+          "maʿnā",
           "Meaning"
         ],
         [
           "نطق",
-          "natq",
+          "nuṭq",
           "Pronunciation"
         ],
         [
           "لغة",
-          "lagha",
+          "lugha",
           "Language"
         ]
       ]
@@ -2463,32 +2463,32 @@
       "p": [
         [
           "حمو",
-          "hamw",
+          "ḥamū",
           "Father-in-law"
         ],
         [
           "حماة",
-          "hamaa",
+          "ḥamāt",
           "Mother-in-law"
         ],
         [
           "أخ الزوج الأصغر",
-          "'akah alazwaj al'asaghar",
+          "akh az-zawj al-aṣghar",
           "Husband's younger brother"
         ],
         [
           "أخت الزوج",
-          "'akaht alazwaj",
+          "ukht az-zawj",
           "Husband's sister"
         ],
         [
           "عم",
-          "'m",
+          "ʿamm",
           "Father's elder brother / paternal uncle"
         ],
         [
           "كنة",
-          "kana",
+          "kunna",
           "Daughter-in-law"
         ]
       ]
@@ -2498,32 +2498,32 @@
       "p": [
         [
           "كبد",
-          "kabd",
+          "kabid",
           "Liver"
         ],
         [
           "كلية",
-          "kalya",
+          "kulya",
           "Kidney"
         ],
         [
           "عضلة",
-          "'dala",
+          "ʿaḍala",
           "Muscle"
         ],
         [
           "مفصل",
-          "mafsal",
+          "mafṣil",
           "Joint"
         ],
         [
           "مرض",
-          "mard",
+          "maraḍ",
           "Disease"
         ],
         [
           "علاج",
-          "'laj",
+          "ʿilāj",
           "Remedy"
         ]
       ]
@@ -2533,32 +2533,32 @@
       "p": [
         [
           "مزيج توابل",
-          "mazyaj tawabal",
+          "mazīj tawābil",
           "Spice mix"
         ],
         [
           "خضروات بالكاري",
-          "kahdarwat balakaray",
+          "khuḍrawāt bil-kārī",
           "Curry vegetables"
         ],
         [
           "مرق خفيف",
-          "marq kahfayf",
+          "maraq khafīf",
           "Watery curry"
         ],
         [
           "محمّر",
-          "muhammar",
+          "muḥammar",
           "Roasted / browned"
         ],
         [
           "مسلوق",
-          "maslawq",
+          "maslūq",
           "Boiled"
         ],
         [
           "صلصة تشاتني",
-          "salsa tashatany",
+          "ṣalṣat chātni",
           "Chutney"
         ]
       ]
@@ -2568,32 +2568,32 @@
       "p": [
         [
           "ساري",
-          "saray",
+          "sārī",
           "Sari"
         ],
         [
           "دوتي تقليدي",
-          "dawtay taqlayday",
+          "dūti taqlīdī",
           "Traditional dhoti"
         ],
         [
           "قميص داخلي",
-          "qamyas dakahlay",
+          "qamīṣ dākhilī",
           "Undershirt / vest"
         ],
         [
           "رداء علوي",
-          "rada' 'lawy",
+          "ridāʾ aʿlā",
           "Upper garment"
         ],
         [
           "وشاح",
-          "washah",
+          "wishāḥ",
           "Scarf / veil"
         ],
         [
           "لونغي",
-          "lawnaghay",
+          "lūngī",
           "Lungi"
         ]
       ]
@@ -2603,32 +2603,32 @@
       "p": [
         [
           "صناعة الفخار",
-          "sana'a alafkahar",
+          "ṣināʿat al-fukhkhār",
           "Pottery"
         ],
         [
           "نسيج يدوي",
-          "nasyaj yadway",
+          "nasīj yadawī",
           "Handloom"
         ],
         [
           "حياكة",
-          "hayaka",
+          "ḥiyāka",
           "Weaving"
         ],
         [
           "نسيج جامداني",
-          "nasyaj jamadanay",
+          "nasīj jāmdānī",
           "Jamdani weaving"
         ],
         [
           "تطريز ناكشي",
-          "tatrayz nakashay",
+          "taṭrīz naqshī",
           "Nakshi embroidery"
         ],
         [
           "موسلين",
-          "mawsalyan",
+          "mūsilīn",
           "Muslin"
         ]
       ]
@@ -2643,27 +2643,27 @@
         ],
         [
           "إعصار",
-          "'i'sar",
+          "iʿṣār",
           "Cyclone"
         ],
         [
           "ضباب",
-          "dabab",
+          "ḍabāb",
           "Fog / mist"
         ],
         [
           "تساقط الثلوج",
-          "tasaqat alathalwaj",
+          "tasāquṭ ath-thulūj",
           "Snowfall"
         ],
         [
           "زلزال",
-          "zalzal",
+          "zilzāl",
           "Earthquake"
         ],
         [
           "فيضان",
-          "faydan",
+          "fayḍān",
           "Flood"
         ]
       ]
@@ -2673,32 +2673,32 @@
       "p": [
         [
           "ابن آوى",
-          "aban 'awa",
+          "ibn āwā",
           "Jackal"
         ],
         [
           "تمساح",
-          "tamsah",
+          "timsāḥ",
           "Crocodile"
         ],
         [
           "غزال",
-          "gahzal",
+          "ghazāl",
           "Deer"
         ],
         [
           "قرد",
-          "qard",
+          "qird",
           "Monkey"
         ],
         [
           "كوبرا",
-          "kawbara",
+          "kūbrā",
           "Cobra"
         ],
         [
           "نمس",
-          "nams",
+          "nims",
           "Mongoose"
         ]
       ]
@@ -2708,32 +2708,32 @@
       "p": [
         [
           "صحراء",
-          "sahra'",
+          "ṣaḥrāʾ",
           "Desert"
         ],
         [
           "جزيرة نهرية",
-          "jazyara nahraya",
+          "jazīra nahriyya",
           "Riverine island"
         ],
         [
           "قناة",
-          "qanaa",
+          "qanāh",
           "Canal"
         ],
         [
           "أرض رطبة",
-          "'arad ratba",
+          "arḍ raṭba",
           "Wetland / lake"
         ],
         [
           "خزان",
-          "kahzan",
+          "khazzān",
           "Reservoir"
         ],
         [
           "وادٍ",
-          "wadin",
+          "wādī",
           "Valley"
         ]
       ]
@@ -2743,32 +2743,32 @@
       "p": [
         [
           "حرفي",
-          "harfay",
+          "ḥirafī",
           "Artisan"
         ],
         [
           "بنّاء",
-          "banna'",
+          "bannāʾ",
           "Mason"
         ],
         [
           "صياد",
-          "sayad",
+          "ṣayyād",
           "Fisherman"
         ],
         [
           "مزارع",
-          "mazar'",
+          "muzāriʿ",
           "Farmer"
         ],
         [
           "تاجر",
-          "tajar",
+          "tājir",
           "Merchant"
         ],
         [
           "مهندس معماري",
-          "mahnads m'maray",
+          "muhandis miʿmārī",
           "Architect"
         ]
       ]
@@ -2778,22 +2778,22 @@
       "p": [
         [
           "ربح",
-          "rabh",
+          "ribḥ",
           "Profit"
         ],
         [
           "خسارة",
-          "kahsara",
+          "khasāra",
           "Loss"
         ],
         [
           "معاملة",
-          "m'amala",
+          "muʿāmala",
           "Transaction"
         ],
         [
           "استثمار",
-          "asattahmar",
+          "istithmār",
           "Investment"
         ],
         [
@@ -2803,7 +2803,7 @@
         ],
         [
           "مدخرات",
-          "madkahrat",
+          "mudakharāt",
           "Savings"
         ]
       ]
@@ -2813,32 +2813,32 @@
       "p": [
         [
           "احترام",
-          "ahatram",
+          "iḥtirām",
           "Respect"
         ],
         [
           "عدم احترام",
-          "'dam ahatram",
+          "ʿadam iḥtirām",
           "Disrespect"
         ],
         [
           "ثقة",
-          "tahqa",
+          "thiqa",
           "Trust"
         ],
         [
           "تعاطف",
-          "t'ataf",
+          "taʿāṭuf",
           "Empathy"
         ],
         [
           "غيرة",
-          "gahyara",
+          "ghayra",
           "Jealousy"
         ],
         [
           "غرور",
-          "gahrawr",
+          "ghurūr",
           "Arrogance"
         ]
       ]
@@ -2848,32 +2848,32 @@
       "p": [
         [
           "حكم",
-          "hakm",
+          "ḥukm",
           "Judgment"
         ],
         [
           "محكمة",
-          "mahkama",
+          "maḥkama",
           "Court"
         ],
         [
           "قانون",
-          "qanawn",
+          "qānūn",
           "Law"
         ],
         [
           "شاهد",
-          "sahahad",
+          "shāhid",
           "Witness"
         ],
         [
           "سجين",
-          "sajyan",
+          "sajīn",
           "Prisoner"
         ],
         [
           "عقوبة",
-          "'qawba",
+          "ʿuqūba",
           "Punishment"
         ]
       ]
@@ -2883,32 +2883,32 @@
       "p": [
         [
           "ربيع",
-          "raby'",
+          "rabīʿ",
           "Spring"
         ],
         [
           "صيف",
-          "sayf",
+          "ṣayf",
           "Summer"
         ],
         [
           "موسم الأمطار",
-          "mawsam al'amatar",
+          "mawsim al-amṭār",
           "Monsoon"
         ],
         [
           "خريف",
-          "kahrayf",
+          "kharīf",
           "Autumn"
         ],
         [
           "ما قبل الشتاء",
-          "ma qabl alashata'",
+          "mā qabl ash-shitāʾ",
           "Pre-winter"
         ],
         [
           "شتاء",
-          "sahta'",
+          "shitāʾ",
           "Winter"
         ]
       ]
@@ -2918,32 +2918,32 @@
       "p": [
         [
           "فرح",
-          "farh",
+          "faraḥ",
           "Joy"
         ],
         [
           "كآبة",
-          "k'aba",
+          "kaʾāba",
           "Melancholy"
         ],
         [
           "قلق",
-          "qalq",
+          "qalaq",
           "Anxiety"
         ],
         [
           "رعب",
-          "r'b",
+          "ruʿb",
           "Terror / panic"
         ],
         [
           "ندم",
-          "nadm",
+          "nadam",
           "Regret"
         ],
         [
           "جرح الكرامة",
-          "jarh alakrama",
+          "jarḥ al-karāma",
           "Offended pride"
         ]
       ]
@@ -2953,32 +2953,32 @@
       "p": [
         [
           "حرية",
-          "harya",
+          "ḥurriyya",
           "Freedom"
         ],
         [
           "حقيقة",
-          "haqyaqa",
+          "ḥaqīqa",
           "Truth"
         ],
         [
           "باطل",
-          "batal",
+          "bāṭil",
           "Falsehood"
         ],
         [
           "عدالة",
-          "'dala",
+          "ʿadāla",
           "Justice"
         ],
         [
           "ظلم",
-          "zalm",
+          "ẓulm",
           "Injustice"
         ],
         [
           "واجب",
-          "wajab",
+          "wājib",
           "Duty"
         ]
       ]
@@ -2988,17 +2988,17 @@
       "p": [
         [
           "طبيعة",
-          "taby'a",
+          "ṭabīʿa",
           "Nature"
         ],
         [
           "غابة",
-          "gahaba",
+          "ghāba",
           "Forest / woodland"
         ],
         [
           "أفق",
-          "'afaq",
+          "ufuq",
           "Horizon"
         ],
         [
@@ -3008,7 +3008,7 @@
         ],
         [
           "غسق",
-          "gahsaq",
+          "ghasaq",
           "Dusk / evening"
         ],
         [
@@ -3023,32 +3023,32 @@
       "p": [
         [
           "شعر",
-          "sah'r",
+          "shiʿr",
           "Poetry"
         ],
         [
           "رواية",
-          "rawaya",
+          "riwāya",
           "Novel"
         ],
         [
           "مسرحية",
-          "masrahya",
+          "masraḥiyya",
           "Drama / play"
         ],
         [
           "مقال",
-          "maqal",
+          "maqāl",
           "Essay"
         ],
         [
           "نثر",
-          "nathar",
+          "nathr",
           "Prose"
         ],
         [
           "بيت شعر",
-          "bayt sah'r",
+          "bayt shiʿr",
           "Verse"
         ]
       ]
@@ -3058,32 +3058,32 @@
       "p": [
         [
           "حضور",
-          "hadwar",
+          "ḥuḍūr",
           "Presence"
         ],
         [
           "غياب",
-          "gahyab",
+          "ghiyāb",
           "Absence"
         ],
         [
           "موافقة",
-          "mawafaqa",
+          "muwāfaqa",
           "Consent"
         ],
         [
           "اعتراض",
-          "a'tarad",
+          "iʿtirāḍ",
           "Dissent"
         ],
         [
           "استدعاء",
-          "asatd'a'",
+          "istidʿāʾ",
           "Summons / call"
         ],
         [
           "رفض",
-          "rafd",
+          "rafḍ",
           "Rejection"
         ]
       ]
@@ -3093,32 +3093,32 @@
       "p": [
         [
           "أخبار",
-          "'akahbar",
+          "akhbār",
           "News"
         ],
         [
           "محرر",
-          "mahrar",
+          "muḥarrir",
           "Editor"
         ],
         [
           "تقرير",
-          "taqrayr",
+          "taqrīr",
           "Report"
         ],
         [
           "بيان",
-          "bayan",
+          "bayān",
           "Statement"
         ],
         [
           "تعليق",
-          "t'layq",
+          "taʿlīq",
           "Commentary"
         ],
         [
           "مقابلة",
-          "maqabala",
+          "muqābala",
           "Interview"
         ]
       ]
@@ -3128,32 +3128,32 @@
       "p": [
         [
           "بحث",
-          "bahtah",
+          "baḥth",
           "Research"
         ],
         [
           "نظرية",
-          "nazraya",
+          "naẓariyya",
           "Theory"
         ],
         [
           "دليل",
-          "dalyal",
+          "dalīl",
           "Evidence / proof"
         ],
         [
           "ملاحظة",
-          "malahaza",
+          "mulāḥaẓa",
           "Observation"
         ],
         [
           "تحليل",
-          "tahlayl",
+          "taḥlīl",
           "Analysis"
         ],
         [
           "تركيب",
-          "tarkayb",
+          "tarkīb",
           "Synthesis"
         ]
       ]
@@ -3163,22 +3163,22 @@
       "p": [
         [
           "سماء",
-          "sama'",
+          "samāʾ",
           "Sky (poetic)"
         ],
         [
           "ظلام",
-          "zalam",
+          "ẓalām",
           "Darkness"
         ],
         [
           "شعاع",
-          "sah'a'",
+          "shuʿāʿ",
           "Ray of light"
         ],
         [
           "قمر",
-          "qamr",
+          "qamar",
           "Moon (poetic)"
         ],
         [
@@ -3188,7 +3188,7 @@
         ],
         [
           "نور",
-          "nawr",
+          "nūr",
           "Light"
         ]
       ]
@@ -3198,27 +3198,27 @@
       "p": [
         [
           "لذلك",
-          "ladhalk",
+          "lidhālik",
           "Therefore"
         ],
         [
           "وبناءً على ذلك",
-          "wa bina'an 'ala dhalik",
+          "wa-bināʾan ʿalā dhālik",
           "Accordingly"
         ],
         [
           "منهجي",
-          "manhajy",
+          "manhajī",
           "Systematic"
         ],
         [
           "لا غنى عنه",
-          "la gahna 'nah",
+          "lā ghina ʿanhu",
           "Indispensable"
         ],
         [
           "مؤقتًا",
-          "mu'aqqatan",
+          "muʾaqqatan",
           "For now / temporarily"
         ],
         [
@@ -3233,32 +3233,32 @@
       "p": [
         [
           "متواصل",
-          "matwasal",
+          "mutawāṣil",
           "Uninterrupted"
         ],
         [
           "بلا حدود",
-          "bala hadwad",
+          "bilā ḥudūd",
           "Limitless / boundless"
         ],
         [
           "غير مرئي",
-          "gahyar mar'iy",
+          "ghayr marʾī",
           "Invisible"
         ],
         [
           "لا نهائي",
-          "la naha'iy",
+          "lā nihāʾī",
           "Infinite"
         ],
         [
           "أصيل",
-          "'asayl",
+          "aṣīl",
           "Natural / genuine"
         ],
         [
           "بلا عوائق",
-          "bala 'wa'iq",
+          "bilā ʿawāʾiq",
           "Unhindered"
         ]
       ]
@@ -3268,17 +3268,17 @@
       "p": [
         [
           "وجود",
-          "wajwad",
+          "wujūd",
           "Existence"
         ],
         [
           "وعي",
-          "w'y",
+          "waʿy",
           "Consciousness"
         ],
         [
           "معرفة",
-          "m'rafa",
+          "maʿrifa",
           "Knowledge"
         ],
         [
@@ -3288,12 +3288,12 @@
         ],
         [
           "تحرر",
-          "tahrar",
+          "taḥarrur",
           "Liberation"
         ],
         [
           "عبودية",
-          "'bawdaya",
+          "ʿubūdiyya",
           "Bondage"
         ]
       ]
@@ -3303,32 +3303,32 @@
       "p": [
         [
           "لحظة",
-          "lahza",
+          "laḥẓa",
           "Moment"
         ],
         [
           "غمضة عين",
-          "gahmada 'yan",
+          "ghamḍat ʿayn",
           "Blink of an eye"
         ],
         [
           "حقبة",
-          "haqba",
+          "ḥaqaba",
           "Era / epoch"
         ],
         [
           "ماضٍ",
-          "madin",
+          "māḍin",
           "Past"
         ],
         [
           "أبدية",
-          "'abadya",
+          "abadīya",
           "Eternity"
         ],
         [
           "عابر",
-          "'abar",
+          "ʿābir",
           "Momentary / fleeting"
         ]
       ]
@@ -3338,27 +3338,27 @@
       "p": [
         [
           "جمع",
-          "jam'",
+          "jamʿ",
           "Addition"
         ],
         [
           "طرح",
-          "tarh",
+          "ṭarḥ",
           "Subtraction"
         ],
         [
           "ضرب",
-          "darb",
+          "ḍarb",
           "Multiplication"
         ],
         [
           "قسمة",
-          "qasma",
+          "qisma",
           "Division"
         ],
         [
           "معادلة",
-          "m'adala",
+          "muʿādala",
           "Equation"
         ],
         [
@@ -3373,32 +3373,32 @@
       "p": [
         [
           "لحن",
-          "lahn",
+          "laḥn",
           "Melody / note"
         ],
         [
           "إيقاع",
-          "'iyaqa'",
+          "īqāʿ",
           "Rhythm / beat"
         ],
         [
           "عزف موسيقي",
-          "'zaf mawsayqay",
+          "ʿazf mūsīqī",
           "Instrumental performance"
         ],
         [
           "موسيقى",
-          "mawsayqa",
+          "mūsīqā",
           "Music"
         ],
         [
           "رقص",
-          "raqs",
+          "raqṣ",
           "Dance"
         ],
         [
           "إلقاء",
-          "'ilaqa'",
+          "ilqāʾ",
           "Recitation"
         ]
       ]
@@ -3408,32 +3408,32 @@
       "p": [
         [
           "وجه مبتسم",
-          "wajh mabtasm",
+          "wajh mubtasim",
           "Smiling face"
         ],
         [
           "دامع",
-          "dam'",
+          "dāmiʿ",
           "Tearful"
         ],
         [
           "خلاب",
-          "kahlab",
+          "khallāb",
           "Pleasant / scenic"
         ],
         [
           "متعذر الوصول",
-          "mat'dahr alawsawl",
+          "mutaʿadhdhir al-wuṣūl",
           "Inaccessible"
         ],
         [
           "متاح بسهولة",
-          "matah bashawla",
+          "mutāḥ bi-suhūla",
           "Easily available"
         ],
         [
           "نادر",
-          "nadar",
+          "nādir",
           "Rare / scarce"
         ]
       ]
@@ -3443,32 +3443,32 @@
       "p": [
         [
           "غير مصرح به",
-          "gahyar masrah bah",
+          "ghayr muṣarraḥ bihi",
           "Unauthorized"
         ],
         [
           "غير ضروري",
-          "gahyar darwary",
+          "ghayr ḍarūrī",
           "Unnecessary"
         ],
         [
           "غير أمين",
-          "gahyar 'amayn",
+          "ghayr amīn",
           "Dishonest"
         ],
         [
           "ناكر للجميل",
-          "nakar laljamyal",
+          "nākir al-jamīl",
           "Ungrateful"
         ],
         [
           "غير حقيقي",
-          "gahyar haqyaqy",
+          "ghayr ḥaqīqī",
           "Unreal"
         ],
         [
           "عنيد",
-          "'nayd",
+          "ʿanīd",
           "Unyielding"
         ]
       ]
@@ -3478,32 +3478,32 @@
       "p": [
         [
           "هزيمة",
-          "hazyama",
+          "hazīma",
           "Defeat / downfall"
         ],
         [
           "صعود",
-          "s'wad",
+          "ṣuʿūd",
           "Ascension / rise"
         ],
         [
           "انحدار",
-          "anahdar",
+          "inḥidār",
           "Fall / decline"
         ],
         [
           "إحياء",
-          "'ihaya'",
+          "iḥyāʾ",
           "Revival"
         ],
         [
           "تدهور",
-          "tadhawr",
+          "tadahwur",
           "Degeneration"
         ],
         [
           "تقدم",
-          "taqdam",
+          "taqaddum",
           "Progress / improvement"
         ]
       ]
@@ -3513,32 +3513,32 @@
       "p": [
         [
           "إفطار",
-          "'ifatar",
+          "ifṭār",
           "Breakfast"
         ],
         [
           "خبز مسطح",
-          "kahbaz mastah",
+          "khubz musattaḥ",
           "Flatbread"
         ],
         [
           "أرز منتفخ",
-          "'araz mantafkah",
+          "aruzz munfakh",
           "Puffed rice"
         ],
         [
           "زبدة",
-          "zabda",
+          "zubda",
           "Butter"
         ],
         [
           "عسل",
-          "'sal",
+          "ʿasal",
           "Honey"
         ],
         [
           "مربى",
-          "marba",
+          "murabbā",
           "Jam"
         ]
       ]
@@ -3548,32 +3548,32 @@
       "p": [
         [
           "بودينغ الأرز",
-          "bawdaynagh al'araz",
+          "buding al-aruzz",
           "Rice pudding"
         ],
         [
           "راسغولا",
-          "rasaghawla",
+          "rasghūlā",
           "Rasgulla"
         ],
         [
           "سانديش",
-          "sanadyash",
+          "sandīsh",
           "Sandesh"
         ],
         [
           "كعكة الأرز",
-          "k'ka al'araz",
+          "kaʿkat al-aruzz",
           "Rice cake"
         ],
         [
           "أرز بالحليب",
-          "'araz balahlayb",
+          "aruzz bi-l-ḥalīb",
           "Kheer"
         ],
         [
           "آيس كريم",
-          "'ayas karyam",
+          "āys krīm",
           "Ice cream"
         ]
       ]
@@ -3583,32 +3583,32 @@
       "p": [
         [
           "سمك الهيلسا",
-          "samk alahyalsa",
+          "samak al-hilsa",
           "Hilsa"
         ],
         [
           "روبيان",
-          "rawbayan",
+          "rubiyān",
           "Prawn"
         ],
         [
           "سلطعون",
-          "salt'wan",
+          "sulṭaʿūn",
           "Crab"
         ],
         [
           "محار",
-          "mahar",
+          "maḥār",
           "Oyster"
         ],
         [
           "تونة",
-          "tawna",
+          "tūnā",
           "Tuna"
         ],
         [
           "سمك مجفف",
-          "samk majfaf",
+          "samak mujafaf",
           "Dried fish"
         ]
       ]
@@ -3618,32 +3618,32 @@
       "p": [
         [
           "أن يغسل",
-          "'an yaghasl",
+          "an yaghsil",
           "To wash"
         ],
         [
           "أن ينقع",
-          "'an yanq'",
+          "an yanqaʿ",
           "To soak"
         ],
         [
           "أن يغلي",
-          "'an yaghaly",
+          "an yaghli",
           "To boil"
         ],
         [
           "أن يشوي",
-          "'an yashawy",
+          "an yashwī",
           "To roast"
         ],
         [
           "تقديم الطعام",
-          "taqdaym alat'am",
+          "taqdīm al-ṭaʿām",
           "Serving"
         ],
         [
           "أن يتذوق",
-          "'an yatdahwaq",
+          "an yatadhawwaq",
           "To taste"
         ]
       ]
@@ -3653,32 +3653,32 @@
       "p": [
         [
           "صابون",
-          "sabawn",
+          "ṣābūn",
           "Soap"
         ],
         [
           "منشفة",
-          "mansahfa",
+          "minshafa",
           "Towel"
         ],
         [
           "فرشاة",
-          "farsahaa",
+          "fursha",
           "Brush"
         ],
         [
           "أن ينظف أسنانه",
-          "'an yanzaf 'asananah",
+          "an yunadhdhif asnānahu",
           "To brush teeth"
         ],
         [
           "مغسلة",
-          "maghasla",
+          "maghsala",
           "Washbasin"
         ],
         [
           "دش",
-          "dash",
+          "dush",
           "Shower"
         ]
       ]
@@ -3688,22 +3688,22 @@
       "p": [
         [
           "ملاءة سرير",
-          "mala'a saryar",
+          "milāʾat sarīr",
           "Bedsheet"
         ],
         [
           "ناموسية",
-          "namawsaya",
+          "nāmūsiyya",
           "Mosquito net"
         ],
         [
           "علاقة ملابس",
-          "'laqa malabas",
+          "ʿallāqat malābis",
           "Clothes rack"
         ],
         [
           "مرحاض",
-          "marhad",
+          "mirḥāḍ",
           "Commode / toilet"
         ],
         [
@@ -3713,7 +3713,7 @@
         ],
         [
           "حلم",
-          "halm",
+          "ḥulm",
           "Dream"
         ]
       ]
@@ -3723,32 +3723,32 @@
       "p": [
         [
           "مطرقة",
-          "matraqa",
+          "miṭraqa",
           "Hammer"
         ],
         [
           "برغي",
-          "bargahy",
+          "burghī",
           "Screw"
         ],
         [
           "منشار",
-          "mansahar",
+          "minshār",
           "Saw"
         ],
         [
           "مسمار",
-          "masmar",
+          "mismār",
           "Nail"
         ],
         [
           "مفتاح ربط",
-          "maftah rabt",
+          "miftāḥ rabṭ",
           "Wrench"
         ],
         [
           "حبل",
-          "habl",
+          "ḥabl",
           "Rope"
         ]
       ]
@@ -3758,17 +3758,17 @@
       "p": [
         [
           "إصلاح",
-          "'isalah",
+          "iṣlāḥ",
           "Repair"
         ],
         [
           "مكسور",
-          "maksawr",
+          "maksūr",
           "Broken"
         ],
         [
           "أن يوصل",
-          "'an yawsal",
+          "an yūṣil",
           "To join"
         ],
         [
@@ -3778,12 +3778,12 @@
         ],
         [
           "نظيف",
-          "nazyaf",
+          "naẓīf",
           "Clean"
         ],
         [
           "أن يستبدل",
-          "'an yastabdal",
+          "an yastabdil",
           "Replace"
         ]
       ]
@@ -3793,32 +3793,32 @@
       "p": [
         [
           "موقف الحافلات",
-          "mawqaf alahafalat",
+          "mawqif al-ḥāfilāt",
           "Bus stop"
         ],
         [
           "وجهة",
-          "wajha",
+          "wijha",
           "Destination"
         ],
         [
           "سائق",
-          "sa'iq",
+          "sāʾiq",
           "Driver"
         ],
         [
           "راكب",
-          "rakab",
+          "rākib",
           "Passenger"
         ],
         [
           "جسر",
-          "jasr",
+          "jisr",
           "Bridge"
         ],
         [
           "انعطاف",
-          "an'taf",
+          "inʿiṭāf",
           "Turn"
         ]
       ]
@@ -3828,32 +3828,32 @@
       "p": [
         [
           "مطار",
-          "matar",
+          "maṭār",
           "Airport"
         ],
         [
           "رحلة جوية",
-          "rahla jawya",
+          "riḥla jawwiyya",
           "Flight"
         ],
         [
           "طيار",
-          "tayar",
+          "ṭayyār",
           "Pilot"
         ],
         [
           "مقعد",
-          "maq'd",
+          "maqʿad",
           "Seat"
         ],
         [
           "صعود إلى الطائرة",
-          "s'wad 'ila alata'ira",
+          "ṣuʿūd ilā al-ṭāʾira",
           "Boarding"
         ],
         [
           "حقيبة سفر",
-          "haqyaba safr",
+          "ḥaqībat safar",
           "Suitcase"
         ]
       ]
@@ -3863,32 +3863,32 @@
       "p": [
         [
           "قطار",
-          "qatar",
+          "qiṭār",
           "Train"
         ],
         [
           "محطة",
-          "mahta",
+          "maḥaṭṭa",
           "Station"
         ],
         [
           "شباك التذاكر",
-          "sahbak alatdahakar",
+          "shubbāk al-tadhākir",
           "Ticket office"
         ],
         [
           "خط",
-          "kaht",
+          "khaṭṭ",
           "Line"
         ],
         [
           "عربة قطار",
-          "'raba qatar",
+          "ʿaraba qiṭār",
           "Carriage"
         ],
         [
           "إشارة",
-          "'isahara",
+          "ishāra",
           "Signal"
         ]
       ]
@@ -3898,32 +3898,32 @@
       "p": [
         [
           "اللغة البنغالية",
-          "alalgaha alabnaghalaya",
+          "al-lugha al-banghālīya",
           "Bengali"
         ],
         [
           "الإنجليزية",
-          "al'inajlayzaya",
+          "al-injilīziyya",
           "English"
         ],
         [
           "التاريخ",
-          "alataraykah",
+          "tārīkh",
           "History"
         ],
         [
           "الجغرافيا",
-          "alajgahrafaya",
+          "jughrāfiyā",
           "Geography"
         ],
         [
           "العلوم",
-          "al'lawm",
+          "al-ʿulūm",
           "Science"
         ],
         [
           "الرياضيات",
-          "alaryadayat",
+          "ar-riyāḍiyyāt",
           "Mathematics"
         ]
       ]
@@ -3933,17 +3933,17 @@
       "p": [
         [
           "معلم",
-          "m'lam",
+          "muʿallim",
           "Teacher"
         ],
         [
           "طالب",
-          "talab",
+          "ṭālib",
           "Student"
         ],
         [
           "سبورة",
-          "sabwara",
+          "sabbūra",
           "Blackboard"
         ],
         [
@@ -3953,12 +3953,12 @@
         ],
         [
           "رف كتب",
-          "raf katb",
+          "raff kutub",
           "Bookshelf"
         ],
         [
           "امتحان",
-          "amathan",
+          "imtiḥān",
           "Exam"
         ]
       ]
@@ -3968,22 +3968,22 @@
       "p": [
         [
           "جامعة",
-          "jam'a",
+          "jāmiʿa",
           "University"
         ],
         [
           "أستاذ",
-          "'asatadah",
+          "ustādh",
           "Professor"
         ],
         [
           "شهادة جامعية",
-          "sahhada jam'ya",
+          "shahāda jāmiʿiyya",
           "Degree"
         ],
         [
           "قسم",
-          "qasm",
+          "qism",
           "Department"
         ],
         [
@@ -4003,32 +4003,32 @@
       "p": [
         [
           "وظيفة",
-          "wazyafa",
+          "waẓīfa",
           "Job"
         ],
         [
           "راتب",
-          "ratab",
+          "rātib",
           "Salary"
         ],
         [
           "استراحة",
-          "asatraha",
+          "istirāḥa",
           "Break"
         ],
         [
           "مهارة",
-          "mahara",
+          "mahāra",
           "Skill"
         ],
         [
           "مسؤولية",
-          "mas'uwalya",
+          "masʾūliyya",
           "Responsibility"
         ],
         [
           "موعد",
-          "maw'd",
+          "mawʿid",
           "Appointment"
         ]
       ]
@@ -4038,22 +4038,22 @@
       "p": [
         [
           "ربح",
-          "rabh",
+          "ribḥ",
           "Profit"
         ],
         [
           "إيرادات",
-          "'iyaradat",
+          "īrādāt",
           "Revenue"
         ],
         [
           "رائد أعمال",
-          "ra'id 'a'mal",
+          "rāʾid aʿmāl",
           "Entrepreneur"
         ],
         [
           "شركة",
-          "sahraka",
+          "sharika",
           "Company"
         ],
         [
@@ -4063,7 +4063,7 @@
         ],
         [
           "شراكة",
-          "sahraka",
+          "sharāka",
           "Partnership"
         ]
       ]
@@ -4073,32 +4073,32 @@
       "p": [
         [
           "ورقة نقدية",
-          "warqa naqdaya",
+          "waraqa naqdiyya",
           "Banknote"
         ],
         [
           "عملة معدنية",
-          "'mala m'danya",
+          "ʿumla maʿdaniyya",
           "Coin"
         ],
         [
           "قسط",
-          "qast",
+          "qisṭ",
           "Installment"
         ],
         [
           "فائدة",
-          "fa'ida",
+          "fāʾida",
           "Interest"
         ],
         [
           "ميزانية",
-          "mayzanaya",
+          "mīzāniyya",
           "Budget"
         ],
         [
           "نفقة",
-          "nafqa",
+          "nafaqa",
           "Expense"
         ]
       ]
@@ -4108,32 +4108,32 @@
       "p": [
         [
           "مركز صحي",
-          "markaz sahy",
+          "markaz ṣiḥḥī",
           "Health center"
         ],
         [
           "مريض",
-          "maryad",
+          "marīḍ",
           "Patient"
         ],
         [
           "عيادة",
-          "'yada",
+          "ʿiyāda",
           "Clinic"
         ],
         [
           "قابلة",
-          "qabala",
+          "qābila",
           "Midwife"
         ],
         [
           "عملية جراحية",
-          "'malya jarahaya",
+          "ʿamaliyya jirāḥiyya",
           "Operation"
         ],
         [
           "علاج",
-          "'laj",
+          "ʿilāj",
           "Treatment"
         ]
       ]
@@ -4143,12 +4143,12 @@
       "p": [
         [
           "جسم",
-          "jasm",
+          "jism",
           "Body"
         ],
         [
           "نبض",
-          "nabd",
+          "nabḍ",
           "Pulse"
         ],
         [
@@ -4158,7 +4158,7 @@
         ],
         [
           "حلق",
-          "halq",
+          "ḥalq",
           "Throat"
         ],
         [
@@ -4168,7 +4168,7 @@
         ],
         [
           "راحة",
-          "raha",
+          "rāḥa",
           "Rest"
         ]
       ]
@@ -4178,32 +4178,32 @@
       "p": [
         [
           "أمل",
-          "'amal",
+          "amal",
           "Hope"
         ],
         [
           "خيبة أمل",
-          "kahyaba 'amal",
+          "khaybat amal",
           "Disappointment"
         ],
         [
           "خجل",
-          "kahjal",
+          "khajal",
           "Shame"
         ],
         [
           "تعاطف",
-          "t'ataf",
+          "taʿāṭuf",
           "Empathy"
         ],
         [
           "فخر",
-          "fakhar",
+          "fakhr",
           "Pride"
         ],
         [
           "سلام",
-          "salam",
+          "salām",
           "Peace"
         ]
       ]
@@ -4213,32 +4213,32 @@
       "p": [
         [
           "صادق",
-          "sadaq",
+          "ṣādiq",
           "Honest"
         ],
         [
           "مجتهد",
-          "majtahd",
+          "mujtahid",
           "Hardworking"
         ],
         [
           "هادئ",
-          "had'i",
+          "hādiʾ",
           "Calm"
         ],
         [
           "قلق الحركة",
-          "qalq alahraka",
+          "qalaq al-ḥaraka",
           "Restless"
         ],
         [
           "رحيم",
-          "rahyam",
+          "raḥīm",
           "Compassionate"
         ],
         [
           "وفي",
-          "wafy",
+          "wafī",
           "Loyal"
         ]
       ]
@@ -4248,32 +4248,32 @@
       "p": [
         [
           "سؤال",
-          "s'ual",
+          "suʾāl",
           "Question"
         ],
         [
           "إجابة",
-          "'ijaba",
+          "ijāba",
           "Response"
         ],
         [
           "سبب",
-          "sabb",
+          "sabab",
           "Reason"
         ],
         [
           "مثال",
-          "mathal",
+          "mithāl",
           "Example"
         ],
         [
           "مشكلة",
-          "mashakla",
+          "mushkila",
           "Problem"
         ],
         [
           "حل",
-          "hal",
+          "ḥall",
           "Solution"
         ]
       ]
@@ -4283,32 +4283,32 @@
       "p": [
         [
           "سابقة",
-          "sabaqa",
+          "sābiqa",
           "Prefix"
         ],
         [
           "أداة نحوية",
-          "'adaa nahwaya",
+          "adāt naḥwiyya",
           "Particle (grammar)"
         ],
         [
           "اسم",
-          "asam",
+          "ism",
           "Noun"
         ],
         [
           "فعل",
-          "f'l",
+          "fiʿl",
           "Verb"
         ],
         [
           "صفة",
-          "safa",
+          "ṣifa",
           "Adjective"
         ],
         [
           "ضمير",
-          "damyar",
+          "ḍamīr",
           "Pronoun"
         ]
       ]
@@ -4318,22 +4318,22 @@
       "p": [
         [
           "مع",
-          "m'",
+          "maʿ",
           "With"
         ],
         [
           "لأجل",
-          "l'ajal",
+          "li-ajl",
           "For"
         ],
         [
           "من",
-          "man",
+          "min",
           "From"
         ],
         [
           "نحو",
-          "nahw",
+          "naḥw",
           "Toward"
         ],
         [
@@ -4343,7 +4343,7 @@
         ],
         [
           "تحت",
-          "taht",
+          "taḥt",
           "Below"
         ]
       ]
@@ -4353,32 +4353,32 @@
       "p": [
         [
           "دائرة",
-          "da'ira",
+          "dāʾira",
           "Circle"
         ],
         [
           "مربع",
-          "marb'",
+          "murabbaʿ",
           "Square"
         ],
         [
           "مثلث",
-          "mathaltah",
+          "muthallath",
           "Triangle"
         ],
         [
           "مستطيل",
-          "mastatyal",
+          "mustaṭīl",
           "Rectangle"
         ],
         [
           "خط",
-          "kaht",
+          "khaṭṭ",
           "Line"
         ],
         [
           "زاوية",
-          "zawaya",
+          "zāwiya",
           "Angle"
         ]
       ]
@@ -4388,32 +4388,32 @@
       "p": [
         [
           "صفر",
-          "safr",
+          "ṣifr",
           "Zero"
         ],
         [
           "عشرة",
-          "'sahra",
+          "ʿashara",
           "Ten"
         ],
         [
           "مئة",
-          "m'ia",
+          "miʾa",
           "Hundred"
         ],
         [
           "ألف",
-          "'alaf",
+          "alf",
           "Thousand"
         ],
         [
           "الأول",
-          "al'awal",
+          "al-awwal",
           "First"
         ],
         [
           "الأخير",
-          "al'akahyar",
+          "al-akhīr",
           "Last"
         ]
       ]
@@ -4423,12 +4423,12 @@
       "p": [
         [
           "أسبوع",
-          "'asabw'",
+          "usbūʿ",
           "Week"
         ],
         [
           "شهر",
-          "sahhar",
+          "shahr",
           "Month"
         ],
         [
@@ -4438,17 +4438,17 @@
         ],
         [
           "الاثنين",
-          "alatahnayn",
+          "al-ithnayn",
           "Monday"
         ],
         [
           "الجمعة",
-          "alajm'a",
+          "al-jumʿa",
           "Friday"
         ],
         [
           "الأحد",
-          "al'ahad",
+          "al-aḥad",
           "Sunday"
         ]
       ]
@@ -4458,32 +4458,32 @@
       "p": [
         [
           "حر الصيف",
-          "har alasyaf",
+          "ḥarr al-ṣayf",
           "Summer heat"
         ],
         [
           "مطر موسمي",
-          "matr mawsamy",
+          "maṭar mawsimī",
           "Monsoon rain"
         ],
         [
           "سماء الخريف",
-          "sama' alakharyaf",
+          "samāʾ al-kharīf",
           "Autumn sky"
         ],
         [
           "مهرجان الحصاد",
-          "mahrajan alahsad",
+          "mahrājān al-ḥaṣād",
           "Harvest festival"
         ],
         [
           "ضباب الشتاء",
-          "dabab alashata'",
+          "ḍabāb al-shitāʾ",
           "Winter mist"
         ],
         [
           "أزهار الربيع",
-          "'azahar alarbay'",
+          "azhār al-rabīʿ",
           "Spring blossoms"
         ]
       ]
@@ -4493,32 +4493,32 @@
       "p": [
         [
           "عاصفة",
-          "'asafa",
+          "ʿāṣifa",
           "Storm"
         ],
         [
           "رعد",
-          "r'd",
+          "raʿd",
           "Thunder"
         ],
         [
           "غشاوة",
-          "gahsahawa",
+          "ghashāwa",
           "Haze"
         ],
         [
           "ندى",
-          "nada",
+          "nadā",
           "Dew"
         ],
         [
           "ثلج",
-          "tahlaj",
+          "thalj",
           "Snow"
         ],
         [
           "رطوبة",
-          "ratwaba",
+          "ruṭūba",
           "Humidity"
         ]
       ]
@@ -4528,32 +4528,32 @@
       "p": [
         [
           "ورقة",
-          "warqa",
+          "waraqa",
           "Leaf"
         ],
         [
           "غصن",
-          "gahsan",
+          "ghuṣn",
           "Branch"
         ],
         [
           "جذر",
-          "jadhar",
+          "jithr",
           "Root"
         ],
         [
           "ساق",
-          "saq",
+          "sāq",
           "Stem"
         ],
         [
           "ثمرة",
-          "tahmara",
+          "thamara",
           "Fruit"
         ],
         [
           "برعم",
-          "bar'm",
+          "burʿum",
           "Bud"
         ]
       ]
@@ -4563,32 +4563,32 @@
       "p": [
         [
           "ذئب",
-          "dah'ib",
+          "dhiʾb",
           "Wolf"
         ],
         [
           "وحيد القرن",
-          "wahyad alaqran",
+          "waḥīd al-qarn",
           "Rhinoceros"
         ],
         [
           "ثعلب",
-          "tah'lab",
+          "thaʿlab",
           "Fox"
         ],
         [
           "دب",
-          "dab",
+          "dubb",
           "Bear"
         ],
         [
           "زرافة",
-          "zarafa",
+          "zarāfa",
           "Giraffe"
         ],
         [
           "حمار وحشي",
-          "hamar wahsahy",
+          "ḥimār waḥshī",
           "Zebra"
         ]
       ]
@@ -4598,27 +4598,27 @@
       "p": [
         [
           "طائر",
-          "ta'ir",
+          "ṭāʾir",
           "Bird"
         ],
         [
           "حمامة",
-          "hamama",
+          "ḥamāma",
           "Pigeon"
         ],
         [
           "عصفور",
-          "'safwar",
+          "ʿuṣfūr",
           "Sparrow"
         ],
         [
           "ببغاء",
-          "babgaha'",
+          "babbaghāʾ",
           "Parrot"
         ],
         [
           "طاووس",
-          "tawaws",
+          "ṭāwūs",
           "Peacock"
         ],
         [
@@ -4633,12 +4633,12 @@
       "p": [
         [
           "بعوضة",
-          "b'wada",
+          "baʿūḍa",
           "Mosquito"
         ],
         [
           "ذبابة",
-          "dahbaba",
+          "dhubāba",
           "Fly"
         ],
         [
@@ -4648,17 +4648,17 @@
         ],
         [
           "نحلة",
-          "nahla",
+          "naḥla",
           "Bee"
         ],
         [
           "فراشة",
-          "farasaha",
+          "farāsha",
           "Butterfly"
         ],
         [
           "يعسوب",
-          "y'sawb",
+          "yaʿsūb",
           "Dragonfly"
         ]
       ]
@@ -4668,32 +4668,32 @@
       "p": [
         [
           "حوت",
-          "hawt",
+          "ḥūt",
           "Whale"
         ],
         [
           "دلفين",
-          "dalfayn",
+          "dulfīn",
           "Dolphin"
         ],
         [
           "قرش",
-          "qarsah",
+          "qirsh",
           "Shark"
         ],
         [
           "أخطبوط",
-          "'akahtabwat",
+          "ukhtubūt",
           "Octopus"
         ],
         [
           "سلحفاة بحرية",
-          "salhafaa bahraya",
+          "sulḥafāh baḥriyya",
           "Sea turtle"
         ],
         [
           "مرجان",
-          "marjan",
+          "marjān",
           "Coral"
         ]
       ]
@@ -4703,32 +4703,32 @@
       "p": [
         [
           "فرشاة رسم",
-          "farsahaa rasm",
+          "furshāt rasm",
           "Paintbrush"
         ],
         [
           "لوحة قماشية",
-          "lawha qamasahya",
+          "lawḥa qimāshiyya",
           "Canvas"
         ],
         [
           "فرشاة",
-          "farsahaa",
+          "furshāh",
           "Brush"
         ],
         [
           "منحوتة",
-          "manhawta",
+          "manḥūta",
           "Sculpture"
         ],
         [
           "معرض",
-          "m'rad",
+          "maʿraḍ",
           "Exhibition"
         ],
         [
           "تصميم",
-          "tasmaym",
+          "taṣmīm",
           "Design"
         ]
       ]
@@ -4738,32 +4738,32 @@
       "p": [
         [
           "مغنٍ",
-          "mughanni",
+          "mughannin",
           "Singer"
         ],
         [
           "موسيقي",
-          "mawsayqay",
+          "mūsīqī",
           "Musician"
         ],
         [
           "آلة موسيقية",
-          "'ala mawsayqaya",
+          "āla mūsīqiyya",
           "Instrument"
         ],
         [
           "منصة",
-          "mansa",
+          "minaṣṣa",
           "Stage"
         ],
         [
           "مستمع",
-          "mastam'",
+          "mustamiʿ",
           "Listener"
         ],
         [
           "تدريب",
-          "tadrayb",
+          "tadrīb",
           "Practice"
         ]
       ]
@@ -4773,32 +4773,32 @@
       "p": [
         [
           "صفحة",
-          "safha",
+          "ṣafḥa",
           "Page"
         ],
         [
           "غلاف",
-          "gahlaf",
+          "ghilāf",
           "Cover"
         ],
         [
           "عنوان الكتاب",
-          "'nawan alaktab",
+          "ʿunwān al-kitāb",
           "Book title"
         ],
         [
           "فصل",
-          "fasl",
+          "faṣl",
           "Chapter"
         ],
         [
           "قصة",
-          "qasa",
+          "qiṣṣa",
           "Story"
         ],
         [
           "شخصية",
-          "sahkahsaya",
+          "shakhsiyya",
           "Character"
         ]
       ]
@@ -4808,32 +4808,32 @@
       "p": [
         [
           "عنوان رئيسي",
-          "'nawan r'iyasy",
+          "ʿunwān raʾīsī",
           "Headline"
         ],
         [
           "صحيفة",
-          "sahyafa",
+          "ṣaḥīfa",
           "Newspaper"
         ],
         [
           "راديو",
-          "radayw",
+          "rādyū",
           "Radio"
         ],
         [
           "بث",
-          "bath",
+          "bathth",
           "Broadcast"
         ],
         [
           "حدث",
-          "hadtah",
+          "ḥadath",
           "Event"
         ],
         [
           "مشاهد",
-          "mashahad",
+          "mushāhid",
           "Viewer"
         ]
       ]
@@ -4843,32 +4843,32 @@
       "p": [
         [
           "كاميرا",
-          "kamayra",
+          "kāmīrā",
           "Camera"
         ],
         [
           "عدسة",
-          "'dasa",
+          "ʿadasa",
           "Lens"
         ],
         [
           "ضوء",
-          "daw'",
+          "ḍawʾ",
           "Light"
         ],
         [
           "ظل",
-          "zal",
+          "ẓill",
           "Shadow"
         ],
         [
           "تركيز",
-          "tarkayz",
+          "tarkīz",
           "Focus"
         ],
         [
           "صورة فوتوغرافية",
-          "sawra fawtawgahrafaya",
+          "ṣūra fūtūghrāfiyya",
           "Photograph"
         ]
       ]
@@ -4878,32 +4878,32 @@
       "p": [
         [
           "كرة",
-          "kara",
+          "kura",
           "Ball"
         ],
         [
           "مضرب",
-          "madrab",
+          "miḍrab",
           "Bat"
         ],
         [
           "شبكة",
-          "sahbaka",
+          "shabaka",
           "Net"
         ],
         [
           "قميص رياضي",
-          "qamyas rayaday",
+          "qamīṣ riyāḍī",
           "Jersey"
         ],
         [
           "حذاء رياضي",
-          "hadha' rayaday",
+          "ḥidhāʾ riyāḍī",
           "Sports shoe"
         ],
         [
           "ملعب",
-          "mal'b",
+          "malʿab",
           "Field"
         ]
       ]
@@ -4913,32 +4913,32 @@
       "p": [
         [
           "ثلاجة",
-          "tahlaja",
+          "thallāja",
           "Refrigerator"
         ],
         [
           "مروحة",
-          "marwaha",
+          "mirwaḥa",
           "Fan"
         ],
         [
           "تلفاز",
-          "talfaz",
+          "tilfāz",
           "Television"
         ],
         [
           "غسالة",
-          "gahsala",
+          "ghassāla",
           "Washing machine"
         ],
         [
           "مكنسة كهربائية",
-          "maknasa kahraba'iya",
+          "maknasa kahrabāʾiyya",
           "Vacuum cleaner"
         ],
         [
           "مكواة",
-          "makwaa",
+          "mikwāh",
           "Iron"
         ]
       ]
@@ -4948,32 +4948,32 @@
       "p": [
         [
           "بضائع",
-          "bada'i'",
+          "biḍāʿa",
           "Goods"
         ],
         [
           "منتج",
-          "mantaj",
+          "muntaj",
           "Product"
         ],
         [
           "سعر",
-          "s'r",
+          "siʿr",
           "Price"
         ],
         [
           "سلة",
-          "sala",
+          "salla",
           "Basket"
         ],
         [
           "حقيبة",
-          "haqyaba",
+          "ḥaqība",
           "Bag"
         ],
         [
           "تسوق",
-          "taswaq",
+          "tasawwuq",
           "Shopping"
         ]
       ]
@@ -4988,27 +4988,27 @@
         ],
         [
           "بركة",
-          "barka",
+          "birka",
           "Pond"
         ],
         [
           "حقل أرز",
-          "haql 'araz",
+          "ḥaql aruzz",
           "Paddy"
         ],
         [
           "عربة ثور",
-          "'raba tahwar",
+          "ʿarabāt thawr",
           "Bullock cart"
         ],
         [
           "كوخ",
-          "kawkah",
+          "kūkh",
           "Hut"
         ],
         [
           "سوق ريفي",
-          "sawq rayfay",
+          "sūq rīfī",
           "Rural market"
         ]
       ]
@@ -5018,32 +5018,32 @@
       "p": [
         [
           "مدينة",
-          "madyana",
+          "madīna",
           "City"
         ],
         [
           "حركة المرور",
-          "harka alamrawr",
+          "ḥaraka al-murūr",
           "Traffic"
         ],
         [
           "رصيف",
-          "rasyaf",
+          "raṣīf",
           "Sidewalk"
         ],
         [
           "مبنى شاهق",
-          "mabna sahahaq",
+          "mabnā shāhiq",
           "High-rise building"
         ],
         [
           "مصباح شارع",
-          "masbah sahar'",
+          "miṣbāḥ shāriʿ",
           "Streetlight"
         ],
         [
           "ازدحام مروري",
-          "azadham marwary",
+          "izdiḥām murūrī",
           "Traffic jam"
         ]
       ]
@@ -5053,32 +5053,32 @@
       "p": [
         [
           "صديق",
-          "sadyaq",
+          "ṣadīq",
           "Friend"
         ],
         [
           "جار",
-          "jar",
+          "jārr",
           "Neighbor"
         ],
         [
           "ضيف",
-          "dayf",
+          "ḍayf",
           "Guest"
         ],
         [
           "أسرة",
-          "'asara",
+          "usra",
           "Family"
         ],
         [
           "زواج",
-          "zawaj",
+          "zawāj",
           "Marriage"
         ],
         [
           "حب",
-          "hab",
+          "ḥubb",
           "Love"
         ]
       ]
@@ -5088,32 +5088,32 @@
       "p": [
         [
           "هنا",
-          "hana",
+          "hunā",
           "Here"
         ],
         [
           "هناك",
-          "hanak",
+          "hunāk",
           "There"
         ],
         [
           "الآن",
-          "al'an",
+          "al-ān",
           "Now"
         ],
         [
           "لاحقًا",
-          "lahiqan",
+          "lāḥiqan",
           "Later"
         ],
         [
           "بسرعة",
-          "basr'a",
+          "bisurʿa",
           "Quickly"
         ],
         [
           "ببطء",
-          "babt'",
+          "bibuṭʾ",
           "Slowly"
         ]
       ]
@@ -5123,32 +5123,32 @@
       "p": [
         [
           "غابة",
-          "gahaba",
+          "ghāba",
           "Forest"
         ],
         [
           "جبل",
-          "jabl",
+          "jabal",
           "Mountain"
         ],
         [
           "شلال",
-          "sahlal",
+          "shalāl",
           "Waterfall"
         ],
         [
           "لسان رملي",
-          "lasan ramlay",
+          "lisān ramli",
           "Sandbar"
         ],
         [
           "تغدق المياه",
-          "taghadq alamyah",
+          "taghduq al-miyāh",
           "Waterlogging"
         ],
         [
           "جفاف",
-          "jafaf",
+          "jafāf",
           "Drought"
         ]
       ]
@@ -5158,32 +5158,32 @@
       "p": [
         [
           "هدية",
-          "hadya",
+          "hadiyya",
           "Gift"
         ],
         [
           "كعكة",
-          "k'ka",
+          "kaʿka",
           "Cake"
         ],
         [
           "شمعة",
-          "sahm'a",
+          "shamʿa",
           "Candle"
         ],
         [
           "دعوة",
-          "d'wa",
+          "daʿwa",
           "Invitation"
         ],
         [
           "زينة",
-          "zayna",
+          "zīna",
           "Decoration"
         ],
         [
           "مهرجان",
-          "mahrajan",
+          "mahrājān",
           "Festival"
         ]
       ]
@@ -5193,32 +5193,32 @@
       "p": [
         [
           "تطبيق",
-          "tatbayq",
+          "taṭbīq",
           "App"
         ],
         [
           "ملف",
-          "malf",
+          "milaff",
           "File"
         ],
         [
           "التقاط صورة",
-          "alatqat sawra",
+          "iltiqāṭ ṣūra",
           "Taking a photo"
         ],
         [
           "تنزيل",
-          "tanzayl",
+          "tanzīl",
           "Download"
         ],
         [
           "تحميل",
-          "tahmayl",
+          "taḥmīl",
           "Upload"
         ],
         [
           "إرسال رسالة",
-          "'irasal rasala",
+          "irsāl risāla",
           "Sending a message"
         ]
       ]
@@ -5228,7 +5228,7 @@
       "p": [
         [
           "مرحبًا",
-          "marhaban",
+          "marḥaban",
           "Hello"
         ],
         [
@@ -5238,22 +5238,22 @@
         ],
         [
           "من فضلك",
-          "man fadlak",
+          "min faḍlik",
           "Please"
         ],
         [
           "عذرًا",
-          "'udhran",
+          "ʿudhran",
           "Excuse me"
         ],
         [
           "إلى اللقاء",
-          "'ila alalqa'",
+          "ilā al-liqāʾ",
           "Goodbye"
         ],
         [
           "تهانينا",
-          "tahanayna",
+          "tahānīna",
           "Congratulations"
         ]
       ]
@@ -5263,32 +5263,32 @@
       "p": [
         [
           "دقيق",
-          "daqyaq",
+          "daqīq",
           "Flour"
         ],
         [
           "خميرة",
-          "kahmayra",
+          "khamīra",
           "Yeast"
         ],
         [
           "فرن",
-          "farn",
+          "furn",
           "Oven"
         ],
         [
           "بسكويت",
-          "baskawyat",
+          "biskwīt",
           "Biscuit"
         ],
         [
           "معجنات",
-          "m'janat",
+          "muʿajjanāt",
           "Pastry"
         ],
         [
           "مخبز",
-          "makhabz",
+          "makhbaz",
           "Bakery"
         ]
       ]
@@ -5298,12 +5298,12 @@
       "p": [
         [
           "زبادي",
-          "zabaday",
+          "zabādī",
           "Yogurt"
         ],
         [
           "بانير",
-          "banayr",
+          "bānīr",
           "Paneer"
         ],
         [
@@ -5313,17 +5313,17 @@
         ],
         [
           "جبن طازج",
-          "jabn tazaj",
+          "jubn ṭāzaj",
           "Fresh cheese"
         ],
         [
           "قشدة",
-          "qashada",
+          "qishda",
           "Cream"
         ],
         [
           "لبن مخيض",
-          "labn makhayd",
+          "laban makhīḍ",
           "Buttermilk"
         ]
       ]
@@ -5333,32 +5333,32 @@
       "p": [
         [
           "قرنفل",
-          "qarnafl",
+          "qaranful",
           "Clove"
         ],
         [
           "هيل",
-          "hayl",
+          "hāl",
           "Cardamom"
         ],
         [
           "قرفة",
-          "qarfa",
+          "qirfa",
           "Cinnamon"
         ],
         [
           "فلفل أسود",
-          "falfal 'asawd",
+          "filfil aswad",
           "Black pepper"
         ],
         [
           "جوزة الطيب",
-          "jawza alatyab",
+          "jawzat al-tīb",
           "Nutmeg"
         ],
         [
           "صولجان",
-          "sawlajan",
+          "ṣūlajān",
           "Mace"
         ]
       ]
@@ -5368,32 +5368,32 @@
       "p": [
         [
           "معجنات سينغارا",
-          "m'janat saynaghara",
+          "maʿjanāt singhārā",
           "Singara pastry"
         ],
         [
           "سمبوسة",
-          "sambawsa",
+          "sambūsa",
           "Samosa"
         ],
         [
           "فطيرة مقلية",
-          "fatyara maqlaya",
+          "faṭīra maqliyya",
           "Fritter"
         ],
         [
           "مزيج وجبات حارة",
-          "mazyaj wajbat hara",
+          "mazīj wajabāt ḥārr",
           "Spicy snack mix"
         ],
         [
           "باني بوري",
-          "banay bawray",
+          "bānī būrī",
           "Pani puri"
         ],
         [
           "فطيرة مالحة",
-          "fatyara malaha",
+          "faṭīra māliḥa",
           "Savory fritter"
         ]
       ]
@@ -5403,32 +5403,32 @@
       "p": [
         [
           "جوارب",
-          "jawarab",
+          "jawārib",
           "Socks"
         ],
         [
           "حزام",
-          "hazam",
+          "ḥizām",
           "Belt"
         ],
         [
           "وشاح",
-          "washah",
+          "wishāḥ",
           "Scarf"
         ],
         [
           "قفازات",
-          "qafazat",
+          "quffāzāt",
           "Gloves"
         ],
         [
           "زر",
-          "zar",
+          "zirr",
           "Button"
         ],
         [
           "سلسلة",
-          "salsala",
+          "silsila",
           "Chain"
         ]
       ]
@@ -5438,32 +5438,32 @@
       "p": [
         [
           "قطن",
-          "qatn",
+          "quṭn",
           "Cotton"
         ],
         [
           "حرير",
-          "haryar",
+          "ḥarīr",
           "Silk"
         ],
         [
           "صوف",
-          "sawf",
+          "ṣūf",
           "Wool"
         ],
         [
           "مخمل",
-          "makhaml",
+          "makhmal",
           "Velvet"
         ],
         [
           "كتان",
-          "katan",
+          "kattān",
           "Linen"
         ],
         [
           "قماش",
-          "qamasah",
+          "qimāsh",
           "Fabric"
         ]
       ]
@@ -5473,32 +5473,32 @@
       "p": [
         [
           "صنادل",
-          "sanadal",
+          "ṣanādil",
           "Sandals"
         ],
         [
           "أحذية طويلة",
-          "'ahadhaya tawyala",
+          "aḥdhiya ṭawīla",
           "Boots"
         ],
         [
           "نعال",
-          "n'al",
+          "niʿāl",
           "Slippers"
         ],
         [
           "رباط الحذاء",
-          "rabat alahdaha'",
+          "ribāṭ al-ḥidhāʾ",
           "Shoelace"
         ],
         [
           "نعل الحذاء",
-          "n'l alahdaha'",
+          "naʿl al-ḥidhāʾ",
           "Shoe sole"
         ],
         [
           "كعب",
-          "k'b",
+          "kaʿb",
           "Heel"
         ]
       ]
@@ -5508,32 +5508,32 @@
       "p": [
         [
           "قلادة",
-          "qalada",
+          "qilāda",
           "Necklace"
         ],
         [
           "أقراط",
-          "'aqarat",
+          "aqrāṭ",
           "Earrings"
         ],
         [
           "سوار",
-          "sawar",
+          "siwār",
           "Bangle"
         ],
         [
           "خلخال",
-          "kahlakhal",
+          "khalkhāl",
           "Anklet"
         ],
         [
           "قلادة صغيرة",
-          "qalada saghayra",
+          "qilāda ṣaghīra",
           "Locket"
         ],
         [
           "دبوس زينة",
-          "dabwas zayna",
+          "dibūs zīna",
           "Brooch"
         ]
       ]
@@ -5543,32 +5543,32 @@
       "p": [
         [
           "مشط",
-          "mashat",
+          "misht",
           "Comb"
         ],
         [
           "شامبو",
-          "sahamabw",
+          "shāmbū",
           "Shampoo"
         ],
         [
           "ظفر",
-          "zafr",
+          "ẓufr",
           "Nail"
         ],
         [
           "قصافة أظافر",
-          "qasafa 'azafar",
+          "qiṣṣāfat aẓāfir",
           "Nail clipper"
         ],
         [
           "شفرة حلاقة",
-          "sahfara halaqa",
+          "shafrat ḥilāqa",
           "Razor"
         ],
         [
           "عطر",
-          "'tar",
+          "ʿiṭr",
           "Perfume"
         ]
       ]
@@ -5578,32 +5578,32 @@
       "p": [
         [
           "غسل الملابس",
-          "gahsal alamlabas",
+          "ghasl al-malābis",
           "Washing clothes"
         ],
         [
           "منظف",
-          "manzaf",
+          "munaẓẓif",
           "Detergent"
         ],
         [
           "تجفيف",
-          "tajfayf",
+          "tajfīf",
           "Drying"
         ],
         [
           "طيّ",
-          "tayy",
+          "ṭayy",
           "Folding"
         ],
         [
           "بقعة",
-          "baq'a",
+          "buqʿa",
           "Stain"
         ],
         [
           "سلة غسيل",
-          "sala gahsayl",
+          "sallat ghasīl",
           "Laundry basket"
         ]
       ]
@@ -5613,32 +5613,32 @@
       "p": [
         [
           "مكنسة",
-          "maknasa",
+          "miknasa",
           "Broom"
         ],
         [
           "ممسحة",
-          "mamsaha",
+          "mimsaḥa",
           "Mop"
         ],
         [
           "إسفنجة",
-          "'isafnaja",
+          "isfinja",
           "Sponge"
         ],
         [
           "منفضة",
-          "manfada",
+          "minfaḍa",
           "Duster"
         ],
         [
           "سلة مهملات",
-          "sala mahmalat",
+          "sallat muhmalāt",
           "Wastebasket"
         ],
         [
           "مطهر",
-          "mathar",
+          "muṭahhir",
           "Disinfectant"
         ]
       ]
@@ -5648,7 +5648,7 @@
       "p": [
         [
           "مسح الأرض",
-          "mash al'arad",
+          "masḥ al-arḍ",
           "Mopping the floor"
         ],
         [
@@ -5658,22 +5658,22 @@
         ],
         [
           "غسل الأطباق",
-          "gahsal al'atabaq",
+          "ghasl al-aṭbāq",
           "Washing dishes"
         ],
         [
           "ترتيب السرير",
-          "tartayb alasrayr",
+          "tartīb as-sarīr",
           "Making the bed"
         ],
         [
           "طبخ",
-          "tabkah",
+          "ṭabkh",
           "Cooking"
         ],
         [
           "سقي النباتات",
-          "saqy alanbatat",
+          "saqy an-nabātāt",
           "Watering plants"
         ]
       ]
@@ -5683,32 +5683,32 @@
       "p": [
         [
           "دباسة",
-          "dabasa",
+          "dabbāsa",
           "Stapler"
         ],
         [
           "مشبك ورق",
-          "mashabk warq",
+          "mishbak waraq",
           "Paper clip"
         ],
         [
           "مجلد",
-          "majlad",
+          "mujallad",
           "Folder"
         ],
         [
           "قلم تحديد",
-          "qalm tahdayd",
+          "qalam taḥdīd",
           "Marker"
         ],
         [
           "ظرف",
-          "zarf",
+          "ẓarf",
           "Envelope"
         ],
         [
           "آلة حاسبة",
-          "'ala hasaba",
+          "āla ḥāsiba",
           "Calculator"
         ]
       ]
@@ -5718,32 +5718,32 @@
       "p": [
         [
           "لوحة مفاتيح",
-          "lawha mafatayh",
+          "lawḥat mafātīḥ",
           "Keyboard"
         ],
         [
           "فأرة",
-          "f'ara",
+          "fāʾira",
           "Mouse"
         ],
         [
           "طابعة",
-          "tab'a",
+          "ṭābiʿa",
           "Printer"
         ],
         [
           "شاشة",
-          "sahasaha",
+          "shāsha",
           "Monitor"
         ],
         [
           "قرص صلب",
-          "qars salb",
+          "qurṣ ṣulb",
           "Hard drive"
         ],
         [
           "شاحن",
-          "sahahan",
+          "shāḥin",
           "Charger"
         ]
       ]
@@ -5753,12 +5753,12 @@
       "p": [
         [
           "متصفح",
-          "matsafh",
+          "mutafassiḥ",
           "Browser"
         ],
         [
           "رابط",
-          "rabat",
+          "rābiṭ",
           "Link"
         ],
         [
@@ -5768,17 +5768,17 @@
         ],
         [
           "شبكة",
-          "sahbaka",
+          "shabaka",
           "Network"
         ],
         [
           "واي فاي",
-          "way fay",
+          "wāy fāy",
           "Wi-Fi"
         ],
         [
           "محرك بحث",
-          "mahrak bahtah",
+          "muḥarrik baḥth",
           "Search engine"
         ]
       ]
@@ -5788,32 +5788,32 @@
       "p": [
         [
           "شاشة لمس",
-          "sahasaha lams",
+          "shāshat lams",
           "Touchscreen"
         ],
         [
           "بطارية",
-          "bataraya",
+          "baṭṭāriyya",
           "Battery"
         ],
         [
           "مكالمة",
-          "makalama",
+          "mukālima",
           "Call"
         ],
         [
           "جهة اتصال",
-          "jaha atasal",
+          "jihat ittiṣāl",
           "Contact"
         ],
         [
           "نغمة رنين",
-          "naghama ranyan",
+          "naghamat ranīn",
           "Ringtone"
         ],
         [
           "شحن",
-          "sahhan",
+          "shaḥn",
           "Charge"
         ]
       ]
@@ -5823,32 +5823,32 @@
       "p": [
         [
           "صندوق الوارد",
-          "sandawq alawarad",
+          "ṣundūq al-wārid",
           "Inbox"
         ],
         [
           "مرفق",
-          "marfaq",
+          "murfaq",
           "Attachment"
         ],
         [
           "الموضوع",
-          "alamwadw'",
+          "al-mawḍūʿ",
           "Subject"
         ],
         [
           "المرسل",
-          "alamrasl",
+          "al-mursil",
           "Sender"
         ],
         [
           "المستلم",
-          "alamsatlam",
+          "al-mustalim",
           "Recipient"
         ],
         [
           "رد",
-          "rad",
+          "radd",
           "Reply"
         ]
       ]
@@ -5858,27 +5858,27 @@
       "p": [
         [
           "منشور",
-          "mansahwar",
+          "manshūr",
           "Post"
         ],
         [
           "تفاعل",
-          "tafa'l",
+          "tafāʿul",
           "Reaction"
         ],
         [
           "إعجاب",
-          "'i'jab",
+          "iʿjāb",
           "Like"
         ],
         [
           "متابع",
-          "matab'",
+          "mutābiʿ",
           "Follower"
         ],
         [
           "ملف شخصي",
-          "malf sahkahsay",
+          "milaff shakhsī",
           "Profile"
         ],
         [
@@ -5893,32 +5893,32 @@
       "p": [
         [
           "خصوصية",
-          "kahsawsaya",
+          "khuṣūṣiyya",
           "Privacy"
         ],
         [
           "تحقق",
-          "tahqaq",
+          "taḥaqquq",
           "Verification"
         ],
         [
           "احتيال",
-          "ahatyal",
+          "iḥtiyāl",
           "Fraud"
         ],
         [
           "مريب",
-          "maryab",
+          "murīb",
           "Suspicious"
         ],
         [
           "اتصال آمن",
-          "atasal 'aman",
+          "ittiṣāl āmin",
           "Secure connection"
         ],
         [
           "نسخة احتياطية",
-          "naskaha ahatyataya",
+          "nuskha iḥtiyāṭiyya",
           "Backup"
         ]
       ]
@@ -5928,32 +5928,32 @@
       "p": [
         [
           "غالق الكاميرا",
-          "gahalaq alakamayra",
+          "ghāliq al-kāmīrā",
           "Shutter"
         ],
         [
           "حامل ثلاثي",
-          "hamal tahlatahy",
+          "ḥāmil thulāthī",
           "Tripod"
         ],
         [
           "فلاش",
-          "falasah",
+          "flāsh",
           "Flash"
         ],
         [
           "غطاء العدسة",
-          "gahta' al'dasa",
+          "ghiṭāʾ al-ʿadasa",
           "Lens cap"
         ],
         [
           "صورة شخصية",
-          "sawra sahkahsaya",
+          "ṣūra shakhsiyya",
           "Portrait"
         ],
         [
           "منظر طبيعي",
-          "manzar taby'y",
+          "manẓar ṭabīʿī",
           "Landscape"
         ]
       ]
@@ -5963,32 +5963,32 @@
       "p": [
         [
           "مشهد",
-          "mashahd",
+          "mashhad",
           "Scene"
         ],
         [
           "زي",
-          "zay",
+          "ziyy",
           "Costume"
         ],
         [
           "مونتاج",
-          "mawnataj",
+          "muntāj",
           "Editing"
         ],
         [
           "ترجمة مكتوبة",
-          "tarjama maktawba",
+          "tarjama maktūba",
           "Subtitle"
         ],
         [
           "تصوير",
-          "taswayr",
+          "taṣwīr",
           "Filming"
         ],
         [
           "مؤثر صوتي",
-          "m'utahr sawtay",
+          "muʾaththir ṣawtī",
           "Sound effect"
         ]
       ]
@@ -5998,32 +5998,32 @@
       "p": [
         [
           "مسرحية",
-          "masrahya",
+          "masraḥiyya",
           "Stage play"
         ],
         [
           "مستلزمات المسرح",
-          "mastalzamat alamsarh",
+          "mustalzamāt al-masraḥ",
           "Stage props"
         ],
         [
           "مرتاد المسرح",
-          "martad alamsarh",
+          "murtād al-masraḥ",
           "Theatergoer"
         ],
         [
           "حوار",
-          "hawar",
+          "ḥiwār",
           "Dialogue"
         ],
         [
           "بروفة",
-          "barwafa",
+          "barūfa",
           "Rehearsal"
         ],
         [
           "تمثيل",
-          "tamtahyal",
+          "tamthīl",
           "Acting"
         ]
       ]
@@ -6033,32 +6033,32 @@
       "p": [
         [
           "راقص",
-          "raqas",
+          "rāqiṣ",
           "Dancer"
         ],
         [
           "إيماءة اليد",
-          "'iyama'a alayd",
+          "īmāʾat al-yad",
           "Hand gesture"
         ],
         [
           "خطوة",
-          "kahtawa",
+          "khuṭwa",
           "Step"
         ],
         [
           "دوران",
-          "dawran",
+          "dawarān",
           "Spin"
         ],
         [
           "تصميم الرقصات",
-          "tasmaym alarqasat",
+          "taṣmīm ar-raqṣāt",
           "Choreography"
         ],
         [
           "رقص جماعي",
-          "raqs jama'y",
+          "raqṣ jamāʿī",
           "Group dance"
         ]
       ]
@@ -6068,32 +6068,32 @@
       "p": [
         [
           "سيرة ذاتية",
-          "sayra dahataya",
+          "sīra dhātiyya",
           "Biography"
         ],
         [
           "سيرة شخصية",
-          "sayra sahkahsaya",
+          "sīra shakhsiyya",
           "Autobiography"
         ],
         [
           "قصة غموض",
-          "qasa gahmawd",
+          "qiṣṣat ghumūḍ",
           "Mystery story"
         ],
         [
           "خيال علمي",
-          "kahyal 'lamy",
+          "khayāl ʿilmī",
           "Science fiction"
         ],
         [
           "حكاية خرافية",
-          "hakaya kahrafaya",
+          "ḥikāya khurāfiyya",
           "Fairy tale"
         ],
         [
           "أدب الرحلات",
-          "'adab alarhalat",
+          "adab ar-riḥlāt",
           "Travelogue"
         ]
       ]
@@ -6103,32 +6103,32 @@
       "p": [
         [
           "قارئ",
-          "qar'i",
+          "qāriʾ",
           "Reader"
         ],
         [
           "إعارة",
-          "'i'ara",
+          "iʿāra",
           "Loan"
         ],
         [
           "إرجاع",
-          "'iraja'",
+          "irjāʿ",
           "Return"
         ],
         [
           "رف",
-          "raf",
+          "raff",
           "Shelf"
         ],
         [
           "جدول المحتويات",
-          "jadwal alamhatwayat",
+          "jadwal al-muḥtawayāt",
           "Table of contents"
         ],
         [
           "عضوية",
-          "'dawya",
+          "ʿuḍwiyya",
           "Membership"
         ]
       ]
@@ -6138,32 +6138,32 @@
       "p": [
         [
           "رافد",
-          "rafad",
+          "rāfid",
           "Tributary"
         ],
         [
           "ضفة النهر",
-          "dafa alanhar",
+          "ḍiffat an-nahr",
           "Riverbank"
         ],
         [
           "منبع",
-          "manb'",
+          "manbaʿ",
           "Source"
         ],
         [
           "مصب",
-          "masb",
+          "maṣabb",
           "Estuary"
         ],
         [
           "دلتا",
-          "dalta",
+          "delta",
           "Delta"
         ],
         [
           "تيار",
-          "tayar",
+          "tiyār",
           "Current"
         ]
       ]
@@ -6173,32 +6173,32 @@
       "p": [
         [
           "قمة",
-          "qama",
+          "qimma",
           "Peak"
         ],
         [
           "منحدر",
-          "manhadr",
+          "munḥadar",
           "Slope"
         ],
         [
           "خانق",
-          "kahanaq",
+          "khāniq",
           "Gorge"
         ],
         [
           "ممر جبلي",
-          "mamr jablay",
+          "mamar jabali",
           "Mountain pass"
         ],
         [
           "سفح الجبل",
-          "safh alajbal",
+          "safḥ al-jabal",
           "Foothill"
         ],
         [
           "نهر جليدي",
-          "nahr jalyady",
+          "nahr jalīdī",
           "Glacier"
         ]
       ]
@@ -6208,32 +6208,32 @@
       "p": [
         [
           "إعادة التدوير",
-          "'i'ada alatdawyar",
+          "iʿādat at-tadwīr",
           "Recycling"
         ],
         [
           "نفايات",
-          "nafayat",
+          "nifāyāt",
           "Waste"
         ],
         [
           "خالٍ من التلوث",
-          "khalin min al-talawwuth",
+          "khālin min at-talawwuth",
           "Pollution-free"
         ],
         [
           "حماية",
-          "hamaya",
+          "ḥimāya",
           "Conservation"
         ],
         [
           "إعادة التشجير",
-          "'i'ada alatsahjayr",
+          "iʿādat at-tashjīr",
           "Afforestation"
         ],
         [
           "صديق للبيئة",
-          "sadyaq lalbay'ia",
+          "ṣadīq lil-bīʾa",
           "Eco-friendly"
         ]
       ]
@@ -6243,32 +6243,32 @@
       "p": [
         [
           "كهرباء",
-          "kahraba'",
+          "kahrabāʾ",
           "Electricity"
         ],
         [
           "طاقة شمسية",
-          "taqa sahmasya",
+          "ṭāqa shamsiyya",
           "Solar energy"
         ],
         [
           "طاقة الرياح",
-          "taqa alaryah",
+          "ṭāqat ar-riyāḥ",
           "Wind power"
         ],
         [
           "وقود",
-          "waqwad",
+          "waqūd",
           "Fuel"
         ],
         [
           "فحم",
-          "fahm",
+          "faḥm",
           "Coal"
         ],
         [
           "غاز طبيعي",
-          "gahaz taby'y",
+          "ghāz ṭabīʿī",
           "Natural gas"
         ]
       ]
@@ -6278,32 +6278,32 @@
       "p": [
         [
           "خروف",
-          "kahrawf",
+          "kharūf",
           "Sheep"
         ],
         [
           "حصان",
-          "hasan",
+          "ḥiṣān",
           "Horse"
         ],
         [
           "خنزير",
-          "kahnazyar",
+          "khinzīr",
           "Pig"
         ],
         [
           "جاموس",
-          "jamaws",
+          "jāmoos",
           "Buffalo"
         ],
         [
           "أرنب",
-          "'aranb",
+          "arnab",
           "Rabbit"
         ],
         [
           "جمل",
-          "jaml",
+          "jamal",
           "Camel"
         ]
       ]
@@ -6313,32 +6313,32 @@
       "p": [
         [
           "محراث",
-          "mahratah",
+          "miḥrāth",
           "Plough"
         ],
         [
           "منجل",
-          "manjal",
+          "minjal",
           "Sickle"
         ],
         [
           "بذر البذور",
-          "badhar alabdahwar",
+          "badhr al-budhūr",
           "Sowing seeds"
         ],
         [
           "أعشاب ضارة",
-          "'a'sahab dara",
+          "aʿshāb ḍārra",
           "Weeds"
         ],
         [
           "سماد",
-          "samad",
+          "samād",
           "Fertilizer"
         ],
         [
           "درس الحبوب",
-          "dars alahbawb",
+          "dars al-ḥubūb",
           "Threshing"
         ]
       ]
@@ -6348,32 +6348,32 @@
       "p": [
         [
           "جاك فروت",
-          "jak farwat",
+          "jāk frūt",
           "Jackfruit"
         ],
         [
           "جوافة",
-          "jawafa",
+          "jawāfa",
           "Guava"
         ],
         [
           "برقوق جاوي",
-          "barqawq jaway",
+          "barqūq jāwī",
           "Java plum"
         ],
         [
           "تمر هندي",
-          "tamr handay",
+          "tamr hindī",
           "Tamarind"
         ],
         [
           "جوز الهند",
-          "jawz alahnad",
+          "jawz al-hind",
           "Coconut"
         ],
         [
           "بابايا",
-          "babaya",
+          "bābāyā",
           "Papaya"
         ]
       ]
@@ -6388,27 +6388,27 @@
         ],
         [
           "ياسمين",
-          "yasamyan",
+          "yāsamīn",
           "Jasmine"
         ],
         [
           "زنبق الماء",
-          "zanbaq alama'",
+          "zanbaq al-māʾ",
           "Water lily"
         ],
         [
           "قطيفة",
-          "qatyafa",
+          "qaṭīfa",
           "Marigold"
         ],
         [
           "عباد الشمس",
-          "'bad alashams",
+          "ʿabbād ash-shams",
           "Sunflower"
         ],
         [
           "مسك الروم",
-          "mask alarwam",
+          "misk al-ṭubūl",
           "Tuberose"
         ]
       ]
@@ -6418,32 +6418,32 @@
       "p": [
         [
           "ضفدع",
-          "dafd'",
+          "ḍifdaʿ",
           "Frog"
         ],
         [
           "سحلية",
-          "sahlaya",
+          "saḥliyya",
           "Lizard"
         ],
         [
           "حرباء",
-          "harba'",
+          "ḥirbāʾ",
           "Chameleon"
         ],
         [
           "سمندر",
-          "samnadr",
+          "samandar",
           "Salamander"
         ],
         [
           "أصلة",
-          "'asala",
+          "aṣla",
           "Python"
         ],
         [
           "ورل",
-          "warl",
+          "waral",
           "Monitor lizard"
         ]
       ]
@@ -6453,32 +6453,32 @@
       "p": [
         [
           "دجاجة",
-          "dajaja",
+          "dajāja",
           "Hen"
         ],
         [
           "كتكوت",
-          "katkawt",
+          "katkūt",
           "Chick"
         ],
         [
           "ديك رومي",
-          "dayk rawmay",
+          "dīk rūmī",
           "Turkey"
         ],
         [
           "سمان",
-          "saman",
+          "samān",
           "Quail"
         ],
         [
           "بجعة",
-          "baj'a",
+          "bajʿa",
           "Swan"
         ],
         [
           "بومة",
-          "bawma",
+          "būma",
           "Owl"
         ]
       ]
@@ -6493,27 +6493,27 @@
         ],
         [
           "شاطئ البحر",
-          "sahat'i alabhar",
+          "shāṭiʾ al-baḥr",
           "Seashore"
         ],
         [
           "كثيب رملي",
-          "kathayb ramlay",
+          "kathīb ramli",
           "Sand dune"
         ],
         [
           "مد وجزر",
-          "mad wajzar",
+          "madd wa jazr",
           "Tide"
         ],
         [
           "مالح",
-          "malah",
+          "māliḥ",
           "Salty"
         ],
         [
           "بحري",
-          "bahray",
+          "baḥrī",
           "Marine"
         ]
       ]
@@ -6523,32 +6523,32 @@
       "p": [
         [
           "معدة",
-          "m'da",
+          "miʿda",
           "Stomach"
         ],
         [
           "أمعاء",
-          "'am'a'",
+          "amʿāʾ",
           "Intestine"
         ],
         [
           "كبد",
-          "kabd",
+          "kabid",
           "Liver"
         ],
         [
           "صفراء",
-          "safra'",
+          "ṣafrāʾ",
           "Bile"
         ],
         [
           "هضم",
-          "hadm",
+          "haḍm",
           "Digestion"
         ],
         [
           "جوع",
-          "jaw'",
+          "jūʿ",
           "Hunger"
         ]
       ]
@@ -6558,32 +6558,32 @@
       "p": [
         [
           "صداع",
-          "sada'",
+          "ṣudāʿ",
           "Headache"
         ],
         [
           "قيء",
-          "qay'",
+          "qayʾ",
           "Vomiting"
         ],
         [
           "دوار",
-          "dawar",
+          "duwār",
           "Dizziness"
         ],
         [
           "حساسية",
-          "hasasaya",
+          "ḥasāsiyya",
           "Allergy"
         ],
         [
           "تورم",
-          "tawram",
+          "tawarrum",
           "Swelling"
         ],
         [
           "ضعف",
-          "d'f",
+          "ḍaʿf",
           "Weakness"
         ]
       ]
@@ -6593,7 +6593,7 @@
       "p": [
         [
           "حبّة دواء",
-          "habbat dawa'",
+          "ḥabbat dawāʾ",
           "Pill"
         ],
         [
@@ -6603,22 +6603,22 @@
         ],
         [
           "شراب",
-          "sahrab",
+          "sharāb",
           "Syrup"
         ],
         [
           "جرعة",
-          "jar'a",
+          "jurʿa",
           "Dose"
         ],
         [
           "وصفة طبية",
-          "wasfa tabya",
+          "waṣfa ṭibbiyya",
           "Prescription"
         ],
         [
           "أثر جانبي",
-          "'atahr janaby",
+          "athar jānibī",
           "Side effect"
         ]
       ]
@@ -6628,32 +6628,32 @@
       "p": [
         [
           "سن",
-          "san",
+          "sinn",
           "Tooth"
         ],
         [
           "لثة",
-          "latha",
+          "litha",
           "Gum"
         ],
         [
           "طبيب أسنان",
-          "tabyab 'asanan",
+          "ṭabīb asnān",
           "Dentist"
         ],
         [
           "معجون أسنان",
-          "m'jawn 'asanan",
+          "maʿjūn asnān",
           "Toothpaste"
         ],
         [
           "خيط تنظيف الأسنان",
-          "kahyat tanzayf al'asanan",
+          "khayṭ tanẓīf al-asnān",
           "Dental floss"
         ],
         [
           "ألم الأسنان",
-          "'alam al'asanan",
+          "alam al-asnān",
           "Toothache"
         ]
       ]
@@ -6663,32 +6663,32 @@
       "p": [
         [
           "قسم الطوارئ",
-          "qasm alatwar'i",
+          "qism aṭ-ṭawāriʾ",
           "Emergency department"
         ],
         [
           "جناح الولادة",
-          "janah alawlada",
+          "janāḥ al-wilāda",
           "Maternity ward"
         ],
         [
           "جراحة",
-          "jaraha",
+          "jirāḥa",
           "Surgery"
         ],
         [
           "تشخيص",
-          "tashakhays",
+          "tashkhīṣ",
           "Diagnosis"
         ],
         [
           "أشعة سينية",
-          "'asah'a saynaya",
+          "ashʿa siniyya",
           "X-ray"
         ],
         [
           "سيارة إسعاف",
-          "sayara 'is'af",
+          "sayyārat isʿāf",
           "Ambulance"
         ]
       ]
@@ -6698,32 +6698,32 @@
       "p": [
         [
           "إسعافات أولية",
-          "'is'afat 'awalya",
+          "isʿāfāt awwaliyya",
           "First aid"
         ],
         [
           "ضمادة",
-          "damada",
+          "ḍimāda",
           "Bandage"
         ],
         [
           "نقالة",
-          "naqala",
+          "naqqāla",
           "Stretcher"
         ],
         [
           "مكافحة الحرائق",
-          "makafaha alahra'iq",
+          "mukāfaḥat al-ḥarāʾiq",
           "Firefighting"
         ],
         [
           "منقذ",
-          "manqadh",
+          "munqidh",
           "Rescuer"
         ],
         [
           "إدارة الإطفاء",
-          "'idara al'itafa'",
+          "idārat al-iṭfāʾ",
           "Fire service"
         ]
       ]
@@ -6733,32 +6733,32 @@
       "p": [
         [
           "عدّاء",
-          "'adda'",
+          "ʿaddāʾ",
           "Runner"
         ],
         [
           "سباق",
-          "sabaq",
+          "sibāq",
           "Race"
         ],
         [
           "مسافة",
-          "masafa",
+          "masāfa",
           "Distance"
         ],
         [
           "حاجز",
-          "hajaz",
+          "ḥājiz",
           "Hurdle"
         ],
         [
           "ميدالية",
-          "maydalaya",
+          "mīdāliyya",
           "Medal"
         ],
         [
           "رقم قياسي",
-          "raqm qayasay",
+          "raqm qiyāsī",
           "Record"
         ]
       ]
@@ -6768,32 +6768,32 @@
       "p": [
         [
           "ويكيت",
-          "waykayt",
+          "wicket",
           "Wicket"
         ],
         [
           "ضارب",
-          "darab",
+          "ḍārib",
           "Batter"
         ],
         [
           "رامٍ",
-          "ramin",
+          "rāmī",
           "Bowler"
         ],
         [
           "حكم",
-          "hakm",
+          "ḥakam",
           "Umpire"
         ],
         [
           "ركضة",
-          "rakda",
+          "rakḍa",
           "Run"
         ],
         [
           "شوط",
-          "sahwat",
+          "shawṭ",
           "Over"
         ]
       ]
@@ -6803,32 +6803,32 @@
       "p": [
         [
           "حارس مرمى",
-          "haras marma",
+          "ḥāris marmā",
           "Goalkeeper"
         ],
         [
           "مرمى",
-          "marma",
+          "marmā",
           "Goalpost"
         ],
         [
           "ركلة جزاء",
-          "rakla jaza'",
+          "raklat jazāʾ",
           "Penalty"
         ],
         [
           "تمريرة",
-          "tamrayra",
+          "tamrīra",
           "Pass"
         ],
         [
           "حكم",
-          "hakm",
+          "ḥakam",
           "Referee"
         ],
         [
           "شوط",
-          "sahwat",
+          "shawṭ",
           "Half"
         ]
       ]
@@ -6838,12 +6838,12 @@
       "p": [
         [
           "شطرنج",
-          "sahtarnaj",
+          "shaṭranj",
           "Chess"
         ],
         [
           "قطعة لعب",
-          "qat'a l'b",
+          "qiṭʿat laʿib",
           "Game piece"
         ],
         [
@@ -6853,17 +6853,17 @@
         ],
         [
           "لوح",
-          "lawh",
+          "lawḥ",
           "Board"
         ],
         [
           "حركة",
-          "harka",
+          "ḥaraka",
           "Move"
         ],
         [
           "فائز",
-          "fa'iz",
+          "fāʾiz",
           "Winner"
         ]
       ]
@@ -6873,32 +6873,32 @@
       "p": [
         [
           "عجلة",
-          "'jala",
+          "ʿajala",
           "Wheel"
         ],
         [
           "محرك",
-          "mahrak",
+          "muḥarrik",
           "Engine"
         ],
         [
           "فرامل",
-          "faramal",
+          "farāmil",
           "Brake"
         ],
         [
           "عجلة قيادة",
-          "'jala qayada",
+          "ʿajalat qiyāda",
           "Steering wheel"
         ],
         [
           "زجاج أمامي",
-          "zajaj 'amamay",
+          "zujāj amāmī",
           "Windshield"
         ],
         [
           "مصباح أمامي",
-          "masbah 'amamay",
+          "miṣbāḥ amāmī",
           "Headlight"
         ]
       ]
@@ -6908,32 +6908,32 @@
       "p": [
         [
           "ريكشا",
-          "raykasha",
+          "rikshā",
           "Rickshaw"
         ],
         [
           "عربة آلية",
-          "'raba 'alaya",
+          "ʿarabā āliyya",
           "Auto-rickshaw"
         ],
         [
           "مترو",
-          "matraw",
+          "mitrū",
           "Metro rail"
         ],
         [
           "أجرة",
-          "'ajara",
+          "ujra",
           "Fare"
         ],
         [
           "مأوى الركاب",
-          "m'awa alarkab",
+          "maʾwā rukāb",
           "Passenger shelter"
         ],
         [
           "مسار",
-          "masar",
+          "masār",
           "Route"
         ]
       ]
@@ -6943,32 +6943,32 @@
       "p": [
         [
           "ممنوع الدخول",
-          "mamnaw' aladkahwal",
+          "mamnūʿ ad-dukhūl",
           "No entry"
         ],
         [
           "اتجاه واحد",
-          "atajah wahad",
+          "ittijāh wāḥid",
           "One way"
         ],
         [
           "حد السرعة",
-          "had alasr'a",
+          "ḥadd as-surʿa",
           "Speed limit"
         ],
         [
           "إشارة تحذير",
-          "'isahara tahdahyar",
+          "ishārat taḥdhīr",
           "Warning sign"
         ],
         [
           "معبر",
-          "m'bar",
+          "maʿbar",
           "Crossing"
         ],
         [
           "إشارة مرور",
-          "'isahara marwar",
+          "ishārat murūr",
           "Traffic light"
         ]
       ]
@@ -6978,32 +6978,32 @@
       "p": [
         [
           "تسجيل الوصول",
-          "tasjayl alawsawl",
+          "tasjīl al-wuṣūl",
           "Check-in"
         ],
         [
           "مراقبة الجوازات",
-          "maraqaba alajwazat",
+          "murāqabat al-jawāzāt",
           "Passport control"
         ],
         [
           "مغادرة",
-          "maghadara",
+          "mughādara",
           "Departure"
         ],
         [
           "وصول",
-          "waswal",
+          "wuṣūl",
           "Arrival"
         ],
         [
           "استلام الأمتعة",
-          "asatlam al'amat'a",
+          "istillām al-amtiʿa",
           "Baggage claim"
         ],
         [
           "تفتيش أمني",
-          "taftaysah 'amany",
+          "taftīsh amnī",
           "Security check"
         ]
       ]

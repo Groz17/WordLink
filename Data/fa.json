@@ -13,7 +13,7 @@
       "p": [
         [
           "کتاب",
-          "katab",
+          "ketāb",
           "Book"
         ],
         [
@@ -23,22 +23,22 @@
         ],
         [
           "صندلی",
-          "sanadali",
+          "sandali",
           "Chair"
         ],
         [
           "آینه",
-          "ainah",
+          "āyene",
           "Mirror"
         ],
         [
           "چتر",
-          "cahatar",
+          "chatr",
           "Umbrella"
         ],
         [
           "سطل",
-          "satal",
+          "satl",
           "Bucket"
         ]
       ]
@@ -48,32 +48,32 @@
       "p": [
         [
           "برنج",
-          "baranaj",
+          "berenj",
           "Rice"
         ],
         [
           "ماهی",
-          "mahi",
+          "māhi",
           "Fish"
         ],
         [
           "نان",
-          "nan",
+          "nān",
           "Bread"
         ],
         [
           "تخم‌مرغ",
-          "takaham maragah",
+          "tokhm-e morgh",
           "Egg"
         ],
         [
           "شیر",
-          "sahir",
+          "shir",
           "Milk"
         ],
         [
           "شکر",
-          "sahakar",
+          "shekar",
           "Sugar"
         ]
       ]
@@ -83,17 +83,17 @@
       "p": [
         [
           "انبه",
-          "anabah",
+          "anbeh",
           "Mango"
         ],
         [
           "پرتقال",
-          "paratagahal",
+          "porteghāl",
           "Orange"
         ],
         [
           "موز",
-          "mavaz",
+          "moz",
           "Banana"
         ],
         [
@@ -103,12 +103,12 @@
         ],
         [
           "لیمو",
-          "limav",
+          "limu",
           "Lemon"
         ],
         [
           "انگور",
-          "anagavar",
+          "angur",
           "Grape"
         ]
       ]
@@ -118,32 +118,32 @@
       "p": [
         [
           "قاشق",
-          "gahasahagah",
+          "ghāshogh",
           "Spoon"
         ],
         [
           "چاقو",
-          "cahagahav",
+          "chāghu",
           "Knife"
         ],
         [
           "بشقاب",
-          "basahagahab",
+          "boshghāb",
           "Plate"
         ],
         [
           "لیوان",
-          "livan",
+          "livān",
           "Glass"
         ],
         [
           "قابلمه",
-          "gahabalamah",
+          "ghāblemeh",
           "Pot"
         ],
         [
           "اجاق",
-          "ajagah",
+          "ojāq",
           "Stove"
         ]
       ]
@@ -153,32 +153,32 @@
       "p": [
         [
           "پیراهن",
-          "pirahan",
+          "pirāhan",
           "Shirt"
         ],
         [
           "شلوار",
-          "sahalavar",
+          "shalvār",
           "Pants"
         ],
         [
           "کفش",
-          "kafasah",
+          "kafsh",
           "Shoe"
         ],
         [
           "کلاه",
-          "kalah",
+          "kolāh",
           "Cap"
         ],
         [
           "کاپشن",
-          "kapasahan",
+          "kāpshan",
           "Jacket"
         ],
         [
           "دامن",
-          "daman",
+          "dāman",
           "Skirt"
         ]
       ]
@@ -193,27 +193,27 @@
         ],
         [
           "پنجره",
-          "panajarah",
+          "panjere",
           "Window"
         ],
         [
           "تخت",
-          "takahat",
+          "takht",
           "Bed"
         ],
         [
           "بالش",
-          "balasah",
+          "bālesh",
           "Pillow"
         ],
         [
           "پتو",
-          "patav",
+          "patu",
           "Blanket"
         ],
         [
           "دیوار",
-          "divar",
+          "divār",
           "Wall"
         ]
       ]
@@ -223,12 +223,12 @@
       "p": [
         [
           "خودکار",
-          "kahavadakar",
+          "khodkār",
           "Pen"
         ],
         [
           "کاغذ",
-          "kagahaz",
+          "kāghaz",
           "Paper"
         ],
         [
@@ -238,17 +238,17 @@
         ],
         [
           "مداد",
-          "madad",
+          "medād",
           "Pencil"
         ],
         [
           "پاک‌کن",
-          "pak kan",
+          "pāk-kon",
           "Eraser"
         ],
         [
           "خط‌کش",
-          "kahat kasah",
+          "khat-kesh",
           "Ruler"
         ]
       ]
@@ -258,32 +258,32 @@
       "p": [
         [
           "تلفن",
-          "talafan",
+          "telefon",
           "Phone"
         ],
         [
           "کلید",
-          "kalid",
+          "kelid",
           "Key"
         ],
         [
           "ساعت",
-          "sat",
+          "sāʿat",
           "Watch"
         ],
         [
           "کیف پول",
-          "kif paval",
+          "kif-e pool",
           "Purse"
         ],
         [
           "عینک",
-          "inak",
+          "eynak",
           "Glasses"
         ],
         [
           "انگشتر",
-          "anagasahatar",
+          "angoshtar",
           "Ring"
         ]
       ]
@@ -293,12 +293,12 @@
       "p": [
         [
           "بزرگ",
-          "bazarag",
+          "bozorg",
           "Big"
         ],
         [
           "کوچک",
-          "kavacahak",
+          "kuchak",
           "Small"
         ],
         [
@@ -308,12 +308,12 @@
         ],
         [
           "قدیمی",
-          "gahadimi",
+          "ghadimi",
           "Old"
         ],
         [
           "خوب",
-          "kahavab",
+          "khub",
           "Good"
         ],
         [
@@ -328,32 +328,32 @@
       "p": [
         [
           "بازار",
-          "bazar",
+          "bāzār",
           "Market"
         ],
         [
           "مغازه",
-          "magahazah",
+          "maghāze",
           "Shop"
         ],
         [
           "جاده",
-          "jadah",
+          "jāde",
           "Road"
         ],
         [
           "پل",
-          "pal",
+          "pol",
           "Bridge"
         ],
         [
           "پارک",
-          "parak",
+          "pārk",
           "Park"
         ],
         [
           "بیمارستان",
-          "bimarasatan",
+          "bimārestān",
           "Hospital"
         ]
       ]
@@ -363,32 +363,32 @@
       "p": [
         [
           "گوشت",
-          "gavasahat",
+          "gusht",
           "Meat"
         ],
         [
           "مرغ",
-          "maragah",
+          "morgh",
           "Chicken"
         ],
         [
           "عدس",
-          "das",
+          "adas",
           "Lentils"
         ],
         [
           "سبزیجات",
-          "sabazijat",
+          "sabzijāt",
           "Vegetables"
         ],
         [
           "شیرینی",
-          "sahirini",
+          "shirini",
           "Sweets"
         ],
         [
           "رشته",
-          "rasahatah",
+          "reshteh",
           "Noodles"
         ]
       ]
@@ -398,32 +398,32 @@
       "p": [
         [
           "چای",
-          "cahai",
+          "chāy",
           "Tea"
         ],
         [
           "قهوه",
-          "gahahavah",
+          "ghahve",
           "Coffee"
         ],
         [
           "آب‌میوه",
-          "ab mivah",
+          "āb-mive",
           "Juice"
         ],
         [
           "آب",
-          "ab",
+          "āb",
           "Water"
         ],
         [
           "دوغ",
-          "davagah",
+          "doogh",
           "Lassi"
         ],
         [
           "نوشابه",
-          "navasahabah",
+          "noshābeh",
           "Cold drink"
         ]
       ]
@@ -433,22 +433,22 @@
       "p": [
         [
           "خوردن",
-          "kahavaradan",
+          "khordan",
           "To eat"
         ],
         [
           "نوشیدن",
-          "navasahidan",
+          "nushidan",
           "To drink"
         ],
         [
           "خوابیدن",
-          "kahavabidan",
+          "khābidan",
           "To sleep"
         ],
         [
           "راه رفتن",
-          "rah rafatan",
+          "rāh raftan",
           "To walk"
         ],
         [
@@ -458,7 +458,7 @@
         ],
         [
           "نشستن",
-          "nasahasatan",
+          "neshastan",
           "To sit"
         ]
       ]
@@ -468,32 +468,32 @@
       "p": [
         [
           "امروز",
-          "amaravaz",
+          "emruz",
           "Today"
         ],
         [
           "فردا",
-          "farada",
+          "fardā",
           "Tomorrow"
         ],
         [
           "دیروز",
-          "diravaz",
+          "diruz",
           "Yesterday"
         ],
         [
           "صبح",
-          "sabah",
+          "sobh",
           "Morning"
         ],
         [
           "ظهر",
-          "zahar",
+          "zohr",
           "Noon"
         ],
         [
           "شب",
-          "sahab",
+          "shab",
           "Night"
         ]
       ]
@@ -503,32 +503,32 @@
       "p": [
         [
           "باران",
-          "baran",
+          "bārān",
           "Rain"
         ],
         [
           "آفتاب",
-          "afatab",
+          "āftāb",
           "Sunshine"
         ],
         [
           "ابر",
-          "abar",
+          "abr",
           "Cloud"
         ],
         [
           "باد",
-          "bad",
+          "bād",
           "Wind"
         ],
         [
           "گرم",
-          "garam",
+          "garm",
           "Hot"
         ],
         [
           "سرد",
-          "sarad",
+          "sard",
           "Cold"
         ]
       ]
@@ -538,32 +538,32 @@
       "p": [
         [
           "ماشین",
-          "masahin",
+          "māshin",
           "Car"
         ],
         [
           "اتوبوس",
-          "atavabavas",
+          "otobus",
           "Bus"
         ],
         [
           "قطار",
-          "gahatar",
+          "qatār",
           "Train"
         ],
         [
           "هواپیما",
-          "havapima",
+          "havāpeymā",
           "Airplane"
         ],
         [
           "قایق",
-          "gahaigah",
+          "ghāyeq",
           "Boat"
         ],
         [
           "دوچرخه",
-          "davacaharakahah",
+          "docharkhe",
           "Cycle"
         ]
       ]
@@ -578,27 +578,27 @@
         ],
         [
           "گربه",
-          "garabah",
+          "gorbe",
           "Cat"
         ],
         [
           "گاو",
-          "gav",
+          "gāv",
           "Cow"
         ],
         [
           "بز",
-          "baz",
+          "boz",
           "Goat"
         ],
         [
           "خروس",
-          "kaharavas",
+          "khorus",
           "Rooster"
         ],
         [
           "اردک",
-          "aradak",
+          "ordak",
           "Duck"
         ]
       ]
@@ -608,32 +608,32 @@
       "p": [
         [
           "قرمز",
-          "gaharamaz",
+          "ghermez",
           "Red"
         ],
         [
           "آبی",
-          "abi",
+          "ābi",
           "Blue"
         ],
         [
           "سبز",
-          "sabaz",
+          "sabz",
           "Green"
         ],
         [
           "زرد",
-          "zarad",
+          "zard",
           "Yellow"
         ],
         [
           "سفید",
-          "safid",
+          "sefid",
           "White"
         ],
         [
           "سیاه",
-          "siah",
+          "siyāh",
           "Black"
         ]
       ]
@@ -648,7 +648,7 @@
         ],
         [
           "چشم",
-          "cahasaham",
+          "cheshm",
           "Eye"
         ],
         [
@@ -658,17 +658,17 @@
         ],
         [
           "گوش",
-          "gavasah",
+          "gush",
           "Ear"
         ],
         [
           "دهان",
-          "dahan",
+          "dahān",
           "Mouth"
         ],
         [
           "دست",
-          "dasat",
+          "dast",
           "Hand"
         ]
       ]
@@ -678,32 +678,32 @@
       "p": [
         [
           "پدر",
-          "padar",
+          "pedar",
           "Father"
         ],
         [
           "مادر",
-          "madar",
+          "mādar",
           "Mother"
         ],
         [
           "برادر",
-          "baradar",
+          "barādar",
           "Brother"
         ],
         [
           "خواهر",
-          "kahavahar",
+          "khāhar",
           "Sister"
         ],
         [
           "پسر",
-          "pasar",
+          "pesar",
           "Son"
         ],
         [
           "دختر",
-          "dakahatar",
+          "dokhtar",
           "Daughter"
         ]
       ]
@@ -713,12 +713,12 @@
       "p": [
         [
           "سیب‌زمینی",
-          "sib zamini",
+          "sib-zamini",
           "Potato"
         ],
         [
           "پیاز",
-          "piaz",
+          "piyāz",
           "Onion"
         ],
         [
@@ -728,17 +728,17 @@
         ],
         [
           "کدو سبز",
-          "kadav sabaz",
+          "kadu sabz",
           "Bottle gourd"
         ],
         [
           "موز سبز",
-          "mavaz sabaz",
+          "moz-e sabz",
           "Raw banana"
         ],
         [
           "تربچه",
-          "tarabacahah",
+          "torobche",
           "Radish"
         ]
       ]
@@ -748,27 +748,27 @@
       "p": [
         [
           "زردچوبه",
-          "zaradacahavabah",
+          "zardchube",
           "Turmeric powder"
         ],
         [
           "فلفل قرمز",
-          "falafal gaharamaz",
+          "felfel-e ghermez",
           "Chili"
         ],
         [
           "زیره",
-          "zirah",
+          "zire",
           "Cumin"
         ],
         [
           "گشنیز",
-          "gasahaniz",
+          "geshniz",
           "Coriander"
         ],
         [
           "روغن",
-          "ravagahan",
+          "roghan",
           "Oil"
         ],
         [
@@ -783,32 +783,32 @@
       "p": [
         [
           "سرخ‌شده",
-          "sarakah sahadah",
+          "sorkh-shode",
           "Fried"
         ],
         [
           "پخته",
-          "pakahatah",
+          "pokhte",
           "Cooked"
         ],
         [
           "سوخته",
-          "savakahatah",
+          "sukhte",
           "Burnt"
         ],
         [
           "خام",
-          "kaham",
+          "khām",
           "Raw"
         ],
         [
           "تازه",
-          "tazah",
+          "tāze",
           "Fresh"
         ],
         [
           "رقیق",
-          "ragahigah",
+          "raqiq",
           "Thin / watery"
         ]
       ]
@@ -818,32 +818,32 @@
       "p": [
         [
           "کمد لباس",
-          "kamad labas",
+          "komod-e lebās",
           "Wardrobe"
         ],
         [
           "چراغ رومیزی",
-          "caharagah ravamizi",
+          "cherāgh-e ru-mizi",
           "Table lamp"
         ],
         [
           "مبل",
-          "mabal",
+          "mobl",
           "Sofa"
         ],
         [
           "فرش",
-          "farasah",
+          "farsh",
           "Carpet"
         ],
         [
           "پرده",
-          "paradah",
+          "parde",
           "Curtain"
         ],
         [
           "لوستر",
-          "lavasatar",
+          "lustre",
           "Chandelier"
         ]
       ]
@@ -853,32 +853,32 @@
       "p": [
         [
           "آشپزخانه",
-          "asahapazakahanah",
+          "āshpazkhāne",
           "Kitchen"
         ],
         [
           "حمام",
-          "hamam",
+          "hammām",
           "Bathroom"
         ],
         [
           "اتاق نشیمن",
-          "atagah nasahiman",
+          "otāq-e neshiman",
           "Drawing room"
         ],
         [
           "ایوان",
-          "aivan",
+          "eyvān",
           "Veranda"
         ],
         [
           "بام",
-          "bam",
+          "bām-e khāne",
           "Rooftop"
         ],
         [
           "گاراژ",
-          "garazah",
+          "garāj",
           "Garage"
         ]
       ]
@@ -888,32 +888,32 @@
       "p": [
         [
           "گل",
-          "gal",
+          "gol",
           "Flower"
         ],
         [
           "درخت",
-          "darakahat",
+          "derakht",
           "Tree"
         ],
         [
           "چمن",
-          "cahaman",
+          "chaman",
           "Grass"
         ],
         [
           "تاک",
-          "tak",
+          "tāk",
           "Vine"
         ],
         [
           "دانه",
-          "danah",
+          "dāne",
           "Seed"
         ],
         [
           "خاک",
-          "kahak",
+          "khāk",
           "Soil"
         ]
       ]
@@ -923,32 +923,32 @@
       "p": [
         [
           "یک عدد",
-          "ik dad",
+          "yek adad",
           "One item"
         ],
         [
           "دو عدد",
-          "dav dad",
+          "do adad",
           "Two items"
         ],
         [
           "چند",
-          "cahanad",
+          "chand",
           "Several"
         ],
         [
           "بسیار",
-          "basiar",
+          "besyār",
           "Many"
         ],
         [
           "اندک",
-          "anadak",
+          "andak",
           "Few"
         ],
         [
           "همه",
-          "hamah",
+          "hame",
           "All"
         ]
       ]
@@ -958,32 +958,32 @@
       "p": [
         [
           "شمال",
-          "sahamal",
+          "shomāl",
           "North"
         ],
         [
           "جنوب",
-          "janavab",
+          "jonub",
           "South"
         ],
         [
           "شرق",
-          "saharagah",
+          "sharq",
           "East"
         ],
         [
           "غرب",
-          "gaharab",
+          "gharb",
           "West"
         ],
         [
           "بالا",
-          "bala",
+          "bālā",
           "Up"
         ],
         [
           "پایین",
-          "paiin",
+          "pāyin",
           "Down"
         ]
       ]
@@ -998,27 +998,27 @@
         ],
         [
           "ببر",
-          "babar",
+          "babr",
           "Tiger"
         ],
         [
           "شیر",
-          "sahir",
+          "shir",
           "Lion"
         ],
         [
           "کلاغ",
-          "kalagah",
+          "kalāgh",
           "Crow"
         ],
         [
           "مار",
-          "mar",
+          "mār",
           "Snake"
         ],
         [
           "لاک‌پشت",
-          "lak pasahat",
+          "lak-posht",
           "Turtle"
         ]
       ]
@@ -1028,32 +1028,32 @@
       "p": [
         [
           "رودخانه",
-          "ravadakahanah",
+          "rudkhāne",
           "River"
         ],
         [
           "دریا",
-          "daria",
+          "daryā",
           "Sea"
         ],
         [
           "آسمان",
-          "asaman",
+          "āsmān",
           "Sky"
         ],
         [
           "خورشید",
-          "kahavarasahid",
+          "khorshid",
           "Sun"
         ],
         [
           "ماه",
-          "mah",
+          "māh",
           "Moon"
         ],
         [
           "ستاره",
-          "satarah",
+          "setāre",
           "Star"
         ]
       ]
@@ -1063,32 +1063,32 @@
       "p": [
         [
           "پدربزرگ",
-          "padarabazarag",
+          "pedarbozorg",
           "Grandfather"
         ],
         [
           "مادربزرگ",
-          "madarabazarag",
+          "mādarbozorg",
           "Grandmother"
         ],
         [
           "نوه پسر",
-          "navah pasar",
+          "nave-ye pesar",
           "Grandson"
         ],
         [
           "نوه دختر",
-          "navah dakahatar",
+          "nave-ye dokhtar",
           "Granddaughter"
         ],
         [
           "پسر",
-          "pasar",
+          "pesar",
           "Son"
         ],
         [
           "فرزند",
-          "farazanad",
+          "farzand",
           "Child / offspring"
         ]
       ]
@@ -1098,7 +1098,7 @@
       "p": [
         [
           "پشت",
-          "pasahat",
+          "posht",
           "Back"
         ],
         [
@@ -1108,22 +1108,22 @@
         ],
         [
           "شانه",
-          "sahanah",
+          "shāne",
           "Shoulder"
         ],
         [
           "زانو",
-          "zanav",
+          "zānu",
           "Knee"
         ],
         [
           "پا",
-          "pa",
+          "pā",
           "Leg"
         ],
         [
           "انگشت",
-          "anagasahat",
+          "angosht",
           "Finger"
         ]
       ]
@@ -1133,12 +1133,12 @@
       "p": [
         [
           "دارو",
-          "darav",
+          "dāru",
           "Medicine"
         ],
         [
           "درد",
-          "darad",
+          "dard",
           "Pain"
         ],
         [
@@ -1148,17 +1148,17 @@
         ],
         [
           "سرفه",
-          "sarafah",
+          "sorfe",
           "Cough"
         ],
         [
           "سرماخوردگی",
-          "saramakahavaradagi",
+          "sarmakhordegi",
           "Cold"
         ],
         [
           "دل‌درد",
-          "dal darad",
+          "del-dard",
           "Upset stomach"
         ]
       ]
@@ -1168,32 +1168,32 @@
       "p": [
         [
           "خوشحال",
-          "kahavasahahal",
+          "khoshhāl",
           "Happy"
         ],
         [
           "غمگین",
-          "gahamagin",
+          "ghamgin",
           "Sad"
         ],
         [
           "ترس",
-          "taras",
+          "tars",
           "Fear"
         ],
         [
           "خشم",
-          "kahasaham",
+          "khashm",
           "Anger"
         ],
         [
           "متعجب",
-          "matajab",
+          "moteʿajeb",
           "Surprised"
         ],
         [
           "کلافه",
-          "kalafah",
+          "kafte",
           "Annoyed"
         ]
       ]
@@ -1203,12 +1203,12 @@
       "p": [
         [
           "باهوش",
-          "bahavasah",
+          "bāhush",
           "Intelligent"
         ],
         [
           "مهربان",
-          "maharaban",
+          "mehrabān",
           "Kind-hearted"
         ],
         [
@@ -1218,17 +1218,17 @@
         ],
         [
           "شجاع",
-          "sahaja",
+          "shojāʿ",
           "Brave"
         ],
         [
           "تنبل",
-          "tanabal",
+          "tanbal",
           "Lazy"
         ],
         [
           "فروتن",
-          "faravatan",
+          "forutan",
           "Humble"
         ]
       ]
@@ -1238,12 +1238,12 @@
       "p": [
         [
           "حرف زدن",
-          "haraf zadan",
+          "harf zadan",
           "To talk"
         ],
         [
           "گوش دادن",
-          "gavasah dadan",
+          "gush dādan",
           "To listen"
         ],
         [
@@ -1253,17 +1253,17 @@
         ],
         [
           "فهمیدن",
-          "fahamidan",
+          "fahmidan",
           "To understand"
         ],
         [
           "فراموش کردن",
-          "faramavasah karadan",
+          "farāmush kardan",
           "To forget"
         ],
         [
           "به یاد آوردن",
-          "bah iad avaradan",
+          "be yād āvardan",
           "To remember"
         ]
       ]
@@ -1273,32 +1273,32 @@
       "p": [
         [
           "درس خواندن",
-          "daras kahavanadan",
+          "dars khāndan",
           "To study"
         ],
         [
           "نوشتن",
-          "navasahatan",
+          "neveshtan",
           "To write"
         ],
         [
           "کلاس",
-          "kalas",
+          "kelās",
           "Class"
         ],
         [
           "تعطیلات",
-          "tatilat",
+          "taʿṭilāt",
           "Holiday"
         ],
         [
           "مشق",
-          "masahagah",
+          "mashq",
           "Homework"
         ],
         [
           "درس",
-          "daras",
+          "dars",
           "Lesson"
         ]
       ]
@@ -1308,32 +1308,32 @@
       "p": [
         [
           "اداره",
-          "adarah",
+          "edāreh",
           "Office"
         ],
         [
           "جلسه",
-          "jalasah",
+          "jalase",
           "Meeting"
         ],
         [
           "پروژه",
-          "paravazahah",
+          "projeh",
           "Project"
         ],
         [
           "مهلت نهایی",
-          "mahalat nahaii",
+          "mohlat-e nahāyi",
           "Deadline"
         ],
         [
           "رئیس",
-          "rayis",
+          "raʾis",
           "Boss"
         ],
         [
           "همکار",
-          "hamakar",
+          "hamkār",
           "Colleague"
         ]
       ]
@@ -1343,32 +1343,32 @@
       "p": [
         [
           "رایانه",
-          "raianah",
+          "rāyāne",
           "Computer"
         ],
         [
           "اینترنت",
-          "ainataranat",
+          "internet",
           "Internet"
         ],
         [
           "تارنما",
-          "taranama",
+          "tārnamā",
           "Website"
         ],
         [
           "ایمیل",
-          "aimil",
+          "email",
           "Email"
         ],
         [
           "گذرواژه",
-          "gazaravazahah",
+          "gozār-vāzhe",
           "Password"
         ],
         [
           "صفحه",
-          "safahah",
+          "safheh",
           "Screen"
         ]
       ]
@@ -1378,32 +1378,32 @@
       "p": [
         [
           "نامه",
-          "namah",
+          "nāmeh",
           "Letter"
         ],
         [
           "خبر",
-          "kahabar",
+          "khabar",
           "News"
         ],
         [
           "پیام",
-          "piam",
+          "payām",
           "Message"
         ],
         [
           "تماس تلفنی",
-          "tamas talafani",
+          "tamās-e telefonī",
           "Phone call"
         ],
         [
           "تماس تصویری",
-          "tamas tasaviri",
+          "tamās-e tasvirī",
           "Video call"
         ],
         [
           "اطلاعیه",
-          "atalaih",
+          "ettelāʿiyeh",
           "Notice"
         ]
       ]
@@ -1413,12 +1413,12 @@
       "p": [
         [
           "پزشک",
-          "pazasahak",
+          "pezeshk",
           "Doctor"
         ],
         [
           "مهندس",
-          "mahanadas",
+          "mohandes",
           "Engineer"
         ],
         [
@@ -1428,17 +1428,17 @@
         ],
         [
           "پرستار",
-          "parasatar",
+          "parastār",
           "Nurse"
         ],
         [
           "هنرمند",
-          "hanaramanad",
+          "honarmand",
           "Artist"
         ],
         [
           "نویسنده",
-          "navisanadah",
+          "nevisande",
           "Writer"
         ]
       ]
@@ -1448,22 +1448,22 @@
       "p": [
         [
           "دولت",
-          "davalat",
+          "dowlat",
           "Government"
         ],
         [
           "انتخابات",
-          "anatakahabat",
+          "entekhābāt",
           "Election"
         ],
         [
           "رأی",
-          "rai",
+          "raʾy",
           "Vote"
         ],
         [
           "رئیس‌جمهور",
-          "rayis jamahavar",
+          "raʾis-jomhur",
           "President"
         ],
         [
@@ -1473,7 +1473,7 @@
         ],
         [
           "مجلس",
-          "majalas",
+          "majles",
           "Parliament"
         ]
       ]
@@ -1483,32 +1483,32 @@
       "p": [
         [
           "دزدی",
-          "dazadi",
+          "dozdi",
           "Theft"
         ],
         [
           "تصادف",
-          "tasadaf",
+          "tasādof",
           "Accident"
         ],
         [
           "وضعیت اضطراری",
-          "vazit azatarari",
+          "vazʿiyat-e eṭterāri",
           "Emergency"
         ],
         [
           "ایمنی",
-          "aimani",
+          "imeni",
           "Safety"
         ],
         [
           "نجات",
-          "najat",
+          "nejāt",
           "Rescue"
         ],
         [
           "هوشیاری",
-          "havasahiari",
+          "hoshyāri",
           "Alertness"
         ]
       ]
@@ -1518,32 +1518,32 @@
       "p": [
         [
           "کسب‌وکار",
-          "kasab vakar",
+          "kasb-o-kār",
           "Business"
         ],
         [
           "مغازه‌دار",
-          "magahazah dar",
+          "maghāze-dār",
           "Shopkeeper"
         ],
         [
           "خریدار",
-          "kaharidar",
+          "kharidār",
           "Buyer"
         ],
         [
           "فروشنده",
-          "faravasahanadah",
+          "forushande",
           "Seller"
         ],
         [
           "قیمت",
-          "gahimat",
+          "gheymat",
           "Price"
         ],
         [
           "توافق",
-          "tavafagah",
+          "tavāfoq",
           "Agreement"
         ]
       ]
@@ -1553,32 +1553,32 @@
       "p": [
         [
           "پول",
-          "paval",
+          "pul",
           "Money"
         ],
         [
           "بانک",
-          "banak",
+          "bānk",
           "Bank"
         ],
         [
           "حساب",
-          "hasab",
+          "hesāb",
           "Account"
         ],
         [
           "برداشت",
-          "baradasahat",
+          "bardāsht",
           "Withdrawal"
         ],
         [
           "سپرده",
-          "saparadah",
+          "seporde",
           "Deposit"
         ],
         [
           "حسابداری",
-          "hasabadari",
+          "hesābdāri",
           "Accounting"
         ]
       ]
@@ -1588,32 +1588,32 @@
       "p": [
         [
           "جزیره",
-          "jazirah",
+          "jazireh",
           "Island"
         ],
         [
           "آبشار",
-          "abasahar",
+          "ābshār",
           "Waterfall"
         ],
         [
           "دریاچه",
-          "dariacahah",
+          "daryāche",
           "Lake"
         ],
         [
           "فلات",
-          "falat",
+          "falāt",
           "Plateau"
         ],
         [
           "ساحل",
-          "sahal",
+          "sāhel",
           "Coast"
         ],
         [
           "تنگه",
-          "tanagah",
+          "tangeh",
           "Strait"
         ]
       ]
@@ -1623,32 +1623,32 @@
       "p": [
         [
           "هند",
-          "hanad",
+          "hend",
           "India"
         ],
         [
           "بنگلادش",
-          "banagaladasah",
+          "bangladesh",
           "Bangladesh"
         ],
         [
           "دهلی",
-          "dahali",
+          "dehli",
           "Dhaka"
         ],
         [
           "کلکته",
-          "kalakatah",
+          "kolkate",
           "Kolkata"
         ],
         [
           "لندن",
-          "lanadan",
+          "london",
           "London"
         ],
         [
           "نیویورک",
-          "nivivarak",
+          "new york",
           "New York"
         ]
       ]
@@ -1658,22 +1658,22 @@
       "p": [
         [
           "معبد",
-          "mabad",
+          "maʿbad",
           "Temple"
         ],
         [
           "مسجد",
-          "masajad",
+          "masjed",
           "Mosque"
         ],
         [
           "کلیسا",
-          "kalisa",
+          "kelisā",
           "Church"
         ],
         [
           "نماز",
-          "namaz",
+          "namāz",
           "Prayer"
         ],
         [
@@ -1683,7 +1683,7 @@
         ],
         [
           "عبادت",
-          "badat",
+          "ebādat",
           "Worship"
         ]
       ]
@@ -1693,32 +1693,32 @@
       "p": [
         [
           "مراسم مذهبی",
-          "marasam mazahabi",
+          "marāsem-e mazhabi",
           "Worship ceremony"
         ],
         [
           "عید",
-          "id",
+          "eid",
           "Eid"
         ],
         [
           "کریسمس",
-          "karisamas",
+          "kerestmas",
           "Christmas"
         ],
         [
           "سال نو",
-          "sal nav",
+          "sāl-e now",
           "New Year"
         ],
         [
           "آتش‌بازی",
-          "atasah bazi",
+          "ātashbāzi",
           "Fireworks"
         ],
         [
           "مراسم",
-          "marasam",
+          "marāsem",
           "Ceremony"
         ]
       ]
@@ -1728,32 +1728,32 @@
       "p": [
         [
           "تصویر",
-          "tasavir",
+          "tasvir",
           "Picture"
         ],
         [
           "نقاشی کردن",
-          "nagahasahi karadan",
+          "naghāshi kardan",
           "To draw"
         ],
         [
           "ترانه",
-          "taranah",
+          "tarāneh",
           "Song"
         ],
         [
           "نواختن ساز",
-          "navakahatan saz",
+          "navākhtan-e sāz",
           "To play instrument"
         ],
         [
           "رقصیدن",
-          "ragahasidan",
+          "raghsidan",
           "To dance"
         ],
         [
           "خلق کردن",
-          "kahalagah karadan",
+          "khalq kardan",
           "To create"
         ]
       ]
@@ -1763,32 +1763,32 @@
       "p": [
         [
           "چسبناک",
-          "cahasabanak",
+          "chesbnāk",
           "Sticky"
         ],
         [
           "ترش",
-          "tarasah",
+          "torsh",
           "Sour"
         ],
         [
           "شور",
-          "sahavar",
+          "shur",
           "Salty"
         ],
         [
           "تند",
-          "tanad",
+          "tond",
           "Spicy"
         ],
         [
           "نرم",
-          "naram",
+          "narm",
           "Soft"
         ],
         [
           "سخت",
-          "sakahat",
+          "sakht",
           "Hard"
         ]
       ]
@@ -1798,32 +1798,32 @@
       "p": [
         [
           "آجر",
-          "ajar",
+          "ājor",
           "Brick"
         ],
         [
           "سیمان",
-          "siman",
+          "simān",
           "Cement"
         ],
         [
           "شن",
-          "sahan",
+          "shen",
           "Sand"
         ],
         [
           "آهن",
-          "ahan",
+          "āhan",
           "Iron"
         ],
         [
           "چوب",
-          "cahavab",
+          "chub",
           "Wood"
         ],
         [
           "رنگ",
-          "ranag",
+          "rang",
           "Paint"
         ]
       ]
@@ -1833,32 +1833,32 @@
       "p": [
         [
           "بو",
-          "bav",
+          "bu",
           "Smell"
         ],
         [
           "مزه",
-          "mazah",
+          "maze",
           "Taste"
         ],
         [
           "لمس",
-          "lamas",
+          "lams",
           "Touch"
         ],
         [
           "صدا",
-          "sada",
+          "sedā",
           "Sound"
         ],
         [
           "بینایی",
-          "binaii",
+          "bināyi",
           "Sight"
         ],
         [
           "شنوایی",
-          "sahanavaii",
+          "shenavāyi",
           "Hearing"
         ]
       ]
@@ -1868,27 +1868,27 @@
       "p": [
         [
           "بلیت",
-          "balit",
+          "belit",
           "Ticket"
         ],
         [
           "گذرنامه",
-          "gazaranamah",
+          "gozārname",
           "Passport"
         ],
         [
           "روادید",
-          "ravadid",
+          "ravādid",
           "Visa"
         ],
         [
           "هتل",
-          "hatal",
+          "hotel",
           "Hotel"
         ],
         [
           "بار و بنه",
-          "bar v banah",
+          "bār-o-beneh",
           "Luggage"
         ],
         [
@@ -1903,17 +1903,17 @@
       "p": [
         [
           "بازی",
-          "bazi",
+          "bāzi",
           "Game"
         ],
         [
           "کریکت",
-          "karikat",
+          "keriket",
           "Cricket"
         ],
         [
           "فوتبال",
-          "favatabal",
+          "futbāl",
           "Football"
         ],
         [
@@ -1923,12 +1923,12 @@
         ],
         [
           "رقابت",
-          "ragahabat",
+          "raqābat",
           "Competition"
         ],
         [
           "قهرمان",
-          "gahaharaman",
+          "qahremān",
           "Champion"
         ]
       ]
@@ -1938,32 +1938,32 @@
       "p": [
         [
           "تبلا",
-          "tabala",
+          "tabl",
           "Tabla"
         ],
         [
           "هارمونیه",
-          "haramavanih",
+          "hārmuniye",
           "Harmonium"
         ],
         [
           "فلوت",
-          "falavat",
+          "folut",
           "Flute"
         ],
         [
           "سیتار",
-          "sitar",
+          "sitār",
           "Sitar"
         ],
         [
           "طبل",
-          "tabal",
+          "tabl",
           "Drum"
         ],
         [
           "ویولن",
-          "vivalan",
+          "violin",
           "Violin"
         ]
       ]
@@ -1973,12 +1973,12 @@
       "p": [
         [
           "کشت",
-          "kasahat",
+          "kesht",
           "Cultivation"
         ],
         [
           "محصول",
-          "mahasaval",
+          "maḥṣul",
           "Crop"
         ],
         [
@@ -1988,17 +1988,17 @@
         ],
         [
           "آبیاری",
-          "abiari",
+          "ābyāri",
           "Irrigation"
         ],
         [
           "کشاورزی",
-          "kasahavarazi",
+          "keshāvarzi",
           "Agriculture"
         ],
         [
           "برداشت محصول",
-          "baradasahat mahasaval",
+          "bardāsht-e maḥṣul",
           "Harvest"
         ]
       ]
@@ -2008,32 +2008,32 @@
       "p": [
         [
           "طول",
-          "taval",
+          "tul",
           "Length"
         ],
         [
           "عرض",
-          "raz",
+          "arz",
           "Width"
         ],
         [
           "ارتفاع",
-          "aratafa",
+          "ertefāʿ",
           "Height"
         ],
         [
           "وزن",
-          "vazan",
+          "vazn",
           "Weight"
         ],
         [
           "حجم",
-          "hajam",
+          "ḥajm",
           "Volume"
         ],
         [
           "دما",
-          "dama",
+          "damā",
           "Temperature"
         ]
       ]
@@ -2043,32 +2043,32 @@
       "p": [
         [
           "مخلوط کردن",
-          "makahalavat karadan",
+          "makhlut kardan",
           "To mix"
         ],
         [
           "بریدن",
-          "baridan",
+          "boridan",
           "To cut"
         ],
         [
           "له کردن",
-          "lah karadan",
+          "leh kardan",
           "To mash"
         ],
         [
           "صاف کردن",
-          "saf karadan",
+          "sāf kardan",
           "To strain"
         ],
         [
           "جا افتادن",
-          "ja afatadan",
+          "jā oftādan",
           "To set"
         ],
         [
           "گرم کردن",
-          "garam karadan",
+          "garm kardan",
           "To heat"
         ]
       ]
@@ -2078,32 +2078,32 @@
       "p": [
         [
           "فقر",
-          "fagahar",
+          "faqr",
           "Poverty"
         ],
         [
           "بیکاری",
-          "bikari",
+          "bikāri",
           "Unemployment"
         ],
         [
           "آموزش",
-          "amavazasah",
+          "āmuzesh",
           "Education"
         ],
         [
           "سلامت",
-          "salamat",
+          "salāmat",
           "Health"
         ],
         [
           "محیط زیست",
-          "mahit zisat",
+          "moḥit-e zist",
           "Environment"
         ],
         [
           "آلودگی",
-          "alavadagi",
+          "āludegi",
           "Pollution"
         ]
       ]
@@ -2113,7 +2113,7 @@
       "p": [
         [
           "ورزش",
-          "varazasah",
+          "varzesh",
           "Exercise"
         ],
         [
@@ -2123,22 +2123,22 @@
         ],
         [
           "شنا",
-          "sahana",
+          "shenā",
           "Swimming"
         ],
         [
           "باشگاه ورزشی",
-          "basahagah varazasahi",
+          "bāshgāh-e varzeshi",
           "Gym"
         ],
         [
           "یوگا",
-          "ivaga",
+          "yugā",
           "Yoga"
         ],
         [
           "پرورش اندام",
-          "paravarasah anadam",
+          "parvaresh-e andām",
           "Bodybuilding"
         ]
       ]
@@ -2148,32 +2148,32 @@
       "p": [
         [
           "کشتی",
-          "kasahati",
+          "keshti",
           "Ship"
         ],
         [
           "ملوان",
-          "malavan",
+          "malavān",
           "Sailor"
         ],
         [
           "بندر",
-          "banadar",
+          "bandar",
           "Port"
         ],
         [
           "لنگر",
-          "lanagar",
+          "langar",
           "Anchor"
         ],
         [
           "جزر و مد",
-          "jazar v mad",
+          "jazr-o-mad",
           "Tide"
         ],
         [
           "فانوس دریایی",
-          "fanavas dariaii",
+          "fanus-e daryāyi",
           "Lighthouse"
         ]
       ]
@@ -2183,32 +2183,32 @@
       "p": [
         [
           "سینما",
-          "sinama",
+          "sinema",
           "Cinema"
         ],
         [
           "فیلم",
-          "filam",
+          "film",
           "Film"
         ],
         [
           "بازیگر مرد",
-          "bazigar marad",
+          "bāzigar-e mard",
           "Actor"
         ],
         [
           "بازیگر زن",
-          "bazigar zan",
+          "bāzigar-e zan",
           "Actress"
         ],
         [
           "کارگردان",
-          "karagaradan",
+          "kārgardān",
           "Director"
         ],
         [
           "فیلم‌نامه",
-          "filam namah",
+          "film-nāmeh",
           "Screenplay"
         ]
       ]
@@ -2218,32 +2218,32 @@
       "p": [
         [
           "آزمایشگاه",
-          "azamaisahagah",
+          "āzmāyeshgāh",
           "Laboratory"
         ],
         [
           "اتم",
-          "atam",
+          "atom",
           "Atom"
         ],
         [
           "مولکول",
-          "mavalakaval",
+          "molekul",
           "Molecule"
         ],
         [
           "انرژی",
-          "anarazahi",
+          "enerzhi",
           "Energy"
         ],
         [
           "تابش",
-          "tabasah",
+          "tābesh",
           "Radiation"
         ],
         [
           "آزمایش",
-          "azamaisah",
+          "āzmāyesh",
           "Experiment"
         ]
       ]
@@ -2253,32 +2253,32 @@
       "p": [
         [
           "دموکراسی",
-          "damavakarasi",
+          "demokrāsi",
           "Democracy"
         ],
         [
           "دیکتاتوری",
-          "dikatatavari",
+          "diktātori",
           "Dictatorship"
         ],
         [
           "انقلاب",
-          "anagahalab",
+          "enqelāb",
           "Revolution"
         ],
         [
           "اصلاح",
-          "asalah",
+          "eslāh",
           "Reform"
         ],
         [
           "مقاومت",
-          "magahavamat",
+          "moqāvemat",
           "Resistance"
         ],
         [
           "جنبش",
-          "janabasah",
+          "jonbesh",
           "Movement"
         ]
       ]
@@ -2288,32 +2288,32 @@
       "p": [
         [
           "تولید",
-          "tavalid",
+          "tolid",
           "Production"
         ],
         [
           "مصرف",
-          "masaraf",
+          "masraf",
           "Consumption"
         ],
         [
           "بازاریابی",
-          "bazariabi",
+          "bāzāryābi",
           "Marketing"
         ],
         [
           "صادرات",
-          "sadarat",
+          "sāderāt",
           "Export"
         ],
         [
           "واردات",
-          "varadat",
+          "vāredāt",
           "Import"
         ],
         [
           "تورم",
-          "tavaram",
+          "tavarrom",
           "Inflation"
         ]
       ]
@@ -2323,32 +2323,32 @@
       "p": [
         [
           "اقلیم",
-          "agahalim",
+          "eqlim",
           "Climate"
         ],
         [
           "جنگل‌زدایی",
-          "janagal zadaii",
+          "jangal-zodāyi",
           "Deforestation"
         ],
         [
           "تنوع زیستی",
-          "tanav zisati",
+          "tanavvoʿ-e zisti",
           "Biodiversity"
         ],
         [
           "بوم‌سازگان",
-          "bavam sazagan",
+          "bum-sāzegān",
           "Ecosystem"
         ],
         [
           "پایدار",
-          "paidar",
+          "pāydār",
           "Sustainable"
         ],
         [
           "جنگل‌کاری",
-          "janagal kari",
+          "jangal-kāri",
           "Afforestation"
         ]
       ]
@@ -2358,32 +2358,32 @@
       "p": [
         [
           "باستانی",
-          "basatani",
+          "bāstāni",
           "Ancient"
         ],
         [
           "باستان‌شناسی",
-          "basatan sahanasi",
+          "bāstānshenāsi",
           "Archaeology"
         ],
         [
           "تمدن",
-          "tamadan",
+          "tamaddon",
           "Civilization"
         ],
         [
           "سلسله",
-          "salasalah",
+          "selsele",
           "Dynasty"
         ],
         [
           "مبارزه استقلال",
-          "mabarazah asatagahalal",
+          "mobāreze-ye esteqlāl",
           "Independence struggle"
         ],
         [
           "یادمان",
-          "iadaman",
+          "yādmān",
           "Monument"
         ]
       ]
@@ -2393,32 +2393,32 @@
       "p": [
         [
           "میراث",
-          "miras",
+          "mirās",
           "Heritage"
         ],
         [
           "رسم",
-          "rasam",
+          "rasm",
           "Custom"
         ],
         [
           "سنت",
-          "sanat",
+          "sonnat",
           "Tradition"
         ],
         [
           "فرهنگ عامه",
-          "farahanag amah",
+          "farhang-e āmme",
           "Folk culture"
         ],
         [
           "آیین",
-          "aiin",
+          "āyin",
           "Ritual"
         ],
         [
           "هماهنگی",
-          "hamahanagi",
+          "hamāhangi",
           "Harmony / unison"
         ]
       ]
@@ -2428,32 +2428,32 @@
       "p": [
         [
           "دستور زبان",
-          "dasatavar zaban",
+          "dastur-e zabān",
           "Grammar"
         ],
         [
           "جمله",
-          "jamalah",
+          "jomle",
           "Sentence"
         ],
         [
           "حرف",
-          "haraf",
+          "harf",
           "Letter / character"
         ],
         [
           "معنی",
-          "mani",
+          "maʿni",
           "Meaning"
         ],
         [
           "تلفظ",
-          "talafaz",
+          "talaffoz",
           "Pronunciation"
         ],
         [
           "زبان",
-          "zaban",
+          "zabān",
           "Language"
         ]
       ]
@@ -2463,32 +2463,32 @@
       "p": [
         [
           "پدرشوهر",
-          "padarasahavahar",
+          "pedar-shohar",
           "Father-in-law"
         ],
         [
           "مادرشوهر",
-          "madarasahavahar",
+          "mādar-shohar",
           "Mother-in-law"
         ],
         [
           "برادرشوهر کوچک‌تر",
-          "baradarasahavahar kavacahak tar",
+          "barādar-shohar-e kuchaktar",
           "Husband's younger brother"
         ],
         [
           "خواهرشوهر",
-          "kahavaharasahavahar",
+          "khāhar-shohar",
           "Husband's sister"
         ],
         [
           "عمو",
-          "mav",
+          "amu",
           "Father's elder brother / paternal uncle"
         ],
         [
           "عروس",
-          "ravas",
+          "arus",
           "Daughter-in-law"
         ]
       ]
@@ -2498,32 +2498,32 @@
       "p": [
         [
           "کبد",
-          "kabad",
+          "kabed",
           "Liver"
         ],
         [
           "کلیه",
-          "kalih",
+          "kolye",
           "Kidney"
         ],
         [
           "ماهیچه",
-          "mahicahah",
+          "māhiche",
           "Muscle"
         ],
         [
           "مفصل",
-          "mafasal",
+          "mafṣel",
           "Joint"
         ],
         [
           "بیماری",
-          "bimari",
+          "bimāri",
           "Disease"
         ],
         [
           "درمان",
-          "daraman",
+          "darmān",
           "Remedy"
         ]
       ]
@@ -2533,32 +2533,32 @@
       "p": [
         [
           "ادویه مخلوط",
-          "adavih makahalavat",
+          "advieh-e makhlut",
           "Spice mix"
         ],
         [
           "خورش سبزیجات",
-          "kahavarasah sabazijat",
+          "khuresh-e sabzijāt",
           "Curry vegetables"
         ],
         [
           "خورش آبکی",
-          "kahavarasah abaki",
+          "āb-e khuresh-e raghīq",
           "Watery curry"
         ],
         [
           "برشته",
-          "barasahatah",
+          "bereshteh",
           "Roasted / browned"
         ],
         [
           "آب‌پز",
-          "ab paz",
+          "āb-paz",
           "Boiled"
         ],
         [
           "چاشنی",
-          "cahasahani",
+          "chāshni",
           "Chutney"
         ]
       ]
@@ -2568,32 +2568,32 @@
       "p": [
         [
           "ساری",
-          "sari",
+          "sāri",
           "Sari"
         ],
         [
           "دوتی سنتی",
-          "davati sanati",
+          "doti-ye sonnati",
           "Traditional dhoti"
         ],
         [
           "زیرپوش",
-          "zirapavasah",
+          "zirpush",
           "Undershirt / vest"
         ],
         [
           "بالاپوش",
-          "balapavasah",
+          "bālāpush",
           "Upper garment"
         ],
         [
           "روسری",
-          "ravasari",
+          "rusari",
           "Scarf / veil"
         ],
         [
           "لنگی",
-          "lanagi",
+          "lengi",
           "Lungi"
         ]
       ]
@@ -2603,32 +2603,32 @@
       "p": [
         [
           "سفالگری",
-          "safalagari",
+          "safāl-gari",
           "Pottery"
         ],
         [
           "بافندگی دستی",
-          "bafanadagi dasati",
+          "bāfandegi-ye dasti",
           "Handloom"
         ],
         [
           "بافتن",
-          "bafatan",
+          "bāftan",
           "Weaving"
         ],
         [
           "بافت جامدانی",
-          "bafat jamadani",
+          "bāft-e jāmdāni",
           "Jamdani weaving"
         ],
         [
           "گلدوزی ناکشی",
-          "galadavazi nakasahi",
+          "goldūzi",
           "Nakshi embroidery"
         ],
         [
           "موسلین",
-          "mavasalin",
+          "muslin",
           "Muslin"
         ]
       ]
@@ -2638,32 +2638,32 @@
       "p": [
         [
           "آذرخش",
-          "azarakahasah",
+          "barq",
           "Lightning"
         ],
         [
           "توفند",
-          "tavafanad",
+          "tufān",
           "Cyclone"
         ],
         [
           "مه",
-          "mah",
+          "meh",
           "Fog / mist"
         ],
         [
           "بارش برف",
-          "barasah baraf",
+          "bāresh-e barf",
           "Snowfall"
         ],
         [
           "زمین‌لرزه",
-          "zamin larazah",
+          "zamin-larzé",
           "Earthquake"
         ],
         [
           "سیل",
-          "sil",
+          "seyl",
           "Flood"
         ]
       ]
@@ -2673,32 +2673,32 @@
       "p": [
         [
           "شغال",
-          "sahagahal",
+          "sheghāl",
           "Jackal"
         ],
         [
           "تمساح",
-          "tamasah",
+          "timsāh",
           "Crocodile"
         ],
         [
           "گوزن",
-          "gavazan",
+          "gāvazn",
           "Deer"
         ],
         [
           "میمون",
-          "mimavan",
+          "meymun",
           "Monkey"
         ],
         [
           "کبرا",
-          "kabara",
+          "kobrā",
           "Cobra"
         ],
         [
           "راسوی هندی",
-          "rasavi hanadi",
+          "rāsuy-e hendi",
           "Mongoose"
         ]
       ]
@@ -2708,32 +2708,32 @@
       "p": [
         [
           "بیابان",
-          "biaban",
+          "biābān",
           "Desert"
         ],
         [
           "جزیره رودخانه‌ای",
-          "jazirah ravadakahanah ai",
+          "jazire-ye rudkhānei",
           "Riverine island"
         ],
         [
           "کانال",
-          "kanal",
+          "kānāl",
           "Canal"
         ],
         [
           "تالاب",
-          "talab",
+          "tālāb",
           "Wetland / lake"
         ],
         [
           "مخزن آب",
-          "makahazan ab",
+          "makhzan-e āb",
           "Reservoir"
         ],
         [
           "دره",
-          "darah",
+          "dareh",
           "Valley"
         ]
       ]
@@ -2743,32 +2743,32 @@
       "p": [
         [
           "صنعتگر",
-          "sanatagar",
+          "sanatgar",
           "Artisan"
         ],
         [
           "بنا",
-          "bana",
+          "banā",
           "Mason"
         ],
         [
           "ماهیگیر",
-          "mahigir",
+          "māhigir",
           "Fisherman"
         ],
         [
           "کشاورز",
-          "kasahavaraz",
+          "keshāvarz",
           "Farmer"
         ],
         [
           "بازرگان",
-          "bazaragan",
+          "bāzargān",
           "Merchant"
         ],
         [
           "معمار",
-          "mamar",
+          "meʿmār",
           "Architect"
         ]
       ]
@@ -2778,32 +2778,32 @@
       "p": [
         [
           "سود",
-          "savad",
+          "sud",
           "Profit"
         ],
         [
           "زیان",
-          "zian",
+          "ziyān",
           "Loss"
         ],
         [
           "معامله",
-          "mamalah",
+          "moʿāmele",
           "Transaction"
         ],
         [
           "سرمایه‌گذاری",
-          "saramaih gazari",
+          "sarmāye-gozāri",
           "Investment"
         ],
         [
           "بدهی",
-          "badahi",
+          "bedehi",
           "Debt / loan"
         ],
         [
           "پس‌انداز",
-          "pas anadaz",
+          "pas-andāz",
           "Savings"
         ]
       ]
@@ -2813,32 +2813,32 @@
       "p": [
         [
           "احترام",
-          "ahataram",
+          "ehterām",
           "Respect"
         ],
         [
           "بی‌احترامی",
-          "bi ahatarami",
+          "bi-ehterāmi",
           "Disrespect"
         ],
         [
           "اعتماد",
-          "atamad",
+          "eʿtemād",
           "Trust"
         ],
         [
           "همدلی",
-          "hamadali",
+          "hamdeli",
           "Empathy"
         ],
         [
           "حسادت",
-          "hasadat",
+          "hasādat",
           "Jealousy"
         ],
         [
           "تکبر",
-          "takabar",
+          "takabbor",
           "Arrogance"
         ]
       ]
@@ -2848,32 +2848,32 @@
       "p": [
         [
           "حکم",
-          "hakam",
+          "hokm",
           "Judgment"
         ],
         [
           "دادگاه",
-          "dadagah",
+          "dādgāh",
           "Court"
         ],
         [
           "قانون",
-          "gahanavan",
+          "qānun",
           "Law"
         ],
         [
           "شاهد",
-          "sahahad",
+          "shāhed",
           "Witness"
         ],
         [
           "زندانی",
-          "zanadani",
+          "zendāni",
           "Prisoner"
         ],
         [
           "مجازات",
-          "majazat",
+          "mojāzāt",
           "Punishment"
         ]
       ]
@@ -2883,32 +2883,32 @@
       "p": [
         [
           "بهار",
-          "bahar",
+          "bahār",
           "Spring"
         ],
         [
           "تابستان",
-          "tabasatan",
+          "tābestān",
           "Summer"
         ],
         [
           "فصل باران‌های موسمی",
-          "fasal baran hai mavasami",
+          "fasl-e bārānhā-ye musami",
           "Monsoon"
         ],
         [
           "پاییز",
-          "paiiz",
+          "pāyiz",
           "Autumn"
         ],
         [
           "پیش‌زمستان",
-          "pisah zamasatan",
+          "pish-zemestān",
           "Pre-winter"
         ],
         [
           "زمستان",
-          "zamasatan",
+          "zemestān",
           "Winter"
         ]
       ]
@@ -2918,32 +2918,32 @@
       "p": [
         [
           "شادی",
-          "sahadi",
+          "shādi",
           "Joy"
         ],
         [
           "اندوه",
-          "anadavah",
+          "anduh",
           "Melancholy"
         ],
         [
           "اضطراب",
-          "azatarab",
+          "eżterāb",
           "Anxiety"
         ],
         [
           "وحشت",
-          "vahasahat",
+          "vahshat",
           "Terror / panic"
         ],
         [
           "پشیمانی",
-          "pasahimani",
+          "pashimāni",
           "Regret"
         ],
         [
           "غرور جریحه‌دار",
-          "gaharavar jarihah dar",
+          "ghorur-e jarīḥe-dār",
           "Offended pride"
         ]
       ]
@@ -2953,32 +2953,32 @@
       "p": [
         [
           "آزادی",
-          "azadi",
+          "āzādi",
           "Freedom"
         ],
         [
           "حقیقت",
-          "hagahigahat",
+          "haqiqat",
           "Truth"
         ],
         [
           "دروغ",
-          "daravagah",
+          "dorugh",
           "Falsehood"
         ],
         [
           "عدالت",
-          "dalat",
+          "edālat",
           "Justice"
         ],
         [
           "بی‌عدالتی",
-          "bi dalati",
+          "bi-edāleti",
           "Injustice"
         ],
         [
           "وظیفه",
-          "vazifah",
+          "vazife",
           "Duty"
         ]
       ]
@@ -2988,32 +2988,32 @@
       "p": [
         [
           "طبیعت",
-          "tabit",
+          "tabiʿat",
           "Nature"
         ],
         [
           "جنگل",
-          "janagal",
+          "jangal",
           "Forest / woodland"
         ],
         [
           "افق",
-          "afagah",
+          "ofoq",
           "Horizon"
         ],
         [
           "شب",
-          "sahab",
+          "shab",
           "Night (literary)"
         ],
         [
           "گرگ‌ومیش",
-          "garag vamisah",
+          "gorg-o-mish",
           "Dusk / evening"
         ],
         [
           "سپیده‌دم",
-          "sapidah dam",
+          "sepide-dam",
           "Early morning"
         ]
       ]
@@ -3023,32 +3023,32 @@
       "p": [
         [
           "شعر",
-          "sahar",
+          "sher",
           "Poetry"
         ],
         [
           "رمان",
-          "raman",
+          "romān",
           "Novel"
         ],
         [
           "نمایش",
-          "namaisah",
+          "namāyesh",
           "Drama / play"
         ],
         [
           "مقاله",
-          "magahalah",
+          "maqāle",
           "Essay"
         ],
         [
           "نثر",
-          "nasar",
+          "nasr",
           "Prose"
         ],
         [
           "بیت",
-          "bit",
+          "beyt",
           "Verse"
         ]
       ]
@@ -3058,27 +3058,27 @@
       "p": [
         [
           "حضور",
-          "hazavar",
+          "hozur",
           "Presence"
         ],
         [
           "غیاب",
-          "gahiab",
+          "gheiyāb",
           "Absence"
         ],
         [
           "موافقت",
-          "mavafagahat",
+          "movāfeqat",
           "Consent"
         ],
         [
           "مخالفت",
-          "makahalafat",
+          "mokhālefat",
           "Dissent"
         ],
         [
           "احضاریه",
-          "ahazarih",
+          "ehzāriye",
           "Summons / call"
         ],
         [
@@ -3093,32 +3093,32 @@
       "p": [
         [
           "خبر",
-          "kahabar",
+          "khabar",
           "News"
         ],
         [
           "سردبیر",
-          "saradabir",
+          "sardabir",
           "Editor"
         ],
         [
           "گزارش",
-          "gazarasah",
+          "gozaresh",
           "Report"
         ],
         [
           "بیانیه",
-          "bianih",
+          "bayāniye",
           "Statement"
         ],
         [
           "تفسیر",
-          "tafasir",
+          "tafsir",
           "Commentary"
         ],
         [
           "مصاحبه",
-          "masahabah",
+          "moṣāhebe",
           "Interview"
         ]
       ]
@@ -3128,32 +3128,32 @@
       "p": [
         [
           "پژوهش",
-          "pazahavahasah",
+          "pazhuhesh",
           "Research"
         ],
         [
           "نظریه",
-          "nazarih",
+          "nazariye",
           "Theory"
         ],
         [
           "مدرک",
-          "madarak",
+          "madarek",
           "Evidence / proof"
         ],
         [
           "مشاهده",
-          "masahahadah",
+          "moshāhede",
           "Observation"
         ],
         [
           "تحلیل",
-          "tahalil",
+          "tahlil",
           "Analysis"
         ],
         [
           "ترکیب",
-          "tarakib",
+          "tarkib",
           "Synthesis"
         ]
       ]
@@ -3163,32 +3163,32 @@
       "p": [
         [
           "آسمان",
-          "asaman",
+          "āsmān",
           "Sky (poetic)"
         ],
         [
           "تاریکی",
-          "tariki",
+          "tāriki",
           "Darkness"
         ],
         [
           "پرتو نور",
-          "paratav navar",
+          "partow-e nur",
           "Ray of light"
         ],
         [
           "ماه",
-          "mah",
+          "māh",
           "Moon (poetic)"
         ],
         [
           "سپیده",
-          "sapidah",
+          "sepide",
           "Dawn / reddish"
         ],
         [
           "روشنایی",
-          "ravasahanaii",
+          "rowshanāyi",
           "Light"
         ]
       ]
@@ -3198,32 +3198,32 @@
       "p": [
         [
           "بنابراین",
-          "banabarain",
+          "banābarāin",
           "Therefore"
         ],
         [
           "بر این اساس",
-          "bar ain asas",
+          "bar in asās",
           "Accordingly"
         ],
         [
           "نظام‌مند",
-          "nazam manad",
+          "nezāmmand",
           "Systematic"
         ],
         [
           "ضروری",
-          "zaravari",
+          "zaruri",
           "Indispensable"
         ],
         [
           "فعلاً",
-          "fala",
+          "felan",
           "For now / temporarily"
         ],
         [
           "فوراً",
-          "favara",
+          "fowri",
           "Immediately"
         ]
       ]
@@ -3233,22 +3233,22 @@
       "p": [
         [
           "بی‌وقفه",
-          "bi vagahafah",
+          "bi-vaqfe",
           "Uninterrupted"
         ],
         [
           "بی‌کران",
-          "bi karan",
+          "bi-kerān",
           "Limitless / boundless"
         ],
         [
           "نامرئی",
-          "namarayi",
+          "nāmarʾi",
           "Invisible"
         ],
         [
           "بی‌نهایت",
-          "bi nahait",
+          "bi-nehāyat",
           "Infinite"
         ],
         [
@@ -3258,7 +3258,7 @@
         ],
         [
           "بی‌مانع",
-          "bi man",
+          "bi-māneʿ",
           "Unhindered"
         ]
       ]
@@ -3268,32 +3268,32 @@
       "p": [
         [
           "وجود",
-          "vajavad",
+          "vojud",
           "Existence"
         ],
         [
           "آگاهی",
-          "agahi",
+          "āgāhi",
           "Consciousness"
         ],
         [
           "دانش",
-          "danasah",
+          "dānesh",
           "Knowledge"
         ],
         [
           "نادانی",
-          "nadani",
+          "nādāni",
           "Ignorance"
         ],
         [
           "رهایی",
-          "rahaii",
+          "rahāyi",
           "Liberation"
         ],
         [
           "اسارت",
-          "asarat",
+          "esārat",
           "Bondage"
         ]
       ]
@@ -3303,32 +3303,32 @@
       "p": [
         [
           "لحظه",
-          "lahazah",
+          "lahze",
           "Moment"
         ],
         [
           "یک چشم برهم‌زدن",
-          "ik cahasaham baraham zadan",
+          "yek cheshm bar ham zadan",
           "Blink of an eye"
         ],
         [
           "دوره",
-          "davarah",
+          "dowreh",
           "Era / epoch"
         ],
         [
           "گذشته",
-          "gazasahatah",
+          "gozashte",
           "Past"
         ],
         [
           "ابدیت",
-          "abadit",
+          "abadīyat",
           "Eternity"
         ],
         [
           "گذرا",
-          "gazara",
+          "gozārā",
           "Momentary / fleeting"
         ]
       ]
@@ -3338,32 +3338,32 @@
       "p": [
         [
           "جمع",
-          "jam",
+          "jamʿ",
           "Addition"
         ],
         [
           "تفریق",
-          "tafarigah",
+          "tafriq",
           "Subtraction"
         ],
         [
           "ضرب",
-          "zarab",
+          "zarb",
           "Multiplication"
         ],
         [
           "تقسیم",
-          "tagahasim",
+          "taqsim",
           "Division"
         ],
         [
           "معادله",
-          "madalah",
+          "moʿādele",
           "Equation"
         ],
         [
           "هندسه",
-          "hanadasah",
+          "hendese",
           "Geometry"
         ]
       ]
@@ -3373,32 +3373,32 @@
       "p": [
         [
           "نغمه",
-          "nagahamah",
+          "naghmeh",
           "Melody / note"
         ],
         [
           "ریتم",
-          "ritam",
+          "ritm",
           "Rhythm / beat"
         ],
         [
           "اجرای سازی",
-          "ajarai sazi",
+          "ejrā-ye sāzi",
           "Instrumental performance"
         ],
         [
           "موسیقی",
-          "mavasigahi",
+          "musiqi",
           "Music"
         ],
         [
           "رقص",
-          "ragahas",
+          "raqs",
           "Dance"
         ],
         [
           "دکلمه",
-          "dakalamah",
+          "deklame",
           "Recitation"
         ]
       ]
@@ -3408,32 +3408,32 @@
       "p": [
         [
           "چهره خندان",
-          "cahaharah kahanadan",
+          "chehre-ye khandān",
           "Smiling face"
         ],
         [
           "اشک‌آلود",
-          "asahak alavad",
+          "ashk-ālud",
           "Tearful"
         ],
         [
           "دلپذیر",
-          "dalapazir",
+          "delpazir",
           "Pleasant / scenic"
         ],
         [
           "دست‌نیافتنی",
-          "dasat niafatani",
+          "dast-nayāftani",
           "Inaccessible"
         ],
         [
           "در دسترس",
-          "dar dasataras",
+          "dar dastres",
           "Easily available"
         ],
         [
           "کمیاب",
-          "kamiab",
+          "kamyāb",
           "Rare / scarce"
         ]
       ]
@@ -3443,32 +3443,32 @@
       "p": [
         [
           "غیرمجاز",
-          "gahiramajaz",
+          "ghayr-e mojāz",
           "Unauthorized"
         ],
         [
           "غیرضروری",
-          "gahirazaravari",
+          "ghayr-e zaruri",
           "Unnecessary"
         ],
         [
           "نادرستکار",
-          "nadarasatakar",
+          "nādorostkār",
           "Dishonest"
         ],
         [
           "ناسپاس",
-          "nasapas",
+          "nāsepās",
           "Ungrateful"
         ],
         [
           "غیرواقعی",
-          "gahiravagahi",
+          "ghayr-e vāqeʿi",
           "Unreal"
         ],
         [
           "تسلیم‌ناپذیر",
-          "tasalim napazir",
+          "taslim-nāpazir",
           "Unyielding"
         ]
       ]
@@ -3478,32 +3478,32 @@
       "p": [
         [
           "شکست",
-          "sahakasat",
+          "shekast",
           "Defeat / downfall"
         ],
         [
           "اوج‌گیری",
-          "avaj giri",
+          "owj-giri",
           "Ascension / rise"
         ],
         [
           "افول",
-          "afaval",
+          "oful",
           "Fall / decline"
         ],
         [
           "احیا",
-          "ahia",
+          "ehyā",
           "Revival"
         ],
         [
           "تباهی",
-          "tabahi",
+          "tabāhi",
           "Degeneration"
         ],
         [
           "پیشرفت",
-          "pisaharafat",
+          "pishraft",
           "Progress / improvement"
         ]
       ]
@@ -3513,32 +3513,32 @@
       "p": [
         [
           "صبحانه",
-          "sabahanah",
+          "sobhāne",
           "Breakfast"
         ],
         [
           "نان تخت",
-          "nan takahat",
+          "nān-e takht",
           "Flatbread"
         ],
         [
           "برنجک",
-          "baranajak",
+          "berenjak",
           "Puffed rice"
         ],
         [
           "کره",
-          "karah",
+          "kare",
           "Butter"
         ],
         [
           "عسل",
-          "sal",
+          "asal",
           "Honey"
         ],
         [
           "مربا",
-          "maraba",
+          "morabbā",
           "Jam"
         ]
       ]
@@ -3548,32 +3548,32 @@
       "p": [
         [
           "شیربرنج",
-          "sahirabaranaj",
+          "shirberenj",
           "Rice pudding"
         ],
         [
           "رَس‌گُلا",
-          "rs gla",
+          "res-golā",
           "Rasgulla"
         ],
         [
           "سَندِش",
-          "snadsah",
+          "sandesh",
           "Sandesh"
         ],
         [
           "کیک برنجی",
-          "kik baranaji",
+          "keyk-e berenji",
           "Rice cake"
         ],
         [
           "فرنی",
-          "farani",
+          "fereni",
           "Kheer"
         ],
         [
           "بستنی",
-          "basatani",
+          "bastani",
           "Ice cream"
         ]
       ]
@@ -3583,32 +3583,32 @@
       "p": [
         [
           "ماهی هیلشا",
-          "mahi hilasaha",
+          "māhi-ye hilsā",
           "Hilsa"
         ],
         [
           "میگو",
-          "migav",
+          "migū",
           "Prawn"
         ],
         [
           "خرچنگ",
-          "kaharacahanag",
+          "kharchang",
           "Crab"
         ],
         [
           "صدف خوراکی",
-          "sadaf kahavaraki",
+          "sadaf-e khorāki",
           "Oyster"
         ],
         [
           "ماهی تن",
-          "mahi tan",
+          "māhi-ye ton",
           "Tuna"
         ],
         [
           "ماهی خشک",
-          "mahi kahasahak",
+          "māhi-ye khoshk",
           "Dried fish"
         ]
       ]
@@ -3618,32 +3618,32 @@
       "p": [
         [
           "شستن",
-          "sahasatan",
+          "shostan",
           "To wash"
         ],
         [
           "خیساندن",
-          "kahisanadan",
+          "khisāndan",
           "To soak"
         ],
         [
           "جوشاندن",
-          "javasahanadan",
+          "jushāndan",
           "To boil"
         ],
         [
           "کباب کردن",
-          "kabab karadan",
+          "kabāb kardan",
           "To roast"
         ],
         [
           "سرو کردن",
-          "sarav karadan",
+          "sarv kardan",
           "Serving"
         ],
         [
           "چشیدن",
-          "cahasahidan",
+          "cheshidan",
           "To taste"
         ]
       ]
@@ -3653,32 +3653,32 @@
       "p": [
         [
           "صابون",
-          "sabavan",
+          "sābun",
           "Soap"
         ],
         [
           "حوله",
-          "havalah",
+          "howleh",
           "Towel"
         ],
         [
           "برس",
-          "baras",
+          "boros",
           "Brush"
         ],
         [
           "مسواک زدن",
-          "masavak zadan",
+          "mesvāk zadan",
           "To brush teeth"
         ],
         [
           "روشویی",
-          "ravasahavii",
+          "rushui",
           "Washbasin"
         ],
         [
           "دوش",
-          "davasah",
+          "dush",
           "Shower"
         ]
       ]
@@ -3688,32 +3688,32 @@
       "p": [
         [
           "ملحفه",
-          "malahafah",
+          "malhafe",
           "Bedsheet"
         ],
         [
           "پشه‌بند",
-          "pasahah banad",
+          "pashe-band",
           "Mosquito net"
         ],
         [
           "رخت‌آویز",
-          "rakahat aviz",
+          "rakht-āviz",
           "Clothes rack"
         ],
         [
           "توالت فرنگی",
-          "tavalat faranagi",
+          "tavālet-e farangi",
           "Commode / toilet"
         ],
         [
           "خوابیدن",
-          "kahavabidan",
+          "khābidan",
           "Sleep"
         ],
         [
           "رؤیا",
-          "ravia",
+          "royā",
           "Dream"
         ]
       ]
@@ -3723,32 +3723,32 @@
       "p": [
         [
           "چکش",
-          "cahakasah",
+          "chakkosh",
           "Hammer"
         ],
         [
           "پیچ",
-          "picah",
+          "pich",
           "Screw"
         ],
         [
           "اره",
-          "arah",
+          "āreh",
           "Saw"
         ],
         [
           "میخ",
-          "mikah",
+          "mikh",
           "Nail"
         ],
         [
           "آچار",
-          "acahar",
+          "āchār",
           "Wrench"
         ],
         [
           "طناب",
-          "tanab",
+          "tanāb",
           "Rope"
         ]
       ]
@@ -3763,17 +3763,17 @@
         ],
         [
           "خراب",
-          "kaharab",
+          "kharāb",
           "Broken"
         ],
         [
           "وصل کردن",
-          "vasal karadan",
+          "vasl kardan",
           "To join"
         ],
         [
           "نشت",
-          "nasahat",
+          "nesht",
           "Leak"
         ],
         [
@@ -3783,7 +3783,7 @@
         ],
         [
           "جایگزین کردن",
-          "jaigazin karadan",
+          "jāyguzin kardan",
           "Replace"
         ]
       ]
@@ -3793,32 +3793,32 @@
       "p": [
         [
           "ایستگاه اتوبوس",
-          "aisatagah atavabavas",
+          "istgāh-e otobus",
           "Bus stop"
         ],
         [
           "مقصد",
-          "magahasad",
+          "maghsad",
           "Destination"
         ],
         [
           "راننده",
-          "rananadah",
+          "rānande",
           "Driver"
         ],
         [
           "مسافر",
-          "masafar",
+          "mosāfer",
           "Passenger"
         ],
         [
           "پل",
-          "pal",
+          "pol",
           "Bridge"
         ],
         [
           "پیچ",
-          "picah",
+          "pich",
           "Turn"
         ]
       ]
@@ -3828,32 +3828,32 @@
       "p": [
         [
           "فرودگاه",
-          "faravadagah",
+          "forudgāh",
           "Airport"
         ],
         [
           "پرواز",
-          "paravaz",
+          "parvāz",
           "Flight"
         ],
         [
           "خلبان",
-          "kahalaban",
+          "khalabān",
           "Pilot"
         ],
         [
           "صندلی",
-          "sanadali",
+          "sandali",
           "Seat"
         ],
         [
           "سوار شدن",
-          "savar sahadan",
+          "savār shodan",
           "Boarding"
         ],
         [
           "چمدان",
-          "cahamadan",
+          "chamedān",
           "Suitcase"
         ]
       ]
@@ -3863,32 +3863,32 @@
       "p": [
         [
           "قطار",
-          "gahatar",
+          "qatār",
           "Train"
         ],
         [
           "ایستگاه",
-          "aisatagah",
+          "istgāh",
           "Station"
         ],
         [
           "دفتر فروش بلیت",
-          "dafatar faravasah balit",
+          "daftar-e forush-e belit",
           "Ticket office"
         ],
         [
           "خط",
-          "kahat",
+          "khat",
           "Line"
         ],
         [
           "واگن",
-          "vagan",
+          "vāgon",
           "Carriage"
         ],
         [
           "علامت",
-          "lamat",
+          "alamat",
           "Signal"
         ]
       ]
@@ -3898,32 +3898,32 @@
       "p": [
         [
           "بنگالی",
-          "banagali",
+          "bengāli",
           "Bengali"
         ],
         [
           "انگلیسی",
-          "anagalisi",
+          "englisi",
           "English"
         ],
         [
           "تاریخ",
-          "tarikah",
+          "tārikh",
           "History"
         ],
         [
           "جغرافیا",
-          "jagaharafia",
+          "joḡrāfiyā",
           "Geography"
         ],
         [
           "علوم",
-          "lavam",
+          "olum",
           "Science"
         ],
         [
           "ریاضی",
-          "riazi",
+          "riyāzi",
           "Mathematics"
         ]
       ]
@@ -3933,32 +3933,32 @@
       "p": [
         [
           "معلم",
-          "malam",
+          "moʿallem",
           "Teacher"
         ],
         [
           "دانش‌آموز",
-          "danasah amavaz",
+          "dānesh-āmuz",
           "Student"
         ],
         [
           "تخته سیاه",
-          "takahatah siah",
+          "takhte-siyāh",
           "Blackboard"
         ],
         [
           "دفتر",
-          "dafatar",
+          "daftar",
           "Notebook"
         ],
         [
           "قفسه کتاب",
-          "gahafasah katab",
+          "ghafase-ye ketāb",
           "Bookshelf"
         ],
         [
           "آزمون",
-          "azamavan",
+          "āzmun",
           "Exam"
         ]
       ]
@@ -3968,32 +3968,32 @@
       "p": [
         [
           "دانشگاه",
-          "danasahagah",
+          "dāneshgāh",
           "University"
         ],
         [
           "استاد",
-          "asatad",
+          "ostād",
           "Professor"
         ],
         [
           "مدرک",
-          "madarak",
+          "madrek",
           "Degree"
         ],
         [
           "گروه آموزشی",
-          "garavah amavazasahi",
+          "goruh-e āmuzeshi",
           "Department"
         ],
         [
           "کتابخانه",
-          "katabakahanah",
+          "ketābkhāne",
           "Library"
         ],
         [
           "همایش",
-          "hamaisah",
+          "hamāyesh",
           "Seminar"
         ]
       ]
@@ -4003,32 +4003,32 @@
       "p": [
         [
           "شغل",
-          "sahagahal",
+          "shoghl",
           "Job"
         ],
         [
           "حقوق",
-          "hagahavagah",
+          "hoghoogh",
           "Salary"
         ],
         [
           "استراحت",
-          "asatarahat",
+          "esterāhat",
           "Break"
         ],
         [
           "مهارت",
-          "maharat",
+          "mahārat",
           "Skill"
         ],
         [
           "مسئولیت",
-          "masayavalit",
+          "masʾuliyat",
           "Responsibility"
         ],
         [
           "قرار ملاقات",
-          "gaharar malagahat",
+          "gharār-e molāqāt",
           "Appointment"
         ]
       ]
@@ -4038,32 +4038,32 @@
       "p": [
         [
           "سود",
-          "savad",
+          "sud",
           "Profit"
         ],
         [
           "درآمد",
-          "daramad",
+          "darāmad",
           "Revenue"
         ],
         [
           "کارآفرین",
-          "karafarin",
+          "kār-āfarin",
           "Entrepreneur"
         ],
         [
           "شرکت",
-          "saharakat",
+          "sherkat",
           "Company"
         ],
         [
           "سهم",
-          "saham",
+          "sahm",
           "Share"
         ],
         [
           "مشارکت",
-          "masaharakat",
+          "moshārekat",
           "Partnership"
         ]
       ]
@@ -4073,32 +4073,32 @@
       "p": [
         [
           "اسکناس",
-          "asakanas",
+          "eskenās",
           "Banknote"
         ],
         [
           "سکه",
-          "sakah",
+          "sekke",
           "Coin"
         ],
         [
           "قسط",
-          "gahasat",
+          "ghest",
           "Installment"
         ],
         [
           "بهره",
-          "baharah",
+          "bahre",
           "Interest"
         ],
         [
           "بودجه",
-          "bavadajah",
+          "budje",
           "Budget"
         ],
         [
           "هزینه",
-          "hazinah",
+          "hazine",
           "Expense"
         ]
       ]
@@ -4108,32 +4108,32 @@
       "p": [
         [
           "مرکز بهداشت",
-          "marakaz bahadasahat",
+          "markaz-e behdāsht",
           "Health center"
         ],
         [
           "بیمار",
-          "bimar",
+          "bimār",
           "Patient"
         ],
         [
           "درمانگاه",
-          "daramanagah",
+          "darmāngāh",
           "Clinic"
         ],
         [
           "ماما",
-          "mama",
+          "māmā",
           "Midwife"
         ],
         [
           "جراحی",
-          "jarahi",
+          "jarāhi",
           "Operation"
         ],
         [
           "درمان",
-          "daraman",
+          "darmān",
           "Treatment"
         ]
       ]
@@ -4148,17 +4148,17 @@
         ],
         [
           "نبض",
-          "nabaz",
+          "nabz",
           "Pulse"
         ],
         [
           "خون",
-          "kahavan",
+          "khun",
           "Blood"
         ],
         [
           "گلو",
-          "galav",
+          "galu",
           "Throat"
         ],
         [
@@ -4168,7 +4168,7 @@
         ],
         [
           "استراحت",
-          "asatarahat",
+          "esterāhat",
           "Rest"
         ]
       ]
@@ -4178,32 +4178,32 @@
       "p": [
         [
           "امید",
-          "amid",
+          "omid",
           "Hope"
         ],
         [
           "ناامیدی",
-          "naamidi",
+          "nāomid",
           "Disappointment"
         ],
         [
           "شرم",
-          "saharam",
+          "sharm",
           "Shame"
         ],
         [
           "همدلی",
-          "hamadali",
+          "hamdeli",
           "Empathy"
         ],
         [
           "غرور",
-          "gaharavar",
+          "ghorur",
           "Pride"
         ],
         [
           "آرامش",
-          "aramasah",
+          "ārāmesh",
           "Peace"
         ]
       ]
@@ -4213,32 +4213,32 @@
       "p": [
         [
           "درستکار",
-          "darasatakar",
+          "dorostkār",
           "Honest"
         ],
         [
           "سخت‌کوش",
-          "sakahat kavasah",
+          "sakhtkush",
           "Hardworking"
         ],
         [
           "آرام",
-          "aram",
+          "ārām",
           "Calm"
         ],
         [
           "بی‌قرار",
-          "bi gaharar",
+          "biqarār",
           "Restless"
         ],
         [
           "دلسوز",
-          "dalasavaz",
+          "delsooz",
           "Compassionate"
         ],
         [
           "وفادار",
-          "vafadar",
+          "vafādār",
           "Loyal"
         ]
       ]
@@ -4248,12 +4248,12 @@
       "p": [
         [
           "پرسش",
-          "parasasah",
+          "porsesh",
           "Question"
         ],
         [
           "پاسخ",
-          "pasakah",
+          "pāsokh",
           "Response"
         ],
         [
@@ -4263,17 +4263,17 @@
         ],
         [
           "نمونه",
-          "namavanah",
+          "nemune",
           "Example"
         ],
         [
           "مشکل",
-          "masahakal",
+          "moshkel",
           "Problem"
         ],
         [
           "راه‌حل",
-          "rah hal",
+          "rāhhal",
           "Solution"
         ]
       ]
@@ -4283,27 +4283,27 @@
       "p": [
         [
           "پیشوند",
-          "pisahavanad",
+          "pishvand",
           "Prefix"
         ],
         [
           "ادات",
-          "adat",
+          "adāt",
           "Particle (grammar)"
         ],
         [
           "اسم",
-          "asam",
+          "esm",
           "Noun"
         ],
         [
           "فعل",
-          "fal",
+          "feʿl",
           "Verb"
         ],
         [
           "صفت",
-          "safat",
+          "sefat",
           "Adjective"
         ],
         [
@@ -4318,12 +4318,12 @@
       "p": [
         [
           "با",
-          "ba",
+          "bā",
           "With"
         ],
         [
           "برای",
-          "barai",
+          "barāye",
           "For"
         ],
         [
@@ -4333,12 +4333,12 @@
         ],
         [
           "به سوی",
-          "bah savi",
+          "be su-ye",
           "Toward"
         ],
         [
           "میان",
-          "mian",
+          "miyān",
           "Between"
         ],
         [
@@ -4353,32 +4353,32 @@
       "p": [
         [
           "دایره",
-          "dairah",
+          "dāyere",
           "Circle"
         ],
         [
           "مربع",
-          "marab",
+          "morabbaʿ",
           "Square"
         ],
         [
           "مثلث",
-          "masalas",
+          "mosallas",
           "Triangle"
         ],
         [
           "مستطیل",
-          "masatatil",
+          "mostatil",
           "Rectangle"
         ],
         [
           "خط",
-          "kahat",
+          "khat",
           "Line"
         ],
         [
           "زاویه",
-          "zavih",
+          "zāviye",
           "Angle"
         ]
       ]
@@ -4388,7 +4388,7 @@
       "p": [
         [
           "صفر",
-          "safar",
+          "sefr",
           "Zero"
         ],
         [
@@ -4403,17 +4403,17 @@
         ],
         [
           "هزار",
-          "hazar",
+          "hezār",
           "Thousand"
         ],
         [
           "اول",
-          "aval",
+          "avval",
           "First"
         ],
         [
           "آخر",
-          "akahar",
+          "ākhar",
           "Last"
         ]
       ]
@@ -4423,32 +4423,32 @@
       "p": [
         [
           "هفته",
-          "hafatah",
+          "hafte",
           "Week"
         ],
         [
           "ماه",
-          "mah",
+          "māh",
           "Month"
         ],
         [
           "سال",
-          "sal",
+          "sāl",
           "Year"
         ],
         [
           "دوشنبه",
-          "davasahanabah",
+          "doshanbe",
           "Monday"
         ],
         [
           "جمعه",
-          "jamah",
+          "jomʿe",
           "Friday"
         ],
         [
           "یکشنبه",
-          "ikasahanabah",
+          "yekshanbe",
           "Sunday"
         ]
       ]
@@ -4458,32 +4458,32 @@
       "p": [
         [
           "گرمای تابستان",
-          "garamai tabasatan",
+          "garmā-ye tābestān",
           "Summer heat"
         ],
         [
           "باران موسمی",
-          "baran mavasami",
+          "bārān-e musami",
           "Monsoon rain"
         ],
         [
           "آسمان پاییزی",
-          "asaman paiizi",
+          "āsmān-e pāyizi",
           "Autumn sky"
         ],
         [
           "جشن برداشت محصول",
-          "jasahan baradasahat mahasaval",
+          "jashn-e bardāsht-e mahsul",
           "Harvest festival"
         ],
         [
           "مه زمستانی",
-          "mah zamasatani",
+          "meh-e zemestāni",
           "Winter mist"
         ],
         [
           "شکوفه‌های بهاری",
-          "sahakavafah hai bahari",
+          "shekufe-hā-ye bahāri",
           "Spring blossoms"
         ]
       ]
@@ -4493,32 +4493,32 @@
       "p": [
         [
           "طوفان",
-          "tavafan",
+          "tufān",
           "Storm"
         ],
         [
           "رعد",
-          "rad",
+          "raʿd",
           "Thunder"
         ],
         [
           "غبار",
-          "gahabar",
+          "ghobār",
           "Haze"
         ],
         [
           "شبنم",
-          "sahabanam",
+          "shabnam",
           "Dew"
         ],
         [
           "برف",
-          "baraf",
+          "barf",
           "Snow"
         ],
         [
           "رطوبت",
-          "ratavabat",
+          "rotubat",
           "Humidity"
         ]
       ]
@@ -4528,32 +4528,32 @@
       "p": [
         [
           "برگ",
-          "barag",
+          "barg",
           "Leaf"
         ],
         [
           "شاخه",
-          "sahakahah",
+          "shākhe",
           "Branch"
         ],
         [
           "ریشه",
-          "risahah",
+          "rishe",
           "Root"
         ],
         [
           "ساقه",
-          "sagahah",
+          "sāqe",
           "Stem"
         ],
         [
           "میوه",
-          "mivah",
+          "mive",
           "Fruit"
         ],
         [
           "جوانه",
-          "javanah",
+          "javāne",
           "Bud"
         ]
       ]
@@ -4563,32 +4563,32 @@
       "p": [
         [
           "گرگ",
-          "garag",
+          "gorg",
           "Wolf"
         ],
         [
           "کرگدن",
-          "karagadan",
+          "kargadan",
           "Rhinoceros"
         ],
         [
           "روباه",
-          "ravabah",
+          "rubāh",
           "Fox"
         ],
         [
           "خرس",
-          "kaharas",
+          "khers",
           "Bear"
         ],
         [
           "زرافه",
-          "zarafah",
+          "zarāfe",
           "Giraffe"
         ],
         [
           "گورخر",
-          "gavarakahar",
+          "gurkhar",
           "Zebra"
         ]
       ]
@@ -4598,32 +4598,32 @@
       "p": [
         [
           "پرنده",
-          "paranadah",
+          "parande",
           "Bird"
         ],
         [
           "کبوتر",
-          "kabavatar",
+          "kabutar",
           "Pigeon"
         ],
         [
           "گنجشک",
-          "ganajasahak",
+          "gonjeshk",
           "Sparrow"
         ],
         [
           "طوطی",
-          "tavati",
+          "tuti",
           "Parrot"
         ],
         [
           "طاووس",
-          "tavavas",
+          "tāvus",
           "Peacock"
         ],
         [
           "عقاب",
-          "gahab",
+          "oqāb",
           "Eagle"
         ]
       ]
@@ -4633,7 +4633,7 @@
       "p": [
         [
           "پشه",
-          "pasahah",
+          "pashe",
           "Mosquito"
         ],
         [
@@ -4643,22 +4643,22 @@
         ],
         [
           "مورچه",
-          "mavaracahah",
+          "murche",
           "Ant"
         ],
         [
           "زنبور",
-          "zanabavar",
+          "zanbur",
           "Bee"
         ],
         [
           "پروانه",
-          "paravanah",
+          "parvāne",
           "Butterfly"
         ],
         [
           "سنجاقک",
-          "sanajagahak",
+          "sanjāqak",
           "Dragonfly"
         ]
       ]
@@ -4668,32 +4668,32 @@
       "p": [
         [
           "نهنگ",
-          "nahanag",
+          "nahang",
           "Whale"
         ],
         [
           "دلفین",
-          "dalafin",
+          "delfin",
           "Dolphin"
         ],
         [
           "کوسه",
-          "kavasah",
+          "kush-e daryāyi",
           "Shark"
         ],
         [
           "هشت‌پا",
-          "hasahat pa",
+          "hasht-pā",
           "Octopus"
         ],
         [
           "لاک‌پشت دریایی",
-          "lak pasahat dariaii",
+          "lakposht-e daryāyi",
           "Sea turtle"
         ],
         [
           "مرجان",
-          "marajan",
+          "marjān",
           "Coral"
         ]
       ]
@@ -4703,32 +4703,32 @@
       "p": [
         [
           "قلم‌مو",
-          "gahalam mav",
+          "qalam-mu",
           "Paintbrush"
         ],
         [
           "بوم نقاشی",
-          "bavam nagahasahi",
+          "bum-e naqāshi",
           "Canvas"
         ],
         [
           "برس",
-          "baras",
+          "beresh",
           "Brush"
         ],
         [
           "تندیس",
-          "tanadis",
+          "tandis",
           "Sculpture"
         ],
         [
           "نمایشگاه",
-          "namaisahagah",
+          "namāyeshgāh",
           "Exhibition"
         ],
         [
           "طراحی",
-          "tarahi",
+          "tarāhi",
           "Design"
         ]
       ]
@@ -4738,32 +4738,32 @@
       "p": [
         [
           "خواننده",
-          "kahavananadah",
+          "khānande",
           "Singer"
         ],
         [
           "نوازنده",
-          "navazanadah",
+          "navāzande",
           "Musician"
         ],
         [
           "ساز",
-          "saz",
+          "sāz",
           "Instrument"
         ],
         [
           "صحنه",
-          "sahanah",
+          "sahne",
           "Stage"
         ],
         [
           "شنونده",
-          "sahanavanadah",
+          "shenavande",
           "Listener"
         ],
         [
           "تمرین",
-          "tamarin",
+          "tamrin",
           "Practice"
         ]
       ]
@@ -4773,32 +4773,32 @@
       "p": [
         [
           "صفحه",
-          "safahah",
+          "safhe",
           "Page"
         ],
         [
           "جلد",
-          "jalad",
+          "jeld",
           "Cover"
         ],
         [
           "عنوان کتاب",
-          "navan katab",
+          "onvān-e ketāb",
           "Book title"
         ],
         [
           "فصل",
-          "fasal",
+          "fasl",
           "Chapter"
         ],
         [
           "داستان",
-          "dasatan",
+          "dāstān",
           "Story"
         ],
         [
           "شخصیت",
-          "sahakahasit",
+          "shakhsiyat",
           "Character"
         ]
       ]
@@ -4808,32 +4808,32 @@
       "p": [
         [
           "تیتر",
-          "titar",
+          "titr",
           "Headline"
         ],
         [
           "روزنامه",
-          "ravazanamah",
+          "ruznāme",
           "Newspaper"
         ],
         [
           "رادیو",
-          "radiv",
+          "rādio",
           "Radio"
         ],
         [
           "پخش",
-          "pakahasah",
+          "pakhsh",
           "Broadcast"
         ],
         [
           "رویداد",
-          "ravidad",
+          "roydād",
           "Event"
         ],
         [
           "تماشاگر",
-          "tamasahagar",
+          "tamāshāgar",
           "Viewer"
         ]
       ]
@@ -4843,32 +4843,32 @@
       "p": [
         [
           "دوربین",
-          "davarabin",
+          "durbin",
           "Camera"
         ],
         [
           "عدسی",
-          "dasi",
+          "adasi",
           "Lens"
         ],
         [
           "نور",
-          "navar",
+          "nur",
           "Light"
         ],
         [
           "سایه",
-          "saih",
+          "sāye",
           "Shadow"
         ],
         [
           "فوکوس",
-          "favakavas",
+          "fokus",
           "Focus"
         ],
         [
           "عکس",
-          "kas",
+          "aks",
           "Photograph"
         ]
       ]
@@ -4878,27 +4878,27 @@
       "p": [
         [
           "توپ",
-          "tavap",
+          "tup",
           "Ball"
         ],
         [
           "چوب کریکت",
-          "cahavab karikat",
+          "chub-e keriket",
           "Bat"
         ],
         [
           "تور",
-          "tavar",
+          "tur",
           "Net"
         ],
         [
           "پیراهن ورزشی",
-          "pirahan varazasahi",
+          "pirāhan-e varzeshi",
           "Jersey"
         ],
         [
           "کفش ورزشی",
-          "kafasah varazasahi",
+          "kafsh-e varzeshi",
           "Sports shoe"
         ],
         [
@@ -4913,32 +4913,32 @@
       "p": [
         [
           "یخچال",
-          "ikahacahal",
+          "yakhchāl",
           "Refrigerator"
         ],
         [
           "پنکه",
-          "panakah",
+          "pankeh",
           "Fan"
         ],
         [
           "تلویزیون",
-          "talavizivan",
+          "televizion",
           "Television"
         ],
         [
           "ماشین لباسشویی",
-          "masahin labasasahavii",
+          "māshin-e lebās-shuyi",
           "Washing machine"
         ],
         [
           "جاروبرقی",
-          "jaravabaragahi",
+          "jāru-barqi",
           "Vacuum cleaner"
         ],
         [
           "اتو",
-          "atav",
+          "otu",
           "Iron"
         ]
       ]
@@ -4948,17 +4948,17 @@
       "p": [
         [
           "خرید",
-          "kaharid",
+          "kharid",
           "Goods"
         ],
         [
           "کالا",
-          "kala",
+          "kālā",
           "Product"
         ],
         [
           "قیمت",
-          "gahimat",
+          "gheymat",
           "Price"
         ],
         [
@@ -4968,12 +4968,12 @@
         ],
         [
           "کیسه",
-          "kisah",
+          "kise",
           "Bag"
         ],
         [
           "خرید کردن",
-          "kaharid karadan",
+          "kharid kardan",
           "Shopping"
         ]
       ]
@@ -4983,32 +4983,32 @@
       "p": [
         [
           "روستا",
-          "ravasata",
+          "rustā",
           "Village"
         ],
         [
           "برکه",
-          "barakah",
+          "berekeh",
           "Pond"
         ],
         [
           "شالیزار",
-          "sahalizar",
+          "shālizar",
           "Paddy"
         ],
         [
           "گاری گاوی",
-          "gari gavi",
+          "gāri-ye gāvi",
           "Bullock cart"
         ],
         [
           "کلبه",
-          "kalabah",
+          "kolbeh",
           "Hut"
         ],
         [
           "بازار روستایی",
-          "bazar ravasataii",
+          "bāzār-e rustāyi",
           "Rural market"
         ]
       ]
@@ -5018,32 +5018,32 @@
       "p": [
         [
           "شهر",
-          "sahahar",
+          "shahr",
           "City"
         ],
         [
           "ترافیک",
-          "tarafik",
+          "terāfik",
           "Traffic"
         ],
         [
           "پیاده‌رو",
-          "piadah rav",
+          "piyādero",
           "Sidewalk"
         ],
         [
           "آسمان‌خراش",
-          "asaman kaharasah",
+          "āsemān-kharāsh",
           "High-rise building"
         ],
         [
           "چراغ خیابان",
-          "caharagah kahiaban",
+          "cherāgh-e khiābān",
           "Streetlight"
         ],
         [
           "راه‌بندان",
-          "rah banadan",
+          "rāhbandān",
           "Traffic jam"
         ]
       ]
@@ -5053,32 +5053,32 @@
       "p": [
         [
           "دوست",
-          "davasat",
+          "dust",
           "Friend"
         ],
         [
           "همسایه",
-          "hamasaih",
+          "hamsāye",
           "Neighbor"
         ],
         [
           "مهمان",
-          "mahaman",
+          "mehmān",
           "Guest"
         ],
         [
           "خانواده",
-          "kahanavadah",
+          "khānevāde",
           "Family"
         ],
         [
           "ازدواج",
-          "azadavaj",
+          "ezdevāj",
           "Marriage"
         ],
         [
           "عشق",
-          "sahagah",
+          "eshq",
           "Love"
         ]
       ]
@@ -5088,32 +5088,32 @@
       "p": [
         [
           "اینجا",
-          "ainaja",
+          "injā",
           "Here"
         ],
         [
           "آنجا",
-          "anaja",
+          "ānjā",
           "There"
         ],
         [
           "اکنون",
-          "akanavan",
+          "aknun",
           "Now"
         ],
         [
           "بعداً",
-          "bada",
+          "baʿdan",
           "Later"
         ],
         [
           "سریع",
-          "sari",
+          "sariʿ",
           "Quickly"
         ],
         [
           "آهسته",
-          "ahasatah",
+          "āheste",
           "Slowly"
         ]
       ]
@@ -5123,32 +5123,32 @@
       "p": [
         [
           "جنگل",
-          "janagal",
+          "jangal",
           "Forest"
         ],
         [
           "کوه",
-          "kavah",
+          "kuh",
           "Mountain"
         ],
         [
           "آبشار",
-          "abasahar",
+          "ābshār",
           "Waterfall"
         ],
         [
           "ماسه‌زار",
-          "masah zar",
+          "māse-zār",
           "Sandbar"
         ],
         [
           "آب‌گرفتگی",
-          "ab garafatagi",
+          "ābgerefti",
           "Waterlogging"
         ],
         [
           "خشکسالی",
-          "kahasahakasali",
+          "khoshk-sāli",
           "Drought"
         ]
       ]
@@ -5158,32 +5158,32 @@
       "p": [
         [
           "هدیه",
-          "hadih",
+          "hediye",
           "Gift"
         ],
         [
           "کیک",
-          "kik",
+          "keyk",
           "Cake"
         ],
         [
           "شمع",
-          "saham",
+          "shamʿ",
           "Candle"
         ],
         [
           "دعوت‌نامه",
-          "davat namah",
+          "daʿvatnāmeh",
           "Invitation"
         ],
         [
           "تزئینات",
-          "tazayinat",
+          "tazʾināt",
           "Decoration"
         ],
         [
           "جشنواره",
-          "jasahanavarah",
+          "jashnvāre",
           "Festival"
         ]
       ]
@@ -5193,32 +5193,32 @@
       "p": [
         [
           "برنامه کاربردی",
-          "baranamah karabaradi",
+          "barnāme-ye kārbordi",
           "App"
         ],
         [
           "پرونده",
-          "paravanadah",
+          "parvande",
           "File"
         ],
         [
           "عکس گرفتن",
-          "kas garafatan",
+          "aks gereftan",
           "Taking a photo"
         ],
         [
           "بارگیری",
-          "baragiri",
+          "bārgiri",
           "Download"
         ],
         [
           "بارگذاری",
-          "baragazari",
+          "bārguzāri",
           "Upload"
         ],
         [
           "پیام فرستادن",
-          "piam farasatadan",
+          "payām ferestādan",
           "Sending a message"
         ]
       ]
@@ -5228,32 +5228,32 @@
       "p": [
         [
           "سلام",
-          "salam",
+          "salām",
           "Hello"
         ],
         [
           "متشکرم",
-          "matasahakaram",
+          "moteshakkeram",
           "Thank you"
         ],
         [
           "لطفاً",
-          "latafa",
+          "lotfan",
           "Please"
         ],
         [
           "ببخشید",
-          "babakahasahid",
+          "bebakhshid",
           "Excuse me"
         ],
         [
           "خداحافظ",
-          "kahadahafaz",
+          "khodāhāfez",
           "Goodbye"
         ],
         [
           "تبریک",
-          "tabarik",
+          "tabrik",
           "Congratulations"
         ]
       ]
@@ -5263,32 +5263,32 @@
       "p": [
         [
           "آرد",
-          "arad",
+          "ārd",
           "Flour"
         ],
         [
           "مخمر",
-          "makahamar",
+          "khamir",
           "Yeast"
         ],
         [
           "فر",
-          "far",
+          "for",
           "Oven"
         ],
         [
           "بیسکویت",
-          "bisakavit",
+          "biskvit",
           "Biscuit"
         ],
         [
           "شیرینی",
-          "sahirini",
+          "shirini",
           "Pastry"
         ],
         [
           "نانوایی",
-          "nanavaii",
+          "nānvāyi",
           "Bakery"
         ]
       ]
@@ -5298,7 +5298,7 @@
       "p": [
         [
           "ماست",
-          "masat",
+          "māst",
           "Yogurt"
         ],
         [
@@ -5308,22 +5308,22 @@
         ],
         [
           "روغن حیوانی",
-          "ravagahan hivani",
+          "roghan-e heyvāni",
           "Ghee"
         ],
         [
           "پنیر تازه",
-          "panir tazah",
+          "panir-e tāze",
           "Fresh cheese"
         ],
         [
           "خامه",
-          "kahamah",
+          "khāme",
           "Cream"
         ],
         [
           "دوغ",
-          "davagah",
+          "doogh",
           "Buttermilk"
         ]
       ]
@@ -5333,32 +5333,32 @@
       "p": [
         [
           "میخک",
-          "mikahak",
+          "mikhak",
           "Clove"
         ],
         [
           "هل",
-          "hal",
+          "hel",
           "Cardamom"
         ],
         [
           "دارچین",
-          "daracahin",
+          "dārchin",
           "Cinnamon"
         ],
         [
           "فلفل سیاه",
-          "falafal siah",
+          "felfel-e siyāh",
           "Black pepper"
         ],
         [
           "جوز هندی",
-          "javaz hanadi",
+          "jowz-e hendi",
           "Nutmeg"
         ],
         [
           "بسباسه",
-          "basabasah",
+          "besbāse",
           "Mace"
         ]
       ]
@@ -5368,32 +5368,32 @@
       "p": [
         [
           "شیرینی سمبوسه",
-          "sahirini samabavasah",
+          "shirini-ye sambuseh",
           "Singara pastry"
         ],
         [
           "سمبوسه",
-          "samabavasah",
+          "sambuseh",
           "Samosa"
         ],
         [
           "پیراشکی سبزیجات",
-          "pirasahaki sabazijat",
+          "pirāshki-ye sabzijāt",
           "Fritter"
         ],
         [
           "تنقلات تند",
-          "tanagahalat tanad",
+          "tanagholāt-e tond",
           "Spicy snack mix"
         ],
         [
           "پانی پوری",
-          "pani pavari",
+          "pāni puri",
           "Pani puri"
         ],
         [
           "کوکوی شور",
-          "kavakavi sahavar",
+          "kuku-ye shur",
           "Savory fritter"
         ]
       ]
@@ -5403,32 +5403,32 @@
       "p": [
         [
           "جوراب",
-          "javarab",
+          "jurāb",
           "Socks"
         ],
         [
           "کمربند",
-          "kamarabanad",
+          "kamarband",
           "Belt"
         ],
         [
           "شال",
-          "sahal",
+          "shāl",
           "Scarf"
         ],
         [
           "دستکش",
-          "dasatakasah",
+          "dastkesh",
           "Gloves"
         ],
         [
           "دکمه",
-          "dakamah",
+          "dokme",
           "Button"
         ],
         [
           "زنجیر",
-          "zanajir",
+          "zanjir",
           "Chain"
         ]
       ]
@@ -5438,32 +5438,32 @@
       "p": [
         [
           "پنبه",
-          "panabah",
+          "panbe",
           "Cotton"
         ],
         [
           "ابریشم",
-          "abarisaham",
+          "abrisham",
           "Silk"
         ],
         [
           "پشم",
-          "pasaham",
+          "pashm",
           "Wool"
         ],
         [
           "مخمل",
-          "makahamal",
+          "makhmal",
           "Velvet"
         ],
         [
           "کتان",
-          "katan",
+          "kātān",
           "Linen"
         ],
         [
           "پارچه",
-          "paracahah",
+          "pārche",
           "Fabric"
         ]
       ]
@@ -5473,32 +5473,32 @@
       "p": [
         [
           "صندل",
-          "sanadal",
+          "sandal",
           "Sandals"
         ],
         [
           "چکمه",
-          "cahakamah",
+          "chakmeh",
           "Boots"
         ],
         [
           "دمپایی",
-          "damapaii",
+          "dam-pāyi",
           "Slippers"
         ],
         [
           "بند کفش",
-          "banad kafasah",
+          "band-e kafsh",
           "Shoelace"
         ],
         [
           "زیره کفش",
-          "zirah kafasah",
+          "zir-e kafsh",
           "Shoe sole"
         ],
         [
           "پاشنه",
-          "pasahanah",
+          "pāshene",
           "Heel"
         ]
       ]
@@ -5508,32 +5508,32 @@
       "p": [
         [
           "گردنبند",
-          "garadanabanad",
+          "gardanband",
           "Necklace"
         ],
         [
           "گوشواره",
-          "gavasahavarah",
+          "gooshvāre",
           "Earrings"
         ],
         [
           "النگو",
-          "alanagav",
+          "alangu",
           "Bangle"
         ],
         [
           "خلخال",
-          "kahalakahal",
+          "khalkhāl",
           "Anklet"
         ],
         [
           "مدال",
-          "madal",
+          "medāl",
           "Locket"
         ],
         [
           "سنجاق سینه",
-          "sanajagah sinah",
+          "sanjāq-e sine",
           "Brooch"
         ]
       ]
@@ -5543,32 +5543,32 @@
       "p": [
         [
           "شانه",
-          "sahanah",
+          "shāne",
           "Comb"
         ],
         [
           "شامپو",
-          "sahamapav",
+          "shāmpu",
           "Shampoo"
         ],
         [
           "ناخن",
-          "nakahan",
+          "nākhon",
           "Nail"
         ],
         [
           "ناخن‌گیر",
-          "nakahan gir",
+          "nākhon-gir",
           "Nail clipper"
         ],
         [
           "تیغ",
-          "tigah",
+          "tigh",
           "Razor"
         ],
         [
           "عطر",
-          "tar",
+          "ʿatr",
           "Perfume"
         ]
       ]
@@ -5578,32 +5578,32 @@
       "p": [
         [
           "لباس شستن",
-          "labas sahasatan",
+          "lebās shostan",
           "Washing clothes"
         ],
         [
           "شوینده",
-          "sahavinadah",
+          "shuyande",
           "Detergent"
         ],
         [
           "خشک کردن",
-          "kahasahak karadan",
+          "khoshk kardan",
           "Drying"
         ],
         [
           "تا کردن",
-          "ta karadan",
+          "tā kardan",
           "Folding"
         ],
         [
           "لکه",
-          "lakah",
+          "lake",
           "Stain"
         ],
         [
           "سبد رخت",
-          "sabad rakahat",
+          "sabad-e rakht",
           "Laundry basket"
         ]
       ]
@@ -5613,7 +5613,7 @@
       "p": [
         [
           "جارو",
-          "jarav",
+          "jāru",
           "Broom"
         ],
         [
@@ -5623,22 +5623,22 @@
         ],
         [
           "اسفنج",
-          "asafanaj",
+          "esfenj",
           "Sponge"
         ],
         [
           "گردگیر",
-          "garadagir",
+          "gerdgir",
           "Duster"
         ],
         [
           "سطل زباله",
-          "satal zabalah",
+          "satl-e zābele",
           "Wastebasket"
         ],
         [
           "ضدعفونی‌کننده",
-          "zadafavani kananadah",
+          "zedde-ye ʿofuni-konande",
           "Disinfectant"
         ]
       ]
@@ -5648,32 +5648,32 @@
       "p": [
         [
           "تی کشیدن",
-          "ti kasahidan",
+          "ti keshidan",
           "Mopping the floor"
         ],
         [
           "جارو کردن",
-          "jarav karadan",
+          "jāru kardan",
           "Sweeping"
         ],
         [
           "ظرف شستن",
-          "zaraf sahasatan",
+          "zarf shostan",
           "Washing dishes"
         ],
         [
           "تخت را مرتب کردن",
-          "takahat ra maratab karadan",
+          "takht rā morattab kardan",
           "Making the bed"
         ],
         [
           "آشپزی کردن",
-          "asahapazi karadan",
+          "āshpazi kardan",
           "Cooking"
         ],
         [
           "گیاهان را آب دادن",
-          "giahan ra ab dadan",
+          "giyāhān rā āb dādan",
           "Watering plants"
         ]
       ]
@@ -5683,32 +5683,32 @@
       "p": [
         [
           "منگنه",
-          "managanah",
+          "mangane",
           "Stapler"
         ],
         [
           "گیره کاغذ",
-          "girah kagahaz",
+          "gire-ye kāghaz",
           "Paper clip"
         ],
         [
           "پوشه",
-          "pavasahah",
+          "pushe",
           "Folder"
         ],
         [
           "ماژیک",
-          "mazahik",
+          "māzhik",
           "Marker"
         ],
         [
           "پاکت نامه",
-          "pakat namah",
+          "pākāt-e nāmeh",
           "Envelope"
         ],
         [
           "ماشین‌حساب",
-          "masahin hasab",
+          "māshin-hesāb",
           "Calculator"
         ]
       ]
@@ -5718,32 +5718,32 @@
       "p": [
         [
           "صفحه‌کلید",
-          "safahah kalid",
+          "safhe-klid",
           "Keyboard"
         ],
         [
           "ماوس",
-          "mavas",
+          "māus",
           "Mouse"
         ],
         [
           "چاپگر",
-          "cahapagar",
+          "chāpgar",
           "Printer"
         ],
         [
           "نمایشگر",
-          "namaisahagar",
+          "namāyeshgar",
           "Monitor"
         ],
         [
           "هارد دیسک",
-          "harad disak",
+          "hārd-disk",
           "Hard drive"
         ],
         [
           "شارژر",
-          "saharazahar",
+          "shārjer",
           "Charger"
         ]
       ]
@@ -5753,32 +5753,32 @@
       "p": [
         [
           "مرورگر",
-          "maravaragar",
+          "morurgar",
           "Browser"
         ],
         [
           "پیوند",
-          "pivanad",
+          "peyvand",
           "Link"
         ],
         [
           "مسیریاب",
-          "masiriab",
+          "masiryāb",
           "Router"
         ],
         [
           "شبکه",
-          "sahabakah",
+          "shabake",
           "Network"
         ],
         [
           "وای‌فای",
-          "vai fai",
+          "vāy-fāy",
           "Wi-Fi"
         ],
         [
           "موتور جست‌وجو",
-          "mavatavar jasat vajav",
+          "motor-e jost-o-ju",
           "Search engine"
         ]
       ]
@@ -5788,32 +5788,32 @@
       "p": [
         [
           "صفحه لمسی",
-          "safahah lamasi",
+          "safhe-ye lamsi",
           "Touchscreen"
         ],
         [
           "باتری",
-          "batari",
+          "bāṭeri",
           "Battery"
         ],
         [
           "تماس",
-          "tamas",
+          "tamās",
           "Call"
         ],
         [
           "مخاطب",
-          "makahatab",
+          "mokhāṭab",
           "Contact"
         ],
         [
           "آهنگ زنگ",
-          "ahanag zanag",
+          "āhang-e zang",
           "Ringtone"
         ],
         [
           "شارژ",
-          "saharazah",
+          "shārj",
           "Charge"
         ]
       ]
@@ -5823,32 +5823,32 @@
       "p": [
         [
           "صندوق ورودی",
-          "sanadavagah varavadi",
+          "sanduq-e vorudi",
           "Inbox"
         ],
         [
           "پیوست",
-          "pivasat",
+          "peivast",
           "Attachment"
         ],
         [
           "موضوع",
-          "mavazav",
+          "mozūʿ",
           "Subject"
         ],
         [
           "فرستنده",
-          "farasatanadah",
+          "ferestande",
           "Sender"
         ],
         [
           "گیرنده",
-          "giranadah",
+          "girande",
           "Recipient"
         ],
         [
           "پاسخ",
-          "pasakah",
+          "pāsokh",
           "Reply"
         ]
       ]
@@ -5858,32 +5858,32 @@
       "p": [
         [
           "پست",
-          "pasat",
+          "post",
           "Post"
         ],
         [
           "واکنش",
-          "vakanasah",
+          "vākenesh",
           "Reaction"
         ],
         [
           "پسندیدن",
-          "pasanadidan",
+          "pasandidan",
           "Like"
         ],
         [
           "دنبال‌کننده",
-          "danabal kananadah",
+          "donbāl-konande",
           "Follower"
         ],
         [
           "نمایه",
-          "namaih",
+          "namāye",
           "Profile"
         ],
         [
           "هشتگ",
-          "hasahatag",
+          "hashtag",
           "Hashtag"
         ]
       ]
@@ -5893,32 +5893,32 @@
       "p": [
         [
           "حریم خصوصی",
-          "harim kahasavasi",
+          "harim-e khosusi",
           "Privacy"
         ],
         [
           "تأیید هویت",
-          "taiid havit",
+          "taʾyid-e hoviyat",
           "Verification"
         ],
         [
           "کلاهبرداری",
-          "kalahabaradari",
+          "kolāhbardāri",
           "Fraud"
         ],
         [
           "مشکوک",
-          "masahakavak",
+          "mashkuk",
           "Suspicious"
         ],
         [
           "اتصال امن",
-          "atasal aman",
+          "etteṣāl-e amn",
           "Secure connection"
         ],
         [
           "نسخه پشتیبان",
-          "nasakahah pasahatiban",
+          "noskhe-ye poshtibān",
           "Backup"
         ]
       ]
@@ -5928,32 +5928,32 @@
       "p": [
         [
           "شاتر",
-          "sahatar",
+          "shāter",
           "Shutter"
         ],
         [
           "سه‌پایه",
-          "sah paih",
+          "se-pāye",
           "Tripod"
         ],
         [
           "فلاش",
-          "falasah",
+          "flash",
           "Flash"
         ],
         [
           "درپوش لنز",
-          "darapavasah lanaz",
+          "darpush-e lenz",
           "Lens cap"
         ],
         [
           "چهره‌نگاری",
-          "cahaharah nagari",
+          "chehre-negāri",
           "Portrait"
         ],
         [
           "چشم‌انداز",
-          "cahasaham anadaz",
+          "cheshm-andāz",
           "Landscape"
         ]
       ]
@@ -5963,32 +5963,32 @@
       "p": [
         [
           "صحنه",
-          "sahanah",
+          "sahne",
           "Scene"
         ],
         [
           "لباس",
-          "labas",
+          "lebās",
           "Costume"
         ],
         [
           "تدوین",
-          "tadavin",
+          "tadvin",
           "Editing"
         ],
         [
           "زیرنویس",
-          "ziranavis",
+          "zirnevis",
           "Subtitle"
         ],
         [
           "فیلم‌برداری",
-          "filam baradari",
+          "film-bardāri",
           "Filming"
         ],
         [
           "جلوه صوتی",
-          "jalavah savati",
+          "jelveh-ye ṣowti",
           "Sound effect"
         ]
       ]
@@ -5998,32 +5998,32 @@
       "p": [
         [
           "نمایش صحنه‌ای",
-          "namaisah sahanah ai",
+          "namāyesh-e sahne-i",
           "Stage play"
         ],
         [
           "لوازم صحنه",
-          "lavazam sahanah",
+          "lavāzem-e sahne",
           "Stage props"
         ],
         [
           "تماشاگر تئاتر",
-          "tamasahagar tayatar",
+          "tamāshāgar-e teātr",
           "Theatergoer"
         ],
         [
           "گفت‌وگو",
-          "gafat vagav",
+          "goftogu",
           "Dialogue"
         ],
         [
           "تمرین",
-          "tamarin",
+          "tamrin",
           "Rehearsal"
         ],
         [
           "بازیگری",
-          "bazigari",
+          "bāzigari",
           "Acting"
         ]
       ]
@@ -6033,32 +6033,32 @@
       "p": [
         [
           "رقصنده",
-          "ragahasanadah",
+          "raqṣande",
           "Dancer"
         ],
         [
           "اشاره دست",
-          "asaharah dasat",
+          "eshāre-ye dast",
           "Hand gesture"
         ],
         [
           "گام",
-          "gam",
+          "gām",
           "Step"
         ],
         [
           "چرخش",
-          "caharakahasah",
+          "charkhesh",
           "Spin"
         ],
         [
           "رقص‌پردازی",
-          "ragahas paradazi",
+          "raqṣ-pardāzi",
           "Choreography"
         ],
         [
           "رقص گروهی",
-          "ragahas garavahi",
+          "raqṣ-e goruh",
           "Group dance"
         ]
       ]
@@ -6068,32 +6068,32 @@
       "p": [
         [
           "زندگی‌نامه",
-          "zanadagi namah",
+          "zendegi-nāmeh",
           "Biography"
         ],
         [
           "خودزندگی‌نامه",
-          "kahavadazanadagi namah",
+          "khod-zendegi-nāmeh",
           "Autobiography"
         ],
         [
           "داستان معمایی",
-          "dasatan mamaii",
+          "dāstān-e moʿammāyi",
           "Mystery story"
         ],
         [
           "علمی‌تخیلی",
-          "lami takahili",
+          "ʿelmi-takhayoli",
           "Science fiction"
         ],
         [
           "قصه پریان",
-          "gahasah parian",
+          "ghesse-ye pariyān",
           "Fairy tale"
         ],
         [
           "سفرنامه",
-          "safaranamah",
+          "safarnāmeh",
           "Travelogue"
         ]
       ]
@@ -6103,32 +6103,32 @@
       "p": [
         [
           "خواننده",
-          "kahavananadah",
+          "khānande",
           "Reader"
         ],
         [
           "وام",
-          "vam",
+          "vām",
           "Loan"
         ],
         [
           "بازگرداندن",
-          "bazagaradanadan",
+          "bāz gardāndan",
           "Return"
         ],
         [
           "قفسه",
-          "gahafasah",
+          "ghafase",
           "Shelf"
         ],
         [
           "فهرست مطالب",
-          "faharasat matalab",
+          "fehrest-e matāleb",
           "Table of contents"
         ],
         [
           "عضویت",
-          "zavit",
+          "ʿozviyat",
           "Membership"
         ]
       ]
@@ -6138,17 +6138,17 @@
       "p": [
         [
           "شاخه فرعی رودخانه",
-          "sahakahah fari ravadakahanah",
+          "shākhe-ye farʿi-ye rudkhāne",
           "Tributary"
         ],
         [
           "کناره رود",
-          "kanarah ravad",
+          "kenāre-ye rud",
           "Riverbank"
         ],
         [
           "سرچشمه",
-          "saracahasahamah",
+          "sarcheshmeh",
           "Source"
         ],
         [
@@ -6158,12 +6158,12 @@
         ],
         [
           "دلتا",
-          "dalata",
+          "delta",
           "Delta"
         ],
         [
           "جریان",
-          "jarian",
+          "jaryān",
           "Current"
         ]
       ]
@@ -6173,32 +6173,32 @@
       "p": [
         [
           "قله",
-          "gahalah",
+          "qolle",
           "Peak"
         ],
         [
           "شیب",
-          "sahib",
+          "shib",
           "Slope"
         ],
         [
           "تنگه",
-          "tanagah",
+          "tange",
           "Gorge"
         ],
         [
           "گذرگاه کوهستانی",
-          "gazaragah kavahasatani",
+          "gozargāh-e kuhestāni",
           "Mountain pass"
         ],
         [
           "کوهپایه",
-          "kavahapaih",
+          "kuhpāye",
           "Foothill"
         ],
         [
           "یخچال طبیعی",
-          "ikahacahal tabii",
+          "yakhchāl-e tabiʿi",
           "Glacier"
         ]
       ]
@@ -6208,32 +6208,32 @@
       "p": [
         [
           "بازیافت",
-          "baziafat",
+          "bāzyāft",
           "Recycling"
         ],
         [
           "زباله",
-          "zabalah",
+          "zābele",
           "Waste"
         ],
         [
           "عاری از آلودگی",
-          "ari az alavadagi",
+          "ʿāri az āludegi",
           "Pollution-free"
         ],
         [
           "حفاظت",
-          "hafazat",
+          "hefāzat",
           "Conservation"
         ],
         [
           "جنگل‌کاری",
-          "janagal kari",
+          "jangal-kāri",
           "Afforestation"
         ],
         [
           "سازگار با محیط زیست",
-          "sazagar ba mahit zisat",
+          "sāzegār bā mohit-e zist",
           "Eco-friendly"
         ]
       ]
@@ -6243,32 +6243,32 @@
       "p": [
         [
           "برق",
-          "baragah",
+          "barq",
           "Electricity"
         ],
         [
           "انرژی خورشیدی",
-          "anarazahi kahavarasahidi",
+          "enerzhi-ye khorshidi",
           "Solar energy"
         ],
         [
           "انرژی باد",
-          "anarazahi bad",
+          "enerzhi-ye bād",
           "Wind power"
         ],
         [
           "سوخت",
-          "savakahat",
+          "sukht",
           "Fuel"
         ],
         [
           "زغال‌سنگ",
-          "zagahal sanag",
+          "zoghāl-sang",
           "Coal"
         ],
         [
           "گاز طبیعی",
-          "gaz tabii",
+          "gāz-e tabiʿi",
           "Natural gas"
         ]
       ]
@@ -6278,32 +6278,32 @@
       "p": [
         [
           "گوسفند",
-          "gavasafanad",
+          "gusfand",
           "Sheep"
         ],
         [
           "اسب",
-          "asab",
+          "asb",
           "Horse"
         ],
         [
           "خوک",
-          "kahavak",
+          "khuk",
           "Pig"
         ],
         [
           "گاومیش",
-          "gavamisah",
+          "gāv-mish",
           "Buffalo"
         ],
         [
           "خرگوش",
-          "kaharagavasah",
+          "khargush",
           "Rabbit"
         ],
         [
           "شتر",
-          "sahatar",
+          "shotor",
           "Camel"
         ]
       ]
@@ -6313,32 +6313,32 @@
       "p": [
         [
           "گاوآهن",
-          "gavahan",
+          "gāv-āhan",
           "Plough"
         ],
         [
           "داس",
-          "das",
+          "dās",
           "Sickle"
         ],
         [
           "بذرپاشی",
-          "bazarapasahi",
+          "bazr-pāshi",
           "Sowing seeds"
         ],
         [
           "علف هرز",
-          "laf haraz",
+          "ʿalaf-e harz",
           "Weeds"
         ],
         [
           "کود",
-          "kavad",
+          "kud",
           "Fertilizer"
         ],
         [
           "خرمن‌کوبی",
-          "kaharaman kavabi",
+          "kharman-kubi",
           "Threshing"
         ]
       ]
@@ -6348,32 +6348,32 @@
       "p": [
         [
           "جک‌فروت",
-          "jak faravat",
+          "jackfruit",
           "Jackfruit"
         ],
         [
           "گواوا",
-          "gavava",
+          "guāvā",
           "Guava"
         ],
         [
           "آلو جنگلی",
-          "alav janagali",
+          "ālu-ye jangali",
           "Java plum"
         ],
         [
           "تمر هندی",
-          "tamar hanadi",
+          "tamr-e hendi",
           "Tamarind"
         ],
         [
           "نارگیل",
-          "naragil",
+          "nārgi",
           "Coconut"
         ],
         [
           "پاپایا",
-          "papaia",
+          "pāpāyā",
           "Papaya"
         ]
       ]
@@ -6383,32 +6383,32 @@
       "p": [
         [
           "گل سرخ",
-          "gal sarakah",
+          "gol-e sorkh",
           "Rose"
         ],
         [
           "یاس",
-          "ias",
+          "yās",
           "Jasmine"
         ],
         [
           "نیلوفر آبی",
-          "nilavafar abi",
+          "nilufar-e ābi",
           "Water lily"
         ],
         [
           "گل همیشه‌بهار",
-          "gal hamisahah bahar",
+          "gol-e hamishe-bahār",
           "Marigold"
         ],
         [
           "آفتابگردان",
-          "afatabagaradan",
+          "āftābgardān",
           "Sunflower"
         ],
         [
           "مریم",
-          "marim",
+          "maryam",
           "Tuberose"
         ]
       ]
@@ -6418,32 +6418,32 @@
       "p": [
         [
           "قورباغه",
-          "gahavarabagahah",
+          "qurbaqeh",
           "Frog"
         ],
         [
           "مارمولک",
-          "maramavalak",
+          "mārmulak",
           "Lizard"
         ],
         [
           "آفتاب‌پرست",
-          "afatab parasat",
+          "āftāb-parast",
           "Chameleon"
         ],
         [
           "سمندر",
-          "samanadar",
+          "samandar",
           "Salamander"
         ],
         [
           "پایتون",
-          "paitavan",
+          "pāyton",
           "Python"
         ],
         [
           "بزمجه",
-          "bazamajah",
+          "bozmajeh",
           "Monitor lizard"
         ]
       ]
@@ -6453,32 +6453,32 @@
       "p": [
         [
           "مرغ",
-          "maragah",
+          "morgh",
           "Hen"
         ],
         [
           "جوجه",
-          "javajah",
+          "juje",
           "Chick"
         ],
         [
           "بوقلمون",
-          "bavagahalamavan",
+          "buqalamun",
           "Turkey"
         ],
         [
           "بلدرچین",
-          "baladaracahin",
+          "belderchin",
           "Quail"
         ],
         [
           "قو",
-          "gahav",
+          "qu",
           "Swan"
         ],
         [
           "جغد",
-          "jagahad",
+          "joghd",
           "Owl"
         ]
       ]
@@ -6488,32 +6488,32 @@
       "p": [
         [
           "موج",
-          "mavaj",
+          "mowj",
           "Wave"
         ],
         [
           "ساحل دریا",
-          "sahal daria",
+          "sāhel-e daryā",
           "Seashore"
         ],
         [
           "تپه شنی",
-          "tapah sahani",
+          "tappe-ye sheni",
           "Sand dune"
         ],
         [
           "جزر و مد",
-          "jazar v mad",
+          "jazr-o-mad",
           "Tide"
         ],
         [
           "شور",
-          "sahavar",
+          "shur",
           "Salty"
         ],
         [
           "دریایی",
-          "dariaii",
+          "daryāyi",
           "Marine"
         ]
       ]
@@ -6523,32 +6523,32 @@
       "p": [
         [
           "معده",
-          "madah",
+          "maʿde",
           "Stomach"
         ],
         [
           "روده",
-          "ravadah",
+          "rude",
           "Intestine"
         ],
         [
           "کبد",
-          "kabad",
+          "kabed",
           "Liver"
         ],
         [
           "صفرا",
-          "safara",
+          "safra",
           "Bile"
         ],
         [
           "هضم",
-          "hazam",
+          "hazm",
           "Digestion"
         ],
         [
           "گرسنگی",
-          "garasanagi",
+          "gorosnegi",
           "Hunger"
         ]
       ]
@@ -6558,32 +6558,32 @@
       "p": [
         [
           "سردرد",
-          "saradarad",
+          "sardard",
           "Headache"
         ],
         [
           "استفراغ",
-          "asatafaragah",
+          "esteferāgh",
           "Vomiting"
         ],
         [
           "سرگیجه",
-          "saragijah",
+          "sargije",
           "Dizziness"
         ],
         [
           "حساسیت",
-          "hasasit",
+          "hassāsiyat",
           "Allergy"
         ],
         [
           "تورم",
-          "tavaram",
+          "tavarrom",
           "Swelling"
         ],
         [
           "ضعف",
-          "zaf",
+          "zaʿf",
           "Weakness"
         ]
       ]
@@ -6593,32 +6593,32 @@
       "p": [
         [
           "قرص",
-          "gaharas",
+          "ghors",
           "Pill"
         ],
         [
           "پماد",
-          "pamad",
+          "marham",
           "Ointment"
         ],
         [
           "شربت",
-          "saharabat",
+          "sharbat",
           "Syrup"
         ],
         [
           "دوز",
-          "davaz",
+          "doz",
           "Dose"
         ],
         [
           "نسخه پزشکی",
-          "nasakahah pazasahaki",
+          "noskhe-ye pezeshki",
           "Prescription"
         ],
         [
           "عارضه جانبی",
-          "arazah janabi",
+          "āreze-ye jānebi",
           "Side effect"
         ]
       ]
@@ -6628,32 +6628,32 @@
       "p": [
         [
           "دندان",
-          "danadan",
+          "dandān",
           "Tooth"
         ],
         [
           "لثه",
-          "lasah",
+          "lesse",
           "Gum"
         ],
         [
           "دندان‌پزشک",
-          "danadan pazasahak",
+          "dandānpezeshk",
           "Dentist"
         ],
         [
           "خمیردندان",
-          "kahamiradanadan",
+          "khamir-dandān",
           "Toothpaste"
         ],
         [
           "نخ دندان",
-          "nakah danadan",
+          "nakh-e dandān",
           "Dental floss"
         ],
         [
           "دندان‌درد",
-          "danadan darad",
+          "dandān-dard",
           "Toothache"
         ]
       ]
@@ -6663,32 +6663,32 @@
       "p": [
         [
           "اورژانس",
-          "avarazahanas",
+          "orzhāns",
           "Emergency department"
         ],
         [
           "بخش زایمان",
-          "bakahasah zaiman",
+          "bakhsh-e zemān",
           "Maternity ward"
         ],
         [
           "جراحی",
-          "jarahi",
+          "jarāhi",
           "Surgery"
         ],
         [
           "تشخیص",
-          "tasahakahis",
+          "tashkhis",
           "Diagnosis"
         ],
         [
           "عکس‌برداری با اشعه ایکس",
-          "kas baradari ba asahah aikas",
+          "aksbardāri bā ešʿe-ye iks",
           "X-ray"
         ],
         [
           "آمبولانس",
-          "amabavalanas",
+          "ambulāns",
           "Ambulance"
         ]
       ]
@@ -6698,32 +6698,32 @@
       "p": [
         [
           "کمک‌های اولیه",
-          "kamak hai avalih",
+          "komak-hāye avvaliye",
           "First aid"
         ],
         [
           "باند",
-          "banad",
+          "bānd",
           "Bandage"
         ],
         [
           "برانکارد",
-          "baranakarad",
+          "berānkārd",
           "Stretcher"
         ],
         [
           "آتش‌نشانی",
-          "atasah nasahani",
+          "ātashneshāni",
           "Firefighting"
         ],
         [
           "امدادگر",
-          "amadadagar",
+          "emdādgār",
           "Rescuer"
         ],
         [
           "سازمان آتش‌نشانی",
-          "sazaman atasah nasahani",
+          "sāzmān-e ātashneshāni",
           "Fire service"
         ]
       ]
@@ -6733,32 +6733,32 @@
       "p": [
         [
           "دونده",
-          "davanadah",
+          "davande",
           "Runner"
         ],
         [
           "مسابقه",
-          "masabagahah",
+          "mosābeqe",
           "Race"
         ],
         [
           "مسافت",
-          "masafat",
+          "masāfat",
           "Distance"
         ],
         [
           "مانع",
-          "man",
+          "māneʿ",
           "Hurdle"
         ],
         [
           "مدال",
-          "madal",
+          "medāl",
           "Medal"
         ],
         [
           "رکورد",
-          "rakavarad",
+          "rekord",
           "Record"
         ]
       ]
@@ -6768,22 +6768,22 @@
       "p": [
         [
           "ویکت",
-          "vikat",
+          "viket",
           "Wicket"
         ],
         [
           "بت‌زن",
-          "bat zan",
+          "batsman",
           "Batter"
         ],
         [
           "توپ‌انداز",
-          "tavap anadaz",
+          "tup-andāz",
           "Bowler"
         ],
         [
           "داور",
-          "davar",
+          "dāvar",
           "Umpire"
         ],
         [
@@ -6793,7 +6793,7 @@
         ],
         [
           "اور",
-          "avar",
+          "over",
           "Over"
         ]
       ]
@@ -6803,32 +6803,32 @@
       "p": [
         [
           "دروازه‌بان",
-          "daravazah ban",
+          "darvāze-bān",
           "Goalkeeper"
         ],
         [
           "دروازه",
-          "daravazah",
+          "darvāze",
           "Goalpost"
         ],
         [
           "ضربه پنالتی",
-          "zarabah panalati",
+          "zarbe-ye penālti",
           "Penalty"
         ],
         [
           "پاس",
-          "pas",
+          "pās",
           "Pass"
         ],
         [
           "داور",
-          "davar",
+          "dāvar",
           "Referee"
         ],
         [
           "نیمه",
-          "nimah",
+          "nimeh",
           "Half"
         ]
       ]
@@ -6838,32 +6838,32 @@
       "p": [
         [
           "شطرنج",
-          "sahataranaj",
+          "shatranj",
           "Chess"
         ],
         [
           "مهره بازی",
-          "maharah bazi",
+          "mohreh-bāzi",
           "Game piece"
         ],
         [
           "تاس",
-          "tas",
+          "tās",
           "Dice"
         ],
         [
           "صفحه بازی",
-          "safahah bazi",
+          "safhe-ye bāzi",
           "Board"
         ],
         [
           "حرکت",
-          "harakat",
+          "harekat",
           "Move"
         ],
         [
           "برنده",
-          "baranadah",
+          "barande",
           "Winner"
         ]
       ]
@@ -6873,32 +6873,32 @@
       "p": [
         [
           "چرخ",
-          "caharakah",
+          "charkh",
           "Wheel"
         ],
         [
           "موتور",
-          "mavatavar",
+          "motor",
           "Engine"
         ],
         [
           "ترمز",
-          "taramaz",
+          "tarmez",
           "Brake"
         ],
         [
           "فرمان",
-          "faraman",
+          "farmān",
           "Steering wheel"
         ],
         [
           "شیشه جلو",
-          "sahisahah jalav",
+          "shishe-ye jelo",
           "Windshield"
         ],
         [
           "چراغ جلو",
-          "caharagah jalav",
+          "cherāgh-e jelo",
           "Headlight"
         ]
       ]
@@ -6908,27 +6908,27 @@
       "p": [
         [
           "ریکشا",
-          "rikasaha",
+          "rikshā",
           "Rickshaw"
         ],
         [
           "سه‌چرخه موتوری",
-          "sah caharakahah mavatavari",
+          "se-charkhe-ye motorī",
           "Auto-rickshaw"
         ],
         [
           "مترو",
-          "matarav",
+          "metro",
           "Metro rail"
         ],
         [
           "کرایه",
-          "karaih",
+          "kerāye",
           "Fare"
         ],
         [
           "ایستگاه مسافران",
-          "aisatagah masafaran",
+          "istgāh-e mosāferān",
           "Passenger shelter"
         ],
         [
@@ -6943,32 +6943,32 @@
       "p": [
         [
           "ورود ممنوع",
-          "varavad mamanav",
+          "vorud mamnuʿ",
           "No entry"
         ],
         [
           "یک‌طرفه",
-          "ik tarafah",
+          "yek-tarafe",
           "One way"
         ],
         [
           "محدودیت سرعت",
-          "mahadavadit sarat",
+          "mahdudiyat-e sorʿat",
           "Speed limit"
         ],
         [
           "تابلوی هشدار",
-          "tabalavi hasahadar",
+          "tāblo-ye hoshdār",
           "Warning sign"
         ],
         [
           "گذرگاه",
-          "gazaragah",
+          "gozargāh",
           "Crossing"
         ],
         [
           "چراغ راهنمایی",
-          "caharagah rahanamaii",
+          "cherāgh-e rāhnamāyi",
           "Traffic light"
         ]
       ]
@@ -6978,32 +6978,32 @@
       "p": [
         [
           "پذیرش",
-          "pazirasah",
+          "pazirish",
           "Check-in"
         ],
         [
           "کنترل گذرنامه",
-          "kanataral gazaranamah",
+          "kontrol-e gozārname",
           "Passport control"
         ],
         [
           "عزیمت",
-          "zimat",
+          "ʿazimat",
           "Departure"
         ],
         [
           "ورود",
-          "varavad",
+          "vorud",
           "Arrival"
         ],
         [
           "تحویل بار",
-          "tahavil bar",
+          "tahvil-e bār",
           "Baggage claim"
         ],
         [
           "بازرسی امنیتی",
-          "bazarasi amaniti",
+          "bāzrasi-ye amniyati",
           "Security check"
         ]
       ]
