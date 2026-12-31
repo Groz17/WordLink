@@ -128,6 +128,7 @@
         window.R = data.rounds;
         window.gameTitle = data.language.title;
         window.languageCode = language.code;
+        window.updateProgressUI();
         document.body.classList.toggle(
           'rtl-language',
           language.code === 'ar' || language.code === 'fa'

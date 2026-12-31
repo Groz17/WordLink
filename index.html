@@ -157,6 +157,20 @@ body: :before {
   margin-top: .3rem;
   position: relative
 }
+.progress-note {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: .85rem auto 0;
+  padding: .45rem .8rem;
+  border: 1px solid var(--bd);
+  border-radius: 999px;
+  color: var(--ok);
+  font-size: .78rem
+}
+.progress-note.error {
+  color: var(--err)
+}
 .sstats {
   display: flex;
   gap: 1.5rem;
@@ -1043,6 +1057,7 @@ body: :before {
 <div class="logo">বাংলা</div>
 <div class="stit">Bengali Link</div>
 <p class="ssub">Match Bengali words with their English meanings</p>
+<p class="progress-note" id="progressNote" role="status" aria-live="polite">Progress saves in this browser.</p>
 <div class="sstats"><div><div class="sst-v">200</div><div class="sst-l">Rounds</div></div><div><div class="sst-v">1200</div><div class="sst-l">Words</div></div></div>
 <div class="how"><h3>How to Play</h3><ol><li>The highlighted Bengali word is your current pick</li><li>Press l or Enter to confirm and move to English</li><li>Use j/k to find the match, press l or Enter to pair</li><li>Press w to save word to list, y to copy, / for Wiktionary</li><li>Press p previous, n next round</li></ol></div>
 <div class="keys">
@@ -1918,6 +1933,27 @@ function loadCurrentRound() {
 function saveCurrentRound() {
   if(!window.WordLinkProgress.save(window.languageCode, S.round)) {
     toast('Could not save current level.', 'w')
+  }
+  updateProgressUI()
+}
+function updateProgressUI() {
+  if(!window.languageCode||!R.length)return;
+  var note=$('progressNote'),
+  button=$('startBtn'),
+  progress=window.WordLinkProgress.load(window.languageCode, R.length);
+  note.classList.toggle('error', !progress.ok);
+  if(!progress.ok) {
+    note.textContent='Browser storage is unavailable; progress cannot be saved.';
+    button.textContent='Start Learning';
+    return
+  }
+  if(progress.round>0) {
+    note.textContent='Saved in this browser · Round '+(progress.round+1)+' of '+R.length;
+    button.textContent='Continue Round '+(progress.round+1)
+  }
+  else {
+    note.textContent='Progress saves in this browser.';
+    button.textContent='Start Learning'
   }
 }
 function startG(resume) {

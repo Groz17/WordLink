@@ -10,8 +10,9 @@ before serving the repository root.
 ## Progress
 
 WordLink saves the current round in browser `localStorage` separately for each
-language and resumes from that round when learning starts again. Clearing the
-browser's site data resets this progress.
+language and resumes from that round when learning starts again. The start
+screen shows the saved round and a Continue button. Clearing the browser's site
+data resets this progress.
 
 ## Translation references
 
