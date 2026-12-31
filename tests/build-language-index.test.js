@@ -39,6 +39,9 @@ test('discovers every language JSON file and generates its menu catalog', functi
   assert.deepEqual(languages.map(function (language) {
     return language.code;
   }), ['bn', 'xy']);
+  assert.deepEqual(languages.map(function (language) {
+    return language.roundCount;
+  }), [1, 1]);
   assert.deepEqual(
     JSON.parse(fs.readFileSync(outputFile, 'utf8')),
     languages

@@ -63,10 +63,12 @@ function buildLanguageIndex(dataDirectory, outputFile) {
       throw new Error('Invalid rounds in ' + filePath);
     }
 
-    return languageFields.reduce(function (item, field) {
+    const indexEntry = languageFields.reduce(function (item, field) {
       item[field] = language[field];
       return item;
     }, {});
+    indexEntry.roundCount = data.rounds.length;
+    return indexEntry;
   });
 
   fs.writeFileSync(outputFile, JSON.stringify(languages, null, 2) + '\n');

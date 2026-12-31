@@ -5,7 +5,8 @@
     "nativeName": "العربية",
     "title": "Arabic Link",
     "fontFamily": "Noto Sans Arabic",
-    "description": "Match Arabic words with their English meanings"
+    "description": "Match Arabic words with their English meanings",
+    "roundCount": 200
   },
   {
     "code": "bn",
@@ -13,7 +14,8 @@
     "nativeName": "বাংলা",
     "title": "Bengali Link",
     "fontFamily": "Noto Sans Bengali",
-    "description": "Match Bengali words with their English meanings"
+    "description": "Match Bengali words with their English meanings",
+    "roundCount": 200
   },
   {
     "code": "de",
@@ -21,7 +23,8 @@
     "nativeName": "Deutsch",
     "title": "German Link",
     "fontFamily": "Outfit",
-    "description": "Match German words with their English meanings"
+    "description": "Match German words with their English meanings",
+    "roundCount": 200
   },
   {
     "code": "es",
@@ -29,7 +32,8 @@
     "nativeName": "Español",
     "title": "Spanish Link",
     "fontFamily": "Outfit",
-    "description": "Match Spanish words with their English meanings"
+    "description": "Match Spanish words with their English meanings",
+    "roundCount": 200
   },
   {
     "code": "fa",
@@ -37,7 +41,8 @@
     "nativeName": "فارسی",
     "title": "Persian Link",
     "fontFamily": "Noto Sans Arabic",
-    "description": "Match Persian words with their English meanings"
+    "description": "Match Persian words with their English meanings",
+    "roundCount": 200
   },
   {
     "code": "fr",
@@ -45,7 +50,8 @@
     "nativeName": "Français",
     "title": "French Link",
     "fontFamily": "Outfit",
-    "description": "Match French words with their English meanings"
+    "description": "Match French words with their English meanings",
+    "roundCount": 200
   },
   {
     "code": "hi",
@@ -53,6 +59,7 @@
     "nativeName": "हिन्दी",
     "title": "Hindi Link",
     "fontFamily": "Noto Sans Devanagari",
-    "description": "Match Hindi words with their English meanings"
+    "description": "Match Hindi words with their English meanings",
+    "roundCount": 200
   }
 ]

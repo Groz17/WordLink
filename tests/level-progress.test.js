@@ -40,11 +40,11 @@ test('saves and loads a separate current round for each language', function () {
   assert.equal(progress.save('bn', 12), true);
   assert.deepEqual(
     JSON.parse(JSON.stringify(progress.load('bn', 200))),
-    { round: 12, ok: true }
+    { round: 12, ok: true, hasProgress: true }
   );
   assert.deepEqual(
     JSON.parse(JSON.stringify(progress.load('fr', 200))),
-    { round: 0, ok: true }
+    { round: 0, ok: true, hasProgress: false }
   );
 });
 
@@ -59,12 +59,12 @@ test('ignores saved rounds outside the current language data', function () {
 
   assert.deepEqual(
     JSON.parse(JSON.stringify(progress.load('bn', 200))),
-    { round: 0, ok: true }
+    { round: 0, ok: true, hasProgress: false }
   );
   saved = '';
   assert.deepEqual(
     JSON.parse(JSON.stringify(progress.load('bn', 200))),
-    { round: 0, ok: true }
+    { round: 0, ok: true, hasProgress: false }
   );
 });
 
@@ -80,7 +80,7 @@ test('reports when browser storage is unavailable', function () {
 
   assert.deepEqual(
     JSON.parse(JSON.stringify(progress.load('bn', 200))),
-    { round: 0, ok: false }
+    { round: 0, ok: false, hasProgress: false }
   );
   assert.equal(progress.save('bn', 12), false);
 });
