@@ -1942,6 +1942,9 @@ function saveCurrentRound() {
   if(!window.WordLinkProgress.save(window.languageCode, S.round)) {
     toast('Could not save current level.', 'w')
   }
+  else if(window.refreshLanguageProgress) {
+    window.refreshLanguageProgress(window.languageCode)
+  }
   updateProgressUI()
 }
 function updateProgressUI() {

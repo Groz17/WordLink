@@ -11,10 +11,12 @@ before serving the repository root.
 
 WordLink saves the current round in browser `localStorage` separately for each
 language and resumes from that round when learning starts again. Completed
-rounds are tracked separately, and each rectangular language card fills from
-the bottom with a wave showing the completed-round percentage. The card count
-and fill update as rounds are completed. The start screen shows the saved round
-and a Continue button. Clearing the browser's site data resets this progress.
+rounds are tracked separately. Each rectangular language card fills from the
+bottom with a wave showing the highest round reached, including the saved
+current round. The card count and fill refresh as rounds are reached and when
+localStorage changes in another tab or while the landing page is open. The
+start screen shows the saved round and a Continue button. Clearing the browser's
+site data resets this progress.
 
 ## Translation references
 

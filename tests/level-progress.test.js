@@ -177,11 +177,15 @@ test('shows the saved round and a continue action on the start screen', function
   assert.equal(elements.progressNote.classList.error, false);
 });
 
-test('shows the completed-round percentage in the language card label', function () {
+test('shows the highest reached round in the language card label', function () {
   const helper = fs.readFileSync(
     path.join(__dirname, '..', 'language-menu.js'),
     'utf8'
   ).match(/function updateLanguageProgress\(button, progress, language\) \{[\s\S]*?\n  \}/)[0];
+  const values = new Map([
+    ['wordlink.currentRound.fa', '130'],
+    ['wordlink.completedRounds.fa', '[]']
+  ]);
   const button = {
     attributes: {},
     setAttribute: function (name, value) {
@@ -191,13 +195,14 @@ test('shows the completed-round percentage in the language card label', function
   const progress = {};
   const context = {
     window: {
-      WordLinkProgress: {
-        loadCompleted: function (languageCode, roundCount) {
-          assert.equal(languageCode, 'bn');
-          assert.equal(roundCount, 200);
-          return { rounds: [1, 7], ok: true };
+      WordLinkProgress: createProgress({
+        getItem: function (key) {
+          return values.has(key) ? values.get(key) : null;
+        },
+        setItem: function (key, value) {
+          values.set(key, value);
         }
-      }
+      })
     }
   };
 
@@ -206,18 +211,18 @@ test('shows the completed-round percentage in the language card label', function
     Object.assign(context, {
       button: button,
       progress: progress,
-      language: { code: 'bn', name: 'Bengali', roundCount: 200 }
+      language: { code: 'fa', name: 'Persian', roundCount: 200 }
     })
   );
 
-  assert.equal(progress.textContent, '1% · 2 / 200 rounds');
+  assert.equal(progress.textContent, '66% · 131 / 200 rounds reached');
   assert.equal(
     button.attributes['aria-label'],
-    'Bengali, 2 of 200 rounds completed, 1 percent'
+    'Persian, 131 of 200 rounds reached, 66 percent'
   );
 });
 
-test('refreshes the language card count and fill from completed rounds', function () {
+test('refreshes the language card count and fill from reached rounds', function () {
   const helper = fs.readFileSync(
     path.join(__dirname, '..', 'language-menu.js'),
     'utf8'
@@ -240,8 +245,8 @@ test('refreshes the language card count and fill from completed rounds', functio
       assert.equal(button, choice.button);
       assert.equal(progress, choice.progress);
       assert.equal(language, choice.language);
-      progress.textContent = '10% · 20 / 200 rounds';
-      return { rounds: Array(20), ok: true };
+      progress.textContent = '10% · 20 / 200 rounds reached';
+      return { rounds: [19], reachedCount: 20, ok: true };
     }
   };
 
@@ -252,18 +257,76 @@ test('refreshes the language card count and fill from completed rounds', functio
     ),
     true
   );
-  assert.equal(choice.progress.textContent, '10% · 20 / 200 rounds');
+  assert.equal(choice.progress.textContent, '10% · 20 / 200 rounds reached');
   assert.equal(choice.fill.style.height, '10%');
   assert.equal(choice.button.classList['wl-choice-empty'], false);
 });
 
-test('fills the rectangular language card to the completed-round level', function () {
+test('refreshes the language card when the current-round storage key changes', function () {
   const helper = fs.readFileSync(
     path.join(__dirname, '..', 'language-menu.js'),
     'utf8'
-  ).match(/function createLiquidFill\(language, completedRounds\) \{[\s\S]*?\n  \}/)[0];
+  ).match(/function refreshLanguageProgressForStorageKey\(key\) \{[\s\S]*?\n  \}/)[0];
+  const refreshed = [];
+  const context = {
+    refreshAllLanguageProgress: function () {
+      refreshed.push('all');
+    },
+    refreshLanguageProgress: function (languageCode) {
+      refreshed.push(languageCode);
+    }
+  };
+
+  vm.runInNewContext(
+    helper + '\nrefreshLanguageProgressForStorageKey("wordlink.currentRound.fa");',
+    context
+  );
+  vm.runInNewContext(
+    helper + '\nrefreshLanguageProgressForStorageKey(null);',
+    context
+  );
+
+  assert.deepEqual(refreshed, ['fa', 'all']);
+});
+
+test('refreshes language cards from localStorage while the landing menu is visible', function () {
+  const helper = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  ).match(/function refreshVisibleLanguageProgress\(\) \{[\s\S]*?\n  \}/)[0];
+  let refreshCount = 0;
+  let menuHidden = false;
+  const context = {
+    menu: {
+      classList: {
+        contains: function (name) {
+          assert.equal(name, 'hid');
+          return menuHidden;
+        }
+      }
+    },
+    refreshAllLanguageProgress: function () {
+      refreshCount++;
+    }
+  };
+  const refreshVisible = vm.runInNewContext(
+    helper + '\nrefreshVisibleLanguageProgress;',
+    context
+  );
+
+  refreshVisible();
+  menuHidden = true;
+  refreshVisible();
+  assert.equal(refreshCount, 1);
+});
+
+test('fills the rectangular language card to the reached-round level', function () {
+  const helper = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  ).match(/function createLiquidFill\(language, reachedRounds\) \{[\s\S]*?\n  \}/)[0];
   const fill = vm.runInNewContext(
-    helper + '\ncreateLiquidFill(language, completedRounds);',
+    helper + '\ncreateLiquidFill(language, reachedRounds);',
     {
       document: {
         createElement: function (name) {
@@ -278,7 +341,7 @@ test('fills the rectangular language card to the completed-round level', functio
         }
       },
       language: { code: 'bn', roundCount: 200 },
-      completedRounds: 50
+      reachedRounds: 50
     }
   );
 

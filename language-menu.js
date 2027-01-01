@@ -57,31 +57,38 @@
   status.textContent = 'Loading languages…';
 
   function updateLanguageProgress(button, progress, language) {
+    var current = window.WordLinkProgress.load(
+      language.code,
+      language.roundCount
+    );
     var completed = window.WordLinkProgress.loadCompleted(
       language.code,
       language.roundCount
     );
-    if (!completed.ok) {
+    if (!current.ok || !completed.ok) {
       progress.textContent = 'Progress unavailable';
       button.setAttribute('aria-label', language.name + ', progress unavailable');
-      return completed
+      return { rounds: [], reachedCount: 0, ok: false }
     }
 
-    var completedCount = completed.rounds.length;
-    var percent = Math.round(completedCount / language.roundCount * 100);
-    progress.textContent = percent + '% · ' + completedCount + ' / ' +
-      language.roundCount + ' rounds';
+    var reachedCount = current.hasProgress ? current.round + 1 : 0;
+    completed.rounds.forEach(function (round) {
+      reachedCount = Math.max(reachedCount, round + 1);
+    });
+    var percent = Math.round(reachedCount / language.roundCount * 100);
+    progress.textContent = percent + '% · ' + reachedCount + ' / ' +
+      language.roundCount + ' rounds reached';
     button.setAttribute(
       'aria-label',
-      language.name + ', ' + completedCount + ' of ' + language.roundCount +
-        ' rounds completed, ' + percent + ' percent'
+      language.name + ', ' + reachedCount + ' of ' + language.roundCount +
+        ' rounds reached, ' + percent + ' percent'
     );
-    return completed
+    return { rounds: completed.rounds, reachedCount: reachedCount, ok: true }
   }
 
-  function createLiquidFill(language, completedRounds) {
+  function createLiquidFill(language, reachedRounds) {
     var fill = document.createElement('span');
-    var ratio = completedRounds / language.roundCount;
+    var ratio = reachedRounds / language.roundCount;
     var percent = Math.round(ratio * 100);
     fill.className = 'wl-liquid-fill';
     fill.setAttribute('aria-hidden', 'true');
@@ -129,18 +136,47 @@
       choice.progress,
       choice.language
     );
-    var completedCount = completed.ok ? completed.rounds.length : 0;
     choice.button.classList.toggle(
       'wl-choice-empty',
-      !completed.ok || completedCount === 0
+      !completed.ok || completed.reachedCount === 0
     );
     choice.fill.style.height = Math.round(
-      completedCount / choice.language.roundCount * 100
+      completed.reachedCount / choice.language.roundCount * 100
     ) + '%';
     return completed.ok;
   }
 
+  function refreshAllLanguageProgress() {
+    Object.keys(languageChoices).forEach(refreshLanguageProgress);
+  }
+
+  function refreshVisibleLanguageProgress() {
+    if (!menu.classList.contains('hid')) refreshAllLanguageProgress();
+  }
+
+  function refreshLanguageProgressForStorageKey(key) {
+    if (key === null) {
+      refreshAllLanguageProgress();
+      return;
+    }
+
+    var prefixes = ['wordlink.currentRound.', 'wordlink.completedRounds.'];
+    prefixes.forEach(function (prefix) {
+      if (key.indexOf(prefix) === 0) {
+        refreshLanguageProgress(key.slice(prefix.length));
+      }
+    });
+  }
+
   window.refreshLanguageProgress = refreshLanguageProgress;
+  window.addEventListener('storage', function (event) {
+    refreshLanguageProgressForStorageKey(event.key);
+  });
+  window.addEventListener('focus', refreshAllLanguageProgress);
+  window.setInterval(refreshVisibleLanguageProgress, 1000);
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) refreshAllLanguageProgress();
+  });
 
   box.append(logo, heading, subtitle, choices, status);
   menu.appendChild(box);
