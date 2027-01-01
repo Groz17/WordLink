@@ -24,8 +24,6 @@
     '@media(prefers-reduced-motion:reduce){.wl-liquid-fill,.wl-liquid-fill::before,.wl-liquid-fill::after{animation:none;transition:none}}',
     '.wl-native{font-size:1.4rem;font-weight:700;color:var(--acc)}',
     '.wl-name{font-size:.9rem;font-weight:600}',
-    '.wl-progress{color:var(--txm);font-size:.72rem}',
-    '.wl-progress-empty{color:var(--txm)}',
     '.wl-status{min-height:1.4em;margin:.8rem 0 0;color:var(--txm);font-size:.85rem}'
   ].join('');
   document.head.appendChild(style);
@@ -56,7 +54,7 @@
   status.setAttribute('aria-live', 'polite');
   status.textContent = 'Loading languages…';
 
-  function updateLanguageProgress(button, progress, language) {
+  function updateLanguageProgress(button, language) {
     var current = window.WordLinkProgress.load(
       language.code,
       language.roundCount
@@ -66,7 +64,6 @@
       language.roundCount
     );
     if (!current.ok || !completed.ok) {
-      progress.textContent = 'Progress unavailable';
       button.setAttribute('aria-label', language.name + ', progress unavailable');
       return { rounds: [], reachedCount: 0, ok: false }
     }
@@ -76,8 +73,6 @@
       reachedCount = Math.max(reachedCount, round + 1);
     });
     var percent = Math.round(reachedCount / language.roundCount * 100);
-    progress.textContent = percent + '% · ' + reachedCount + ' / ' +
-      language.roundCount + ' rounds reached';
     button.setAttribute(
       'aria-label',
       language.name + ', ' + reachedCount + ' of ' + language.roundCount +
@@ -100,7 +95,6 @@
     var button = document.createElement('button');
     var nativeName = document.createElement('span');
     var name = document.createElement('span');
-    var progress = document.createElement('span');
     var content = document.createElement('span');
     button.className = 'wl-choice';
     button.type = 'button';
@@ -109,16 +103,14 @@
     nativeName.textContent = language.nativeName;
     name.className = 'wl-name';
     name.textContent = language.name;
-    progress.className = 'wl-progress';
     content.className = 'wl-choice-content';
-    content.append(nativeName, name, progress);
+    content.append(nativeName, name);
     var fill = createLiquidFill(language, 0);
     button.append(fill, content);
     languageChoices[language.code] = {
       button: button,
       fill: fill,
-      language: language,
-      progress: progress
+      language: language
     };
     refreshLanguageProgress(language.code);
     button.addEventListener('click', function () {
@@ -133,7 +125,6 @@
 
     var completed = updateLanguageProgress(
       choice.button,
-      choice.progress,
       choice.language
     );
     choice.button.classList.toggle(

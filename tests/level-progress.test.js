@@ -177,11 +177,11 @@ test('shows the saved round and a continue action on the start screen', function
   assert.equal(elements.progressNote.classList.error, false);
 });
 
-test('shows the highest reached round in the language card label', function () {
+test('exposes the highest reached round accessibly without duplicating the visual fill', function () {
   const helper = fs.readFileSync(
     path.join(__dirname, '..', 'language-menu.js'),
     'utf8'
-  ).match(/function updateLanguageProgress\(button, progress, language\) \{[\s\S]*?\n  \}/)[0];
+  ).match(/function updateLanguageProgress\(button, language\) \{[\s\S]*?\n  \}/)[0];
   const values = new Map([
     ['wordlink.currentRound.fa', '130'],
     ['wordlink.completedRounds.fa', '[]']
@@ -192,7 +192,6 @@ test('shows the highest reached round in the language card label', function () {
       this.attributes[name] = value;
     }
   };
-  const progress = {};
   const context = {
     window: {
       WordLinkProgress: createProgress({
@@ -207,22 +206,20 @@ test('shows the highest reached round in the language card label', function () {
   };
 
   vm.runInNewContext(
-    helper + '\nupdateLanguageProgress(button, progress, language);',
+    helper + '\nupdateLanguageProgress(button, language);',
     Object.assign(context, {
       button: button,
-      progress: progress,
       language: { code: 'fa', name: 'Persian', roundCount: 200 }
     })
   );
 
-  assert.equal(progress.textContent, '66% · 131 / 200 rounds reached');
   assert.equal(
     button.attributes['aria-label'],
     'Persian, 131 of 200 rounds reached, 66 percent'
   );
 });
 
-test('refreshes the language card count and fill from reached rounds', function () {
+test('refreshes the language card fill from reached rounds', function () {
   const helper = fs.readFileSync(
     path.join(__dirname, '..', 'language-menu.js'),
     'utf8'
@@ -236,16 +233,13 @@ test('refreshes the language card count and fill from reached rounds', function 
       }
     },
     fill: { style: {} },
-    language: { code: 'bn', roundCount: 200 },
-    progress: {}
+    language: { code: 'bn', roundCount: 200 }
   };
   const context = {
     languageChoices: { bn: choice },
-    updateLanguageProgress: function (button, progress, language) {
+    updateLanguageProgress: function (button, language) {
       assert.equal(button, choice.button);
-      assert.equal(progress, choice.progress);
       assert.equal(language, choice.language);
-      progress.textContent = '10% · 20 / 200 rounds reached';
       return { rounds: [19], reachedCount: 20, ok: true };
     }
   };
@@ -257,7 +251,6 @@ test('refreshes the language card count and fill from reached rounds', function 
     ),
     true
   );
-  assert.equal(choice.progress.textContent, '10% · 20 / 200 rounds reached');
   assert.equal(choice.fill.style.height, '10%');
   assert.equal(choice.button.classList['wl-choice-empty'], false);
 });
