@@ -142,28 +142,13 @@ test('shows the saved round and a continue action on the start screen', function
   assert.equal(elements.progressNote.classList.error, false);
 });
 
-test('fills the language card by completed rounds, not current round', function () {
+test('shows the completed-round percentage in the language card label', function () {
   const helper = fs.readFileSync(
     path.join(__dirname, '..', 'language-menu.js'),
     'utf8'
   ).match(/function updateLanguageProgress\(button, progress, language\) \{[\s\S]*?\n  \}/)[0];
   const button = {
-    style: {
-      setProperty: function (name, value) {
-        this[name] = value;
-      }
-    },
     attributes: {},
-    classes: new Set(),
-    classList: {
-      add: function (name) {
-        button.classes.add(name);
-      },
-      toggle: function (name, enabled) {
-        if (enabled) button.classes.add(name);
-        else button.classes.delete(name);
-      }
-    },
     setAttribute: function (name, value) {
       this.attributes[name] = value;
     }
@@ -190,13 +175,56 @@ test('fills the language card by completed rounds, not current round', function 
     })
   );
 
-  assert.equal(button.style['--progress'], '1%');
-  assert.equal(progress.textContent, '2 / 200 rounds');
+  assert.equal(progress.textContent, '1% · 2 / 200 rounds');
   assert.equal(
     button.attributes['aria-label'],
     'Bengali, 2 of 200 rounds completed, 1 percent'
   );
-  assert.equal(button.classes.has('wl-choice-empty'), false);
+});
+
+test('builds a clipped circular liquid fill at the completed-round level', function () {
+  const helper = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  ).match(/function createLiquidBadge\(language, completedRounds\) \{[\s\S]*?\n  \}/)[0];
+  const context = {
+    document: {
+      createElementNS: function (namespace, name) {
+        return {
+          namespace: namespace,
+          name: name,
+          attributes: {},
+          children: [],
+          setAttribute: function (key, value) {
+            this.attributes[key] = value;
+          },
+          appendChild: function (child) {
+            this.children.push(child);
+          },
+          append: function () {
+            this.children.push.apply(this.children, arguments);
+          }
+        };
+      }
+    }
+  };
+  const badge = vm.runInNewContext(
+    helper + '\ncreateLiquidBadge(language, completedRounds);',
+    Object.assign(context, {
+      language: { code: 'bn', roundCount: 200 },
+      completedRounds: 50
+    })
+  );
+
+  assert.equal(badge.name, 'svg');
+  assert.equal(badge.attributes.viewBox, '0 0 100 100');
+  const clip = badge.children[0];
+  const liquid = badge.children[1];
+  const outline = badge.children[2];
+  const water = liquid.children[1];
+  assert.equal(clip.attributes.clipPathUnits, 'userSpaceOnUse');
+  assert.match(water.attributes.d, /Q -50 70 0 75/);
+  assert.equal(outline.attributes.r, '47');
 });
 
 test('explains when browser storage is unavailable', function () {
