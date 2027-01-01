@@ -9,17 +9,18 @@
   style.textContent = [
     '#languageMenu .sbox{width:min(620px,calc(100% - 2rem));}',
     '.wl-options{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.8rem;margin-top:1.5rem}',
-    '.wl-choice{display:flex;min-height:188px;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding:1rem .7rem;border:1px solid var(--bd);border-radius:14px;background:rgba(255,255,255,.03);color:var(--tx);font:inherit;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}',
-    '.wl-choice:hover,.wl-choice:focus-visible{background:rgba(232,184,75,.06);border-color:var(--acc);transform:translateY(-2px);outline:none}',
+    '.wl-choice{position:relative;isolation:isolate;display:flex;min-height:188px;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;overflow:hidden;padding:1rem .7rem;border:1px solid var(--bd);border-radius:14px;background:rgba(255,255,255,.03);color:var(--tx);font:inherit;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}',
+    '.wl-choice:hover,.wl-choice:focus-visible{border-color:var(--acc);transform:translateY(-2px);outline:none}',
     '.wl-choice:disabled{cursor:wait;opacity:.65}',
-    '.wl-liquid-badge{display:block;width:76px;height:76px;overflow:visible}',
-    '.wl-liquid-base{fill:rgba(255,255,255,.035)}',
-    '.wl-liquid-water{fill:rgba(45,212,191,.42)}',
-    '.wl-liquid-wave{fill:rgba(45,212,191,.5);animation:wl-liquid-wave 5s linear infinite}',
-    '.wl-liquid-outline{fill:none;stroke:var(--tx);stroke-opacity:.8;stroke-width:2}',
-    '@keyframes wl-liquid-wave{to{transform:translateX(-100px)}}',
-    '@media(prefers-reduced-motion:reduce){.wl-liquid-wave{animation:none}}',
-    '.wl-choice-content{display:flex;flex-direction:column;align-items:center;gap:.2rem}',
+    '.wl-choice-content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:.35rem}',
+    '.wl-liquid-fill{position:absolute;z-index:0;right:0;bottom:0;left:0;height:var(--progress);background:rgba(45,212,191,.16);transition:height .8s cubic-bezier(.2,.8,.2,1)}',
+    '.wl-liquid-fill::before,.wl-liquid-fill::after{position:absolute;right:-50%;left:-50%;height:20px;border-radius:45%;content:""}',
+    '.wl-liquid-fill::before{top:-10px;background:rgba(45,212,191,.28);animation:wl-liquid-wave 6s linear infinite}',
+    '.wl-liquid-fill::after{top:-7px;background:rgba(45,212,191,.16);animation:wl-liquid-wave 9s linear infinite reverse}',
+    '.wl-choice-empty .wl-liquid-fill{display:none}',
+    '.wl-choice-empty .wl-liquid-fill{display:none}',
+    '@keyframes wl-liquid-wave{to{transform:translateX(50%)}}',
+    '@media(prefers-reduced-motion:reduce){.wl-liquid-fill,.wl-liquid-fill::before,.wl-liquid-fill::after{animation:none;transition:none}}',
     '.wl-native{font-size:1.4rem;font-weight:700;color:var(--acc)}',
     '.wl-name{font-size:.9rem;font-weight:600}',
     '.wl-progress{color:var(--txm);font-size:.72rem}',
@@ -77,55 +78,14 @@
     return completed
   }
 
-  function createLiquidBadge(language, completedRounds) {
-    var svgNamespace = 'http://www.w3.org/2000/svg';
-    var svg = document.createElementNS(svgNamespace, 'svg');
-    var clip = document.createElementNS(svgNamespace, 'clipPath');
-    var clipCircle = document.createElementNS(svgNamespace, 'circle');
-    var liquid = document.createElementNS(svgNamespace, 'g');
-    var background = document.createElementNS(svgNamespace, 'circle');
-    var water = document.createElementNS(svgNamespace, 'path');
-    var wave = document.createElementNS(svgNamespace, 'path');
-    var outline = document.createElementNS(svgNamespace, 'circle');
-    var clipId = 'wl-liquid-' + language.code;
+  function createLiquidFill(language, completedRounds) {
+    var fill = document.createElement('span');
     var ratio = completedRounds / language.roundCount;
-    var level = 100 - ratio * 100;
-
-    svg.setAttribute('viewBox', '0 0 100 100');
-    svg.setAttribute('class', 'wl-liquid-badge');
-    svg.setAttribute('aria-hidden', 'true');
-    clip.setAttribute('id', clipId);
-    clip.setAttribute('clipPathUnits', 'userSpaceOnUse');
-    clipCircle.setAttribute('cx', '50');
-    clipCircle.setAttribute('cy', '50');
-    clipCircle.setAttribute('r', '47');
-    clip.appendChild(clipCircle);
-    liquid.setAttribute('clip-path', 'url(#' + clipId + ')');
-
-    background.setAttribute('cx', '50');
-    background.setAttribute('cy', '50');
-    background.setAttribute('r', '47');
-    background.setAttribute('class', 'wl-liquid-base');
-
-    var surface = Math.max(2, Math.min(98, level));
-    var path = completedRounds === 0
-      ? 'M 0 100 H 100 V 100 Z'
-      : 'M -100 ' + surface +
-      ' Q -50 ' + (surface - 5) + ' 0 ' + surface +
-      ' T 100 ' + surface + ' T 200 ' + surface +
-      ' T 300 ' + surface + ' L 300 100 H -100 Z';
-    water.setAttribute('d', path);
-    water.setAttribute('class', 'wl-liquid-water');
-    wave.setAttribute('d', path);
-    wave.setAttribute('class', 'wl-liquid-wave');
-    outline.setAttribute('cx', '50');
-    outline.setAttribute('cy', '50');
-    outline.setAttribute('r', '47');
-    outline.setAttribute('class', 'wl-liquid-outline');
-
-    liquid.append(background, water, wave);
-    svg.append(clip, liquid, outline);
-    return svg
+    var percent = Math.round(ratio * 100);
+    fill.className = 'wl-liquid-fill';
+    fill.setAttribute('aria-hidden', 'true');
+    fill.style.height = percent + '%';
+    return fill
   }
 
   function addLanguageChoice(language) {
@@ -133,6 +93,7 @@
     var nativeName = document.createElement('span');
     var name = document.createElement('span');
     var progress = document.createElement('span');
+    var content = document.createElement('span');
     button.className = 'wl-choice';
     button.type = 'button';
     button.dataset.language = language.code;
@@ -142,10 +103,16 @@
     name.textContent = language.name;
     progress.className = 'wl-progress';
     var completed = updateLanguageProgress(button, progress, language);
-    button.append(createLiquidBadge(
+    content.className = 'wl-choice-content';
+    content.append(nativeName, name, progress);
+    button.classList.toggle(
+      'wl-choice-empty',
+      !completed.ok || completed.rounds.length === 0
+    );
+    button.append(createLiquidFill(
       language,
       completed.ok ? completed.rounds.length : 0
-    ), nativeName, name, progress);
+    ), content);
     button.addEventListener('click', function () {
       selectLanguage(language, button);
     });

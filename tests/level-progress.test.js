@@ -182,51 +182,77 @@ test('shows the completed-round percentage in the language card label', function
   );
 });
 
-test('builds a clipped circular liquid fill at the completed-round level', function () {
+test('fills the rectangular language card to the completed-round level', function () {
   const helper = fs.readFileSync(
     path.join(__dirname, '..', 'language-menu.js'),
     'utf8'
-  ).match(/function createLiquidBadge\(language, completedRounds\) \{[\s\S]*?\n  \}/)[0];
-  const context = {
-    document: {
-      createElementNS: function (namespace, name) {
-        return {
-          namespace: namespace,
-          name: name,
-          attributes: {},
-          children: [],
-          setAttribute: function (key, value) {
-            this.attributes[key] = value;
-          },
-          appendChild: function (child) {
-            this.children.push(child);
-          },
-          append: function () {
-            this.children.push.apply(this.children, arguments);
-          }
-        };
-      }
-    }
-  };
-  const badge = vm.runInNewContext(
-    helper + '\ncreateLiquidBadge(language, completedRounds);',
-    Object.assign(context, {
+  ).match(/function createLiquidFill\(language, completedRounds\) \{[\s\S]*?\n  \}/)[0];
+  const fill = vm.runInNewContext(
+    helper + '\ncreateLiquidFill(language, completedRounds);',
+    {
+      document: {
+        createElement: function (name) {
+          return {
+            name: name,
+            attributes: {},
+            style: {},
+            setAttribute: function (key, value) {
+              this.attributes[key] = value;
+            }
+          };
+        }
+      },
       language: { code: 'bn', roundCount: 200 },
       completedRounds: 50
-    })
+    }
   );
 
-  assert.equal(badge.name, 'svg');
-  assert.equal(badge.attributes.viewBox, '0 0 100 100');
-  const clip = badge.children[0];
-  const liquid = badge.children[1];
-  const outline = badge.children[2];
-  const water = liquid.children[1];
-  assert.equal(clip.attributes.clipPathUnits, 'userSpaceOnUse');
-  assert.match(water.attributes.d, /Q -50 70 0 75/);
-  assert.equal(outline.attributes.r, '47');
+  assert.equal(fill.name, 'span');
+  assert.equal(fill.className, 'wl-liquid-fill');
+  assert.equal(fill.attributes['aria-hidden'], 'true');
+  assert.equal(fill.style.height, '25%');
 });
 
+test('uses a rectangular card container with a wavy liquid surface', function () {
+  const languageMenu = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  );
+  const cardStyles = languageMenu.match(/'\.wl-choice\{[^']+'/)[0];
+  const waveStyles = languageMenu.match(/'\.wl-liquid-fill::before,[^']+'/)[0];
+
+  assert.match(cardStyles, /overflow:hidden/);
+  assert.match(cardStyles, /border-radius:14px/);
+  assert.match(waveStyles, /border-radius:45%/);
+  assert.doesNotMatch(languageMenu, /wl-liquid-badge|createLiquidBadge/);
+});
+
+test('language content stays above the liquid fill', function () {
+  const languageMenu = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  );
+  const contentStyles = languageMenu.match(/'\.wl-choice-content\{[^']+'/)[0];
+  const liquidStyles = languageMenu.match(/'\.wl-liquid-fill\{[^']+'/)[0];
+
+  assert.match(contentStyles, /z-index:1/);
+  assert.match(liquidStyles, /z-index:0/);
+});
+
+test('respects reduced motion for the rectangular liquid wave', function () {
+  const languageMenu = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  );
+  const reducedMotionStyles = languageMenu.match(
+    /'@media\(prefers-reduced-motion:reduce\)\{[^']+'/
+  )[0];
+
+  assert.match(reducedMotionStyles, /wl-liquid-fill/);
+  assert.match(reducedMotionStyles, /animation:none/);
+});
+
+/* Old circular badge tests are intentionally replaced by rectangle-fill checks. */
 test('explains when browser storage is unavailable', function () {
   const elements = {
     progressNote: {
