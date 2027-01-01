@@ -15,6 +15,9 @@ const gameHtml = fs.readFileSync(
 const progressUiSource = gameHtml.match(
   /function updateProgressUI\(\) \{[\s\S]*?\n\}/
 )[0];
+const saveRoundSource = gameHtml.match(
+  /function saveRS\(\) \{[\s\S]*?\n\}/
+)[0];
 
 function createProgress(storage) {
   const context = {
@@ -110,6 +113,38 @@ test('tracks completed rounds once per language', function () {
   assert.equal(progress.markCompleted('bn', 200, 200), false);
 });
 
+test('refreshes the landing-page progress when a round is completed', function () {
+  let refreshedLanguage;
+  const context = {
+    S: {
+      round: 4,
+      rStates: [],
+      matched: new Set([0]),
+      rAtt: 6,
+      rCor: 6,
+      done: new Set()
+    },
+    R: [{ p: [] }, { p: [] }, { p: [] }, { p: [] }, { p: [{}] }],
+    window: {
+      languageCode: 'bn',
+      WordLinkProgress: {
+        markCompleted: function (languageCode, round, roundCount) {
+          assert.equal(languageCode, 'bn');
+          assert.equal(round, 4);
+          assert.equal(roundCount, 5);
+          return true;
+        }
+      },
+      refreshLanguageProgress: function (languageCode) {
+        refreshedLanguage = languageCode;
+      }
+    }
+  };
+
+  vm.runInNewContext(saveRoundSource + '\nsaveRS();', context);
+  assert.equal(refreshedLanguage, 'bn');
+});
+
 test('shows the saved round and a continue action on the start screen', function () {
   const elements = {
     progressNote: {
@@ -180,6 +215,46 @@ test('shows the completed-round percentage in the language card label', function
     button.attributes['aria-label'],
     'Bengali, 2 of 200 rounds completed, 1 percent'
   );
+});
+
+test('refreshes the language card count and fill from completed rounds', function () {
+  const helper = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  ).match(/function refreshLanguageProgress\(languageCode\) \{[\s\S]*?\n  \}/)[0];
+  const choice = {
+    button: {
+      classList: {
+        toggle: function (name, enabled) {
+          this[name] = enabled;
+        }
+      }
+    },
+    fill: { style: {} },
+    language: { code: 'bn', roundCount: 200 },
+    progress: {}
+  };
+  const context = {
+    languageChoices: { bn: choice },
+    updateLanguageProgress: function (button, progress, language) {
+      assert.equal(button, choice.button);
+      assert.equal(progress, choice.progress);
+      assert.equal(language, choice.language);
+      progress.textContent = '10% · 20 / 200 rounds';
+      return { rounds: Array(20), ok: true };
+    }
+  };
+
+  assert.equal(
+    vm.runInNewContext(
+      helper + '\nrefreshLanguageProgress("bn");',
+      context
+    ),
+    true
+  );
+  assert.equal(choice.progress.textContent, '10% · 20 / 200 rounds');
+  assert.equal(choice.fill.style.height, '10%');
+  assert.equal(choice.button.classList['wl-choice-empty'], false);
 });
 
 test('fills the rectangular language card to the completed-round level', function () {

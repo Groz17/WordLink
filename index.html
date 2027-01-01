@@ -1513,6 +1513,9 @@ function saveRS() {
     if(!window.WordLinkProgress.markCompleted(window.languageCode, S.round, R.length)) {
       toast('Could not save completed round.', 'w')
     }
+    else if(window.refreshLanguageProgress) {
+      window.refreshLanguageProgress(window.languageCode)
+    }
   }
   else S.done.delete(S.round)
 }

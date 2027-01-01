@@ -5,6 +5,7 @@
   var choices = document.createElement('div');
   var status = document.createElement('p');
   var style = document.createElement('style');
+  var languageChoices = Object.create(null);
 
   style.textContent = [
     '#languageMenu .sbox{width:min(620px,calc(100% - 2rem));}',
@@ -102,22 +103,44 @@
     name.className = 'wl-name';
     name.textContent = language.name;
     progress.className = 'wl-progress';
-    var completed = updateLanguageProgress(button, progress, language);
     content.className = 'wl-choice-content';
     content.append(nativeName, name, progress);
-    button.classList.toggle(
-      'wl-choice-empty',
-      !completed.ok || completed.rounds.length === 0
-    );
-    button.append(createLiquidFill(
-      language,
-      completed.ok ? completed.rounds.length : 0
-    ), content);
+    var fill = createLiquidFill(language, 0);
+    button.append(fill, content);
+    languageChoices[language.code] = {
+      button: button,
+      fill: fill,
+      language: language,
+      progress: progress
+    };
+    refreshLanguageProgress(language.code);
     button.addEventListener('click', function () {
       selectLanguage(language, button);
     });
     choices.appendChild(button);
   }
+
+  function refreshLanguageProgress(languageCode) {
+    var choice = languageChoices[languageCode];
+    if (!choice) return false;
+
+    var completed = updateLanguageProgress(
+      choice.button,
+      choice.progress,
+      choice.language
+    );
+    var completedCount = completed.ok ? completed.rounds.length : 0;
+    choice.button.classList.toggle(
+      'wl-choice-empty',
+      !completed.ok || completedCount === 0
+    );
+    choice.fill.style.height = Math.round(
+      completedCount / choice.language.roundCount * 100
+    ) + '%';
+    return completed.ok;
+  }
+
+  window.refreshLanguageProgress = refreshLanguageProgress;
 
   box.append(logo, heading, subtitle, choices, status);
   menu.appendChild(box);
