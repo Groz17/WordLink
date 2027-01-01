@@ -10,10 +10,11 @@ before serving the repository root.
 ## Progress
 
 WordLink saves the current round in browser `localStorage` separately for each
-language and resumes from that round when learning starts again. The language
-chooser shows each language's saved progress as a percentage. The start screen
-shows the saved round and a Continue button. Clearing the browser's site data
-resets this progress.
+language and resumes from that round when learning starts again. Completed
+rounds are tracked separately, and each language card fills from the bottom
+with a wave showing its completed-round percentage. The start screen shows the
+saved round and a Continue button. Clearing the browser's site data resets this
+progress.
 
 ## Translation references
 

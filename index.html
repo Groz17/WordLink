@@ -1508,7 +1508,12 @@ function saveRS() {
     rAtt:S.rAtt,
     rCor:S.rCor
   };
-  if(S.matched.size===R[S.round].p.length)S.done.add(S.round);
+  if(S.matched.size===R[S.round].p.length) {
+    S.done.add(S.round);
+    if(!window.WordLinkProgress.markCompleted(window.languageCode, S.round, R.length)) {
+      toast('Could not save completed round.', 'w')
+    }
+  }
   else S.done.delete(S.round)
 }
 function loadRS() {

@@ -1,5 +1,6 @@
 (function (root) {
   var keyPrefix = 'wordlink.currentRound.';
+  var completedKeyPrefix = 'wordlink.completedRounds.';
 
   function load(languageCode, roundCount) {
     try {
@@ -26,8 +27,49 @@
     }
   }
 
+  function loadCompleted(languageCode, roundCount) {
+    try {
+      var saved = root.localStorage.getItem(completedKeyPrefix + languageCode);
+      if (saved === null) return { rounds: [], ok: true };
+
+      var rounds = JSON.parse(saved);
+      if (!Array.isArray(rounds) ||
+          !rounds.every(function (round) {
+            return Number.isSafeInteger(round) && round >= 0 && round < roundCount;
+          })) {
+        return { rounds: [], ok: true };
+      }
+      return { rounds: Array.from(new Set(rounds)), ok: true };
+    } catch (error) {
+      return { rounds: [], ok: false };
+    }
+  }
+
+  function markCompleted(languageCode, round, roundCount) {
+    if (!Number.isSafeInteger(round) || round < 0 || round >= roundCount) {
+      return false;
+    }
+    var completed = loadCompleted(languageCode, roundCount);
+    if (!completed.ok) return false;
+    if (completed.rounds.indexOf(round) === -1) completed.rounds.push(round);
+    completed.rounds.sort(function (a, b) {
+      return a - b;
+    });
+    try {
+      root.localStorage.setItem(
+        completedKeyPrefix + languageCode,
+        JSON.stringify(completed.rounds)
+      );
+      return true;
+    } catch (error) {
+      return false;
+    }
+  }
+
   root.WordLinkProgress = {
     load: load,
-    save: save
+    save: save,
+    loadCompleted: loadCompleted,
+    markCompleted: markCompleted
   };
 })(window);

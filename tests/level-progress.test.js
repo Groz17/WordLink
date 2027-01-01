@@ -85,6 +85,31 @@ test('reports when browser storage is unavailable', function () {
   assert.equal(progress.save('bn', 12), false);
 });
 
+test('tracks completed rounds once per language', function () {
+  const values = new Map();
+  const progress = createProgress({
+    getItem: function (key) {
+      return values.has(key) ? values.get(key) : null;
+    },
+    setItem: function (key, value) {
+      values.set(key, value);
+    }
+  });
+
+  assert.equal(progress.markCompleted('bn', 1, 200), true);
+  assert.equal(progress.markCompleted('bn', 1, 200), true);
+  assert.equal(progress.markCompleted('bn', 7, 200), true);
+  assert.deepEqual(
+    JSON.parse(JSON.stringify(progress.loadCompleted('bn', 200))),
+    { rounds: [1, 7], ok: true }
+  );
+  assert.deepEqual(
+    JSON.parse(JSON.stringify(progress.loadCompleted('fr', 200))),
+    { rounds: [], ok: true }
+  );
+  assert.equal(progress.markCompleted('bn', 200, 200), false);
+});
+
 test('shows the saved round and a continue action on the start screen', function () {
   const elements = {
     progressNote: {
@@ -115,6 +140,63 @@ test('shows the saved round and a continue action on the start screen', function
   assert.equal(elements.progressNote.textContent, 'Saved in this browser · Round 13 of 200');
   assert.equal(elements.startBtn.textContent, 'Continue Round 13');
   assert.equal(elements.progressNote.classList.error, false);
+});
+
+test('fills the language card by completed rounds, not current round', function () {
+  const helper = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  ).match(/function updateLanguageProgress\(button, progress, language\) \{[\s\S]*?\n  \}/)[0];
+  const button = {
+    style: {
+      setProperty: function (name, value) {
+        this[name] = value;
+      }
+    },
+    attributes: {},
+    classes: new Set(),
+    classList: {
+      add: function (name) {
+        button.classes.add(name);
+      },
+      toggle: function (name, enabled) {
+        if (enabled) button.classes.add(name);
+        else button.classes.delete(name);
+      }
+    },
+    setAttribute: function (name, value) {
+      this.attributes[name] = value;
+    }
+  };
+  const progress = {};
+  const context = {
+    window: {
+      WordLinkProgress: {
+        loadCompleted: function (languageCode, roundCount) {
+          assert.equal(languageCode, 'bn');
+          assert.equal(roundCount, 200);
+          return { rounds: [1, 7], ok: true };
+        }
+      }
+    }
+  };
+
+  vm.runInNewContext(
+    helper + '\nupdateLanguageProgress(button, progress, language);',
+    Object.assign(context, {
+      button: button,
+      progress: progress,
+      language: { code: 'bn', name: 'Bengali', roundCount: 200 }
+    })
+  );
+
+  assert.equal(button.style['--progress'], '1%');
+  assert.equal(progress.textContent, '2 / 200 rounds');
+  assert.equal(
+    button.attributes['aria-label'],
+    'Bengali, 2 of 200 rounds completed, 1 percent'
+  );
+  assert.equal(button.classes.has('wl-choice-empty'), false);
 });
 
 test('explains when browser storage is unavailable', function () {
