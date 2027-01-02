@@ -293,7 +293,22 @@ body: :before {
 .hbrand {
   display: flex;
   align-items: center;
-  gap: .4rem
+  gap: .4rem;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit
+}
+.hbrand:hover .hb-en,
+.hbrand:focus-visible .hb-en {
+  color: var(--tx)
+}
+.hbrand:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 4px;
+  border-radius: 4px
 }
 .hb-bn {
   font-family: 'Noto Sans Bengali', sans-serif;
@@ -1099,7 +1114,7 @@ body: :before {
 </div></div>
 <div class="screen hid" id="gameScreen">
 <header class="ghdr">
-<div class="hbrand"><span class="hb-bn">বাংলা</span><span class="hb-en">Link</span></div>
+<button class="hbrand" id="homeBrand" type="button" title="Home" aria-label="Go to language selection"><span class="hb-bn">বাংলা</span><span class="hb-en">Link</span></button>
 <div class="hround"><div class="hr-lbl" id="rLbl"></div><div class="hr-nm" id="rNm"></div></div>
 <div class="hstats">
 <div class="si clk" id="hBox" title="Hint (?)"><i class="fas fa-lightbulb"></i><span class="sv" id="hV">3</span></div>
@@ -2035,6 +2050,8 @@ function startG(resume) {
 }
 function goHome() {
   eTi();
+  if(typeof saveRS==='function') saveRS();
+  if(typeof saveCurrentRound==='function') saveCurrentRound();
   goOv.classList.add('hid');
   gs.classList.add('hid');
   ss.classList.add('hid');
@@ -2050,6 +2067,7 @@ function goHome() {
 $('startBtn').addEventListener('click', function() {
   startG(true)
 });
+$('homeBrand').addEventListener('click', goHome);
 $('rpBtn').addEventListener('click', function() {
   goOv.classList.add('hid'); startG(false)
 });

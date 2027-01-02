@@ -421,6 +421,14 @@ test('explains when browser storage is unavailable', function () {
 
 test('returns to the language menu from the end-of-game Home button', function () {
   assert.match(gameHtml, /id="homeBtn"[\s\S]*?>[\s\S]*Home[\s\S]*?<\/button>/);
+  assert.match(
+    gameHtml,
+    /<button class="hbrand" id="homeBrand"[^>]*aria-label="Go to language selection"/
+  );
+  assert.match(
+    gameHtml,
+    /\$\(\'homeBrand\'\)\.addEventListener\('click', goHome\)/
+  );
 
   const goHomeSource = gameHtml.match(/function goHome\(\) \{[\s\S]*?\n\}/)[0];
   let timerStopped = false;
