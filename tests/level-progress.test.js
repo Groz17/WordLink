@@ -418,3 +418,130 @@ test('explains when browser storage is unavailable', function () {
   assert.equal(elements.startBtn.textContent, 'Start Learning');
   assert.equal(elements.progressNote.classList.error, true);
 });
+
+test('returns to the language menu from the end-of-game Home button', function () {
+  assert.match(gameHtml, /id="homeBtn"[\s\S]*?>[\s\S]*Home[\s\S]*?<\/button>/);
+
+  const goHomeSource = gameHtml.match(/function goHome\(\) \{[\s\S]*?\n\}/)[0];
+  let timerStopped = false;
+  let menuShown = false;
+  const createScreen = function () {
+    const classes = new Set();
+    return {
+      classList: {
+        add: function (name) {
+          classes.add(name);
+        },
+        remove: function (name) {
+          classes.delete(name);
+        },
+        contains: function (name) {
+          return classes.has(name);
+        }
+      }
+    };
+  };
+  const goOv = createScreen();
+  const gs = createScreen();
+  const ss = createScreen();
+
+  vm.runInNewContext(goHomeSource + '\ngoHome();', {
+    eTi: function () {
+      timerStopped = true;
+    },
+    goOv: goOv,
+    gs: gs,
+    ss: ss,
+    $: function () {
+      return null;
+    },
+    window: {
+      showLanguageMenu: function () {
+        menuShown = true;
+      }
+    }
+  });
+
+  assert.equal(timerStopped, true);
+  assert.equal(goOv.classList.contains('hid'), true);
+  assert.equal(gs.classList.contains('hid'), true);
+  assert.equal(ss.classList.contains('hid'), true);
+  assert.equal(menuShown, true);
+});
+
+test('showLanguageMenu restores interactive language cards and refreshes progress', function () {
+  const languageMenu = fs.readFileSync(
+    path.join(__dirname, '..', 'language-menu.js'),
+    'utf8'
+  );
+  const showMenuSource = languageMenu.match(
+    /function showLanguageMenu\(\) \{[\s\S]*?\n  \}/
+  )[0];
+  const makeClassList = function (initial) {
+    const classes = new Set(initial || []);
+    return {
+      add: function (name) {
+        classes.add(name);
+      },
+      remove: function (name) {
+        classes.delete(name);
+      },
+      contains: function (name) {
+        return classes.has(name);
+      }
+    };
+  };
+  let focused = null;
+  let refreshed = false;
+  const bnButton = {
+    disabled: true,
+    focus: function () {
+      focused = 'bn';
+    }
+  };
+  const frButton = {
+    disabled: true,
+    focus: function () {
+      focused = 'fr';
+    }
+  };
+  const menu = { classList: makeClassList(['hid']) };
+  const startScreen = { classList: makeClassList([]) };
+  const status = { textContent: 'Loading French…' };
+  const document = {
+    title: 'French Link',
+    documentElement: { lang: 'fr' },
+    body: { classList: makeClassList(['rtl-language']) }
+  };
+
+  vm.runInNewContext(showMenuSource + '\nshowLanguageMenu();', {
+    choices: {
+      querySelectorAll: function () {
+        return [bnButton, frButton];
+      }
+    },
+    status: status,
+    document: document,
+    startScreen: startScreen,
+    menu: menu,
+    languageChoices: {
+      bn: { button: bnButton },
+      fr: { button: frButton }
+    },
+    window: { languageCode: 'fr' },
+    refreshAllLanguageProgress: function () {
+      refreshed = true;
+    }
+  });
+
+  assert.equal(bnButton.disabled, false);
+  assert.equal(frButton.disabled, false);
+  assert.equal(status.textContent, '');
+  assert.equal(document.title, 'WordLink');
+  assert.equal(document.documentElement.lang, 'en');
+  assert.equal(document.body.classList.contains('rtl-language'), false);
+  assert.equal(startScreen.classList.contains('hid'), true);
+  assert.equal(menu.classList.contains('hid'), false);
+  assert.equal(refreshed, true);
+  assert.equal(focused, 'fr');
+});

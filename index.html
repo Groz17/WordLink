@@ -830,6 +830,32 @@ body: :before {
   width: 90%;
   animation: si .3s ease
 }
+.obox-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .65rem;
+  margin-top: .8rem
+}
+.obox-actions .btn-p {
+  margin-top: 0;
+  min-width: 240px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem
+}
+.btn-home {
+  background: rgba(255, 255, 255, .04);
+  color: var(--tx);
+  border: 1px solid var(--bd);
+  box-shadow: none
+}
+.btn-home:hover {
+  border-color: var(--acc);
+  background: rgba(232, 184, 75, .08);
+  box-shadow: none
+}
 .oico {
   font-size: 2.8rem;
   margin-bottom: .4rem;
@@ -1110,8 +1136,11 @@ body: :before {
 <div class="osts" id="goSt"></div>
 <div style="text-align:left"><div style="font-size:.65rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--txm);margin-bottom:.4rem">Words Learned</div><div class="wgrid" id="wG"></div></div>
 <div style="text-align:left;margin-top:.8rem"><div style="font-size:.65rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--txm);margin-bottom:.4rem">Skipped Words</div><div class="wgrid" id="sG"></div></div>
-<button class="btn-p" id="expBtn" style="margin-top:.5rem;background:linear-gradient(135deg,var(--fc),#14b8a6);color:#042f2e">Export Full Report</button>
-<button class="btn-p" id="rpBtn" style="margin-top:.8rem">Play Again</button>
+<div class="obox-actions">
+<button class="btn-p" id="expBtn" style="background:linear-gradient(135deg,var(--fc),#14b8a6);color:#042f2e"><i class="fas fa-download" aria-hidden="true"></i> Export Full Report</button>
+<button class="btn-p" id="rpBtn"><i class="fas fa-rotate-right" aria-hidden="true"></i> Play Again</button>
+<button class="btn-p btn-home" id="homeBtn" type="button"><i class="fas fa-home" aria-hidden="true"></i> Home</button>
+</div>
 </div></div>
 <script src="level-progress.js"></script>
 <script>
@@ -2004,12 +2033,27 @@ function startG(resume) {
   saveCurrentRound();
   sTi()
 }
+function goHome() {
+  eTi();
+  goOv.classList.add('hid');
+  gs.classList.add('hid');
+  ss.classList.add('hid');
+  if(window.showLanguageMenu) {
+    window.showLanguageMenu()
+  }
+  else {
+    var menu=$('languageMenu');
+    if(menu)menu.classList.remove('hid');
+    else ss.classList.remove('hid')
+  }
+}
 $('startBtn').addEventListener('click', function() {
   startG(true)
 });
 $('rpBtn').addEventListener('click', function() {
   goOv.classList.add('hid'); startG(false)
 });
+$('homeBtn').addEventListener('click', goHome);
 $('expBtn').addEventListener('click', exportReport);
 $('hBox').addEventListener('click', useHint);
 $('ankiBox').addEventListener('click', exportAnki);
@@ -2041,7 +2085,7 @@ document.addEventListener('pointermove', onMove);
 document.addEventListener('pointerup', onUp);
 document.addEventListener('keydown', function(e) {
   if(gs.classList.contains('hid')) {
-    if(e.key==='Enter')startG(true); return
+    if(e.key==='Enter'&&!ss.classList.contains('hid'))startG(true); return
   }
   if(goOv.classList.contains('hid')===false) {
     if(e.key==='Enter') {
@@ -2096,6 +2140,6 @@ window.addEventListener('resize', function() {
   }
 });
 </script>
-<script src="language-menu.js?v=dd1b9f8"></script>
+<script src="language-menu.js?v=home-btn"></script>
 </body>
 </html>

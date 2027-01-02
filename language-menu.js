@@ -159,7 +159,27 @@
     });
   }
 
+  function showLanguageMenu() {
+    var buttons = choices.querySelectorAll('button');
+    buttons.forEach(function (button) {
+      button.disabled = false;
+    });
+    status.textContent = '';
+    document.body.classList.remove('rtl-language');
+    document.title = 'WordLink';
+    document.documentElement.lang = 'en';
+    startScreen.classList.add('hid');
+    menu.classList.remove('hid');
+    refreshAllLanguageProgress();
+    var activeButton = window.languageCode &&
+      languageChoices[window.languageCode] &&
+      languageChoices[window.languageCode].button;
+    var targetButton = activeButton || buttons[0];
+    if (targetButton) targetButton.focus();
+  }
+
   window.refreshLanguageProgress = refreshLanguageProgress;
+  window.showLanguageMenu = showLanguageMenu;
   window.addEventListener('storage', function (event) {
     refreshLanguageProgressForStorageKey(event.key);
   });
